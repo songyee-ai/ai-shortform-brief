@@ -1,0 +1,488 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Magi-2: A 480B Frontier Video Generation Model",
+          "7 Most Realistic AI Video Generators",
+          "10 Best AI Product Photography Tools for Ecommerce in 2026",
+          "7 Best AI Video Makers for YouTube in 2026"
+        ],
+        "dropped": [
+          "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+          "Show HN: M3llo – voice, streams and a crew feed. Rust/C++, 80MB RAM",
+          "Philosopher Thomas Nagel calls the idea of AI consciousness \"just ridiculous\"",
+          "9 Best AI Video Platforms for Brand Control",
+          "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+          "GTA 6: The AI race to clone the biggest video game for PC",
+          "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+          "Is Lisp Still Relevant in the New Age of AI? [video]"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 5,
+        "passed": [
+          "Code-driven AI illustrations more useful than images from dedicated image models",
+          "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+          "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+          "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data"
+        ],
+        "dropped": [
+          "9 Best AI Avatar Video Generators in 2026"
+        ]
+      }
+    ],
+    "survivors": 8,
+    "final_skipped": [
+      {
+        "title": "7 Most Realistic AI Video Generators",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "10 Best AI Product Photography Tools for Ecommerce in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "7 Best AI Video Makers for YouTube in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "AI's 22-minute archive find has historians wondering whether their math moment has arrived",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Magi-2: A 480B Frontier Video Generation Model",
+        "event": "Magi-2 출시",
+        "reason": "새로운 대형 비디오 생성 모델 Magi-2의 등장 소식으로, 숏폼 창작자가 새로운 영상 생성 도구를 파악하는 데 유용합니다."
+      },
+      {
+        "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+        "event": "코드 기반 AI 일러스트 활용법",
+        "reason": "전용 이미지 모델보다 코드 기반 AI 일러스트 활용성이 높다는 기법적 시사점을 제공하여 제작 팁으로 활용할 수 있습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 1,
+    "info_rule_fixed": 2,
+    "chosen": [
+      {
+        "title": "워터파크에서 시작된 첫사랑💗 | 에궁남의 직진법 EP.01",
+        "channel": "뭅픽 | MOOVPIC",
+        "views": 2025623,
+        "genre": "작품",
+        "reason": "#AI드라마 태그가 표시됨"
+      },
+      {
+        "title": "189만 뷰 AI 영화 장면 딱 두 번 생성해서 똑같이 만듭니다 #힉스필드 #AI영상",
+        "channel": "문외인 Layperson",
+        "views": 2386,
+        "genre": "정보 전달",
+        "reason": "힉스필드 모델과 클로드 코드를 조합해 AI 영화 장면을 재현하는 팁 안내"
+      }
+    ],
+    "labels": [
+      {
+        "title": "돈없다던 아이 외상값 달아놓는 식당아저씨.",
+        "channel": "반전시네마",
+        "views": 3734734,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "Suyeon & Kyukyu's Zombie Run 3 | सुयोन और क्यूक्यू की ज़ॉम्बी रन 5 | 뀨뀨와 수연 좀비런 3편",
+        "channel": "픽셔라마",
+        "views": 3704112,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#ai 영상 태그와 seedance 영상 생성 툴 언급",
+        "kept": false
+      },
+      {
+        "title": "젠슨 황 남천동 엔비디아로 복귀 #젠슨황 #일론머스크 #엔비디아 #테슬라 #최익현",
+        "channel": "보틀테이스트 (Bottle Ta Ste)",
+        "views": 3020263,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "한국 AI가 세계 3위라고? 그 이유가 뜻밖이다",
+        "channel": "온기록",
+        "views": 2548975,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "한국의 AI 경쟁력을 세계 3위로 평가하는 이유를 설명",
+        "kept": false
+      },
+      {
+        "title": "Ai에게 질수 없다는 김하온,,,하지만,,,입이 떡 벌어지는데...",
+        "channel": "강컷 : The movie",
+        "views": 2472409,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI가 만든 노래, 음원차트 정상…사람 커버 영상도 화제 [자막뉴스] / 채널A",
+        "channel": "채널A News",
+        "views": 2390072,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 보컬곡 및 AI 활용 곡 멜론 차트 관련 뉴스 소식",
+        "kept": false
+      },
+      {
+        "title": "워터파크에서 시작된 첫사랑💗 | 에궁남의 직진법 EP.01",
+        "channel": "뭅픽 | MOOVPIC",
+        "views": 2025623,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#AI드라마 태그가 표시됨",
+        "kept": true
+      },
+      {
+        "title": "AI 원곡보다 좋다는 와인바 사장님 라이브",
+        "channel": "온:잇",
+        "views": 1657859,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI가 부른 곡을 사람이 라이브로 커버한 영상",
+        "kept": false
+      },
+      {
+        "title": "대게 무게를 속인 상인, 입구 공용 저울 앞에서 #AI드라마",
+        "channel": "골목극장",
+        "views": 1254081,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#AI드라마 태그 및 생성형 AI로 제작(Made with Higgsfield AI) 명시",
+        "kept": true
+      },
+      {
+        "title": "맥도날드에서 랩으로 주문하는 아스피날 (with 시릴 간)",
+        "channel": "옥타곤 모먼트",
+        "views": 1227451,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "사용된 AI: Suno로 제작 및 힉스필드 영상 제작 명시",
+        "kept": true
+      },
+      {
+        "title": "오늘 이거 축의금으로 치자 결혼 잘해 #한국드라마 #숏드라마 #남주 #신분반전 #사이다 #복수 #AI드라마 #현대드라마 #재벌 #전여친",
+        "channel": "CubeCrusher",
+        "views": 1102870,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#AI드라마 태그가 표시됨",
+        "kept": true
+      },
+      {
+        "title": "죽은 친정엄마 김치 비법 빼앗은 시어머니의 최후 #숏드라마 #사이다",
+        "channel": "감동온",
+        "views": 1050234,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명란에 '이 영상은 AI로 제작한 창작 드라마입니다' 명시",
+        "kept": true
+      },
+      {
+        "title": "예의 없는 부잣집 사모님 참교육 #명장면 #드라마 #shorts",
+        "channel": "지금이거봐",
+        "views": 932460,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#AI드라마 태그가 표시됨",
+        "kept": true
+      },
+      {
+        "title": "김장날 김치만 쏙 가져가는 얄미운 시누이... #시니어사연 #시니어 #ai드라마",
+        "channel": "웃음가득",
+        "views": 901575,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#ai드라마 태그가 표시됨",
+        "kept": true
+      },
+      {
+        "title": "\"진짜야, 게임이야?\" 테슬라 AI 모니터에 열광‥한국선 구경만 (2026.11.23/뉴스데스크/MBC)",
+        "channel": "MBCNEWS",
+        "views": 814338,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "테슬라 자율주행 기술 및 AI 모니터 관련 뉴스를 다룸",
+        "kept": false
+      },
+      {
+        "title": "같은 AI를 쓰는데... AI 활용 격차가 날까?",
+        "channel": "온기록",
+        "views": 791792,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 활용 격차 및 인공지능 생산성에 관한 해설 내용",
+        "kept": false
+      },
+      {
+        "title": "개백수의 기묘한 일상생활 팔척 귀신 상대법 #ai영상 #코미디 #개그 #ai영화 #ai드라마",
+        "channel": "백일당",
+        "views": 733723,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#ai영상 및 #ai드라마 태그가 표시됨",
+        "kept": true
+      },
+      {
+        "title": "만약 AI가 세상을 지배하면 일어나는 일 ㄷㄷ",
+        "channel": "벙구",
+        "views": 725250,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI가 세상을 지배하는 상황에 대해 다루는 내용",
+        "kept": false
+      },
+      {
+        "title": "😂🎤 #ai #웃긴영상 #유머",
+        "channel": "연탄이의 사생활 🏡",
+        "views": 705494,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "#ai 및 #aivideo 태그가 표시됨",
+        "kept": true
+      },
+      {
+        "title": "2분 만에 울린 'AI 애니메이션' 아빠 두더지와 고양이의 사연 / KNN",
+        "channel": "KNN NEWS",
+        "views": 703038,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 애니메이션 관련 사연 뉴스 보도",
+        "kept": false
+      },
+      {
+        "title": "포기를 모르는 학생과 철벽방어 선생님 ㅋㅋㅋ #소림축구 #ShaolinSoccer #shaolin #kungfu #kungfusoccer #쿵푸 #쿵푸축구 #소림 #힉스필드 #ai",
+        "channel": "예체능클래스",
+        "views": 11149,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "학생들 초상권 동의를 받아 힉스필드 ai로 제작했음 명시",
+        "kept": true
+      },
+      {
+        "title": "⭐ 케이팝 데몬 헌터스 Vol.3 Soda Pop (AI 실사화) / KPop Demon Hunters K-POP デーモン・ハンターズ 케데헌",
+        "channel": "안젤로 ANGELO",
+        "views": 11019,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "팬이 제작한 AI 실사 컨셉 영상 설명 명시",
+        "kept": false
+      },
+      {
+        "title": "힉스필드 쓰기 전에 꼭 해야 하는 설정 3개",
+        "channel": "AI크래프터",
+        "views": 3044,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "힉스필드 및 Seedance 도구의 설정과 크레딧 아끼는 팁을 설명",
+        "kept": true
+      },
+      {
+        "title": "189만 뷰 AI 영화 장면 딱 두 번 생성해서 똑같이 만듭니다 #힉스필드 #AI영상",
+        "channel": "문외인 Layperson",
+        "views": 2386,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "힉스필드 모델과 클로드 코드를 조합해 AI 영화 장면을 재현하는 팁 안내",
+        "kept": true
+      },
+      {
+        "title": "AI툴 조합만 잘하면 영상 퀄리티 진심 장난 아님 l . 이번주 AI 업데이트! 지금 당장 확인 (힉스필드X아스트라X블렌더, 클링, 매그너픽, 구글 플로우) 11월3주차 업데이트",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 2330,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "힉스필드, 클링, 매그너픽, 구글 플로우 등 주간 AI 소식 정리",
+        "kept": true
+      },
+      {
+        "title": "AI에 늦춰졌다 생각된다며, 이 영상 꼭 보세요. l 11월 4주차 AI영상 업데이트 새소식 (구글 Genie4 3D가상, MAGI-2, 힉스필드 GPU, 클링 스킬 등)",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 2251,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "힉스필드, 클링 등 영상 AI 주간 소식 업데이트 안내",
+        "kept": true
+      },
+      {
+        "title": "사진 1장으로 산타 대변신! 🎅 ChatGPT·Google Flow·Grok AI 크리스마스 패션쇼  구독자 10만 명 감사합니다!",
+        "channel": "이옥란교육",
+        "views": 2055,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "ChatGPT, Google Flow, Grok AI 등을 활용한 AI 이미지 생성 교육 내용 설명",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 블랙프라이데이: 클로드로 만드는 이미지·영상 4가지",
+        "channel": "투쏠ㅣAI 에이전트",
+        "views": 1679,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "클로드 및 힉스필드를 활용한 이미지·영상 제작 팁 안내",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 블랙프라이데이 마지막 세일 확인하세요(11/28, 오전 9시전까지)",
+        "channel": "AI에 진심 | 게으른 유튜버",
+        "views": 1629,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "힉스필드 할인 소식 언급",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 85% 할인받은 썰 (업그레이드하면 차액만 결제)",
+        "channel": "카메라를 멈추지마 + AI",
+        "views": 1597,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "힉스필드 구독 및 할인 팁 안내",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Magi-2: A 480B Frontier Video Generation Model",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Code-driven AI illustrations more useful than images from dedicated image models",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "워터파크에서 시작된 첫사랑💗 | 에궁남의 직진법 EP.01",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "189만 뷰 AI 영화 장면 딱 두 번 생성해서 똑같이 만듭니다 #힉스필드 #AI영상",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
