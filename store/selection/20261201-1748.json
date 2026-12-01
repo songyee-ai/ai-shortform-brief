@@ -1,0 +1,532 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+          "Higgsfield Soul ID vs Runway References: Character Consistency Compared",
+          "Fade – Cursor for Video Ads",
+          "February's Steam Next Fest is canceled as Valve is swamped by AI slop"
+        ],
+        "dropped": [
+          "How agents are reshaping software engineering",
+          "State of Open Source on Hugging Face: Fall 2026",
+          "Best AI Video Tools for Brand Marketing Videos in 2026",
+          "SpaceXSI absorbs Cursor into Grok Build, retiring the brand it bought for $60 billion in August",
+          "We're rolling out a new model training control for Search Services History.",
+          "Introducing Olmicro: Small, efficient hybrid models built in the open",
+          "OpenAI would rather have no superintelligence than one that takes control from humanity",
+          "China’s new export rules may block US access to robotics hardware"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+          "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+          "Amazon takes another shot at productivity software, this time with AI agents"
+        ],
+        "dropped": [
+          "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "Best AI Ad Generators for Video Ads in 2026",
+          "Show HN: Web app to practice piano from a MIDI file",
+          "AutoFA: Towards Targeted AI Improvement",
+          "7 Best AI Video Makers for YouTube in 2026",
+          "Show HN: M3llo – voice, streams and a crew feed. Rust/C++, 80MB RAM",
+          "Edge AI in wonderland",
+          "Clearing an accused author took early drafts, emails, and interviews after an AI detector got it wrong"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 6,
+        "passed": [
+          "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+          "GTA 6: The AI race to clone the biggest video game for PC",
+          "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+          "OpenAI says Apple is trying to crush its hardware ambitions"
+        ],
+        "dropped": [
+          "Amazon plans to sell its Trainium AI chips directly to outside data centers starting in late 2027",
+          "Raspberry Pi OS goes to daily images, drops bundled browsers over AI-found bugs"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Amazon takes another shot at productivity software, this time with AI agents",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Anthropic reportedly used Claude to find a potential flaw in encryption meant to withstand future quantum computers",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Nuv1, a real time animated character on ESP32-S3 board",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "GTA 6: The AI race to clone the biggest video game for PC",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "OpenAI says Apple is trying to crush its hardware ambitions",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+        "event": "local_bakery_release",
+        "reason": "오픈소스 및 클라우드 AI 모델을 활용해 로컬 환경에서 영상 생성 작업을 수행할 수 있는 새로운 도구 소식입니다."
+      },
+      {
+        "title": "Higgsfield Soul ID vs Runway References: Character Consistency Compared",
+        "event": "character_consistency_comparison",
+        "reason": "AI 숏폼 제작 시 일관된 캐릭터를 유지하기 위한 Higgsfield와 Runway의 기능 및 설정, 작업 흐름 비교 정보입니다."
+      },
+      {
+        "title": "Fade – Cursor for Video Ads",
+        "event": "fade_video_ads_tool",
+        "reason": "비디오 광고 제작을 위해 특화된 신규 AI 편집 도구 소개 소식입니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 1,
+    "info_rule_fixed": 2,
+    "chosen": [
+      {
+        "title": "Suyeon & Kyukyu's Zombie Run 3 | सुयोन और क्यूक्यू की ज़ॉम्बी रन 5 | 뀨뀨와 수연 좀비런 3편",
+        "channel": "픽셔라마",
+        "views": 4446200,
+        "genre": "작품",
+        "reason": "설명과 태그에 #ai 영상, #capcutseedance25, seedance 2.0 등 AI 영상 생성 도구명이 명시됨"
+      },
+      {
+        "title": "사진 1장으로 산타 대변신! 🎅 ChatGPT·Google Flow·Grok AI 크리스마스 패션쇼  구독자 10만 명 감사합니다!",
+        "channel": "이옥란교육",
+        "views": 3155,
+        "genre": "정보 전달",
+        "reason": "설명에 ChatGPT, Google Flow, Grok 등 생성형 AI를 활용한 제작 방법을 교육/설명함"
+      }
+    ],
+    "labels": [
+      {
+        "title": "Suyeon & Kyukyu's Zombie Run 3 | सुयोन और क्यूक्यू की ज़ॉम्बी रन 5 | 뀨뀨와 수연 좀비런 3편",
+        "channel": "픽셔라마",
+        "views": 4446200,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명과 태그에 #ai 영상, #capcutseedance25, seedance 2.0 등 AI 영상 생성 도구명이 명시됨",
+        "kept": true
+      },
+      {
+        "title": "한국 AI가 세계 3위라고? 그 이유가 뜻밖이다",
+        "channel": "온기록",
+        "views": 2788142,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에서 한국 AI의 세계 3위 경쟁력 이유와 소식을 설명함",
+        "kept": false
+      },
+      {
+        "title": "AI 원곡보다 좋다는 와인바 사장님 라이브",
+        "channel": "온:잇",
+        "views": 1845068,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI가 부른 곡을 사람이 이어 부른 내용이라고 적혀 있음",
+        "kept": false
+      },
+      {
+        "title": "맥도날드에서 랩으로 주문하는 아스피날 (with 시릴 간)",
+        "channel": "옥타곤 모먼트",
+        "views": 1292608,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 Suno와 힉스필드 AI 도구를 사용하여 제작했다고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "내가 돈 내고 먹을게 그래야 내가 편해 #한국드라마 #숏드라마 #반찬가게 #감동 #인정 #AI드라마 #현대드라마 #골목 #부녀회 #존중",
+        "channel": "Matthew Gren",
+        "views": 1125929,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마 가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "리센느 5명 칼군무, AI가 채점해 봤더니…",
+        "channel": "덕심저장소",
+        "views": 1086928,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 AI 포즈 인식을 활용해 무대를 판독한 내용을 다룸",
+        "kept": false
+      },
+      {
+        "title": "예의 없는 부잣집 사모님 참교육 #명장면 #드라마 #shorts",
+        "channel": "지금이거봐",
+        "views": 1009147,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마 가 명시됨",
+        "kept": true
+      },
+      {
+        "title": "\"평생 짐이야\" 모두가 외면한 눈먼 강아지, 한 부부가 데려갔다 - A Burden for Life\" — The Blind Dog No One Wanted",
+        "channel": "AI운명극장",
+        "views": 925061,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "채널명이 AI운명극장이고 스토리를 다룬 AI 생성 형태이나 AI 제작 명시 태그/문구가 없음",
+        "kept": false
+      },
+      {
+        "title": "같은 AI를 쓰는데... AI 활용 격차가 날까?",
+        "channel": "온기록",
+        "views": 882160,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 설명에서 AI 활용 격차와 생산성 차이에 대한 소식과 의견을 다룸",
+        "kept": false
+      },
+      {
+        "title": "대한민국 4대 보컬 김나박이가 '꿈꾸던 어른이 되었나요'를 부른다면? ㄷㄷ[AI COVER] #shorts #aicover  #꿈꾸던어른이되었나요 #음악 #버무리",
+        "channel": "버무리BEOMURI",
+        "views": 873057,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 커버([AI COVER]) 및 목소리 생성 AI 관련 내용이 명시됨",
+        "kept": false
+      },
+      {
+        "title": "😂🎤 #ai #웃긴영상 #유머",
+        "channel": "연탄이의 사생활 🏡",
+        "views": 779854,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai, #aivideo, #aishorts가 포함되어 AI로 제작된 영상임을 밝힘",
+        "kept": true
+      },
+      {
+        "title": "현우진이 수능 AI에 무력감을 느낀 이유",
+        "channel": "이거봤냥",
+        "views": 596330,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 수능과 AI에 대한 현우진의 발언 및 생각을 다룸",
+        "kept": false
+      },
+      {
+        "title": "결국 갈 곳 없는 엄마의 마지막 부탁 😢 #슬픈장면 #가족 #눈물 #shorts",
+        "channel": "지금이거봐",
+        "views": 584747,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마 가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "와인바 사장님도 가수도 배우도 부른 AI 머무르의 꿈꾸던어른이되었나요",
+        "channel": "온:잇",
+        "views": 561708,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 머무르의 곡을 가수가 이어 부른 내용이 명시됨",
+        "kept": false
+      },
+      {
+        "title": "AI 컨닝 잡는 2036년 수능 미래",
+        "channel": "복덩이",
+        "views": 552276,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 2036년 AI 컨닝 미래 상황극 내용을 언급함",
+        "kept": false
+      },
+      {
+        "title": "AI가 한글만 유독 비싸게 읽는 이유",
+        "channel": "김사원",
+        "views": 506747,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "설명에서 챗GPT, 제미나이 등 AI 모델의 한글 토큰 처리 방식을 설명함",
+        "kept": true
+      },
+      {
+        "title": "큰며느리가 김장 생방송을 켜자 시어머니가 배추 한 포기를 꺼냈다",
+        "channel": "페달형의 인생 극장",
+        "views": 490963,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 창작 숏드라마'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "집들이 날 시어머니를 주방에 숨긴 며느리 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 475831,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작된 영상입니다' 및 #AI드라마 태그가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "상견례 자리에서 며느리 뺨 때린 시어머니, 사돈이 벌떡 일어난 이유 #시니어드라마 #사이다 #막장드라마 #숏드라마 #상견례",
+        "channel": "달밤라디오",
+        "views": 475254,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목·설명·태그에 AI 제작에 관한 명시적 근거가 없음",
+        "kept": false
+      },
+      {
+        "title": "\"배탈 났다. 구청에 신고하겠다\" 했던 손님의 반전 #drama #반찬가게 #감동",
+        "channel": "도토리쇼츠",
+        "views": 455489,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마입니다'라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "포기를 모르는 학생과 철벽방어 선생님 ㅋㅋㅋ #소림축구 #ShaolinSoccer #shaolin #kungfu #kungfusoccer #쿵푸 #쿵푸축구 #소림 #힉스필드 #ai",
+        "channel": "예체능클래스",
+        "views": 11719,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '힉스필드 ai로 제작했습니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "⭐ 케이팝 데몬 헌터스 Vol.3 Soda Pop (AI 실사화) / KPop Demon Hunters K-POP デーモン・ハンターズ 케데헌",
+        "channel": "안젤로 ANGELO",
+        "views": 11292,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '팬이 제작한 AI 실사 컨셉 영상입니다'라고 작성됨",
+        "kept": true
+      },
+      {
+        "title": "Am I being good? 나 잘하고 있어? #bl #blshorts #blseries | RUNWAY BABY",
+        "channel": "Beluluga Film",
+        "views": 9541,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI BL romantic comedy series'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 쓰기 전에 꼭 해야 하는 설정 3개",
+        "channel": "AI크래프터",
+        "views": 3408,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "설명에 힉스필드, Seedance 2.5 AI 도구 사용법 및 크레딧 설정법을 알려줌",
+        "kept": true
+      },
+      {
+        "title": "사진 1장으로 산타 대변신! 🎅 ChatGPT·Google Flow·Grok AI 크리스마스 패션쇼  구독자 10만 명 감사합니다!",
+        "channel": "이옥란교육",
+        "views": 3155,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 ChatGPT, Google Flow, Grok 등 생성형 AI를 활용한 제작 방법을 교육/설명함",
+        "kept": true
+      },
+      {
+        "title": "AI에 늦춰졌다 생각된다며, 이 영상 꼭 보세요. l 11월 4주차 AI영상 업데이트 새소식 (구글 Genie4 3D가상, MAGI-2, 힉스필드 GPU, 클링 스킬 등)",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 2580,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "제목과 설명에 힉스필드, 클링 등 11월 4주차 AI 영상 새소식을 정리하고 해설함",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 85% 할인받은 썰 (업그레이드하면 차액만 결제)",
+        "channel": "카메라를 멈추지마 + AI",
+        "views": 2112,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 도구 힉스필드의 할인 구독 팁 정보를 제공함",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 블랙프라이데이 마지막 세일 확인하세요(11/28, 오전 9시전까지)",
+        "channel": "AI에 진심 | 게으른 유튜버",
+        "views": 1943,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 도구 힉스필드 블랙프라이데이 세일 소식을 알림",
+        "kept": false
+      },
+      {
+        "title": "AI 크레딧 6배 아끼기 | 힉스필드 MAGI-2 #shorts",
+        "channel": "크레용팜 Creyongfarm",
+        "views": 1862,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 크레딧 절약 팁과 힉스필드, MAGI-2 사용법 정보를 다룸",
+        "kept": true
+      },
+      {
+        "title": "Neon 댄스 누가 더 잘추나요? #라이브방송 #fashion #dance #힉스필드",
+        "channel": "해피와쇼",
+        "views": 1658,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 AI 생성 도구명인 #힉스필드 가 포함되어 있음",
+        "kept": false
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Show HN: Local Bakery: Local AI video generator for open and cloud AI models",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Higgsfield Soul ID vs Runway References: Character Consistency Compared",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Fade – Cursor for Video Ads",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Suyeon & Kyukyu's Zombie Run 3 | सुयोन और क्यूक्यू की ज़ॉम्बी रन 5 | 뀨뀨와 수연 좀비런 3편",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "사진 1장으로 산타 대변신! 🎅 ChatGPT·Google Flow·Grok AI 크리스마스 패션쇼  구독자 10만 명 감사합니다!",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
