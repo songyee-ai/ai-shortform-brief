@@ -1,0 +1,565 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Show HN: AI tools that run in browser via WebGPU with no uploads",
+          "3 Gemini holiday trends — and prompts to try",
+          "Introducing mid-conversation instructions in the Gemini API",
+          "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model"
+        ],
+        "dropped": [
+          "Ash: a leading Physical AI model built for the edge",
+          "5 Best AI Music Video Generators",
+          "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+          "The NSA just exposed the whole AI shitshow [video]",
+          "The latest AI news we announced in November 2026",
+          "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "10 Best Enterprise AI Video Platforms in 2026",
+          "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+          "Best AI Video Ad Tools for Small Business in 2026",
+          "9 Best AI Meme Generators in 2026",
+          "6 Best AI Video Background Removers in 2026 (Compared)"
+        ],
+        "dropped": [
+          "8 Best Canva Alternatives for AI Videos and Images",
+          "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+          "How Terrorists Are Weaponizing A.I",
+          "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+          "Doordash confirms hackers used AI tools to breach customer data across four countries",
+          "Kurzgesagt: This AI Company Is Ripping Us Off / The Pain of Creation [video]",
+          "AI toys say or sexually explicit things to NBC News [video]",
+          "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 12,
+        "passed": [
+          "How to Make Video Ads with Claude (Full Workflow + Prompts)",
+          "Meet Higgsfield Isekai: Turn Your Photos into a Personal Cartoon Gift",
+          "7 Best AI Headshot Generators",
+          "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half"
+        ],
+        "dropped": [
+          "Show HN: Rent Raspberry Pi 5 and Intel N150 systems with AI accelerators hourly",
+          "Jeff Bezos Is Giving Away His AI for Free. Here's Why [video]",
+          "10 Best AI Explainer Video Makers",
+          "OpenAI denies Martin Shkreli's unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+          "AI malfunctions when asked to repeat the letter \"A\" 100 times [video]",
+          "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+          "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements",
+          "Anthropic refuses to give the UK Parliament an unredacted METR safety report"
+        ]
+      },
+      {
+        "batch": 4,
+        "size": 2,
+        "passed": [
+          "Flux 3.1 Image",
+          "Show HN: A universal CLI for image, video, and audio generation"
+        ],
+        "dropped": []
+      }
+    ],
+    "survivors": 14,
+    "final_skipped": [
+      {
+        "title": "How to Make Video Ads with Claude (Full Workflow + Prompts)",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Show HN: AI tools that run in browser via WebGPU with no uploads",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Show HN: A universal CLI for image, video, and audio generation",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "3 Gemini holiday trends — and prompts to try",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Introducing mid-conversation instructions in the Gemini API",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Best AI Video Ad Tools for Small Business in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "9 Best AI Meme Generators in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "6 Best AI Video Background Removers in 2026 (Compared)",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "7 Best AI Headshot Generators",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+        "event": "YouTube AI 수익화 정책 및 목소리 복제 감지 도입",
+        "reason": "유튜브가 완벽한 AI 생성 음원의 수익 배분을 제외하고 가수의 목소리 복제 감지 기능을 도입하여 수익화 정책에 직결되는 중요한 소식입니다."
+      },
+      {
+        "title": "Flux 3.1 Image",
+        "event": "Flux 3.1 업데이트 출시",
+        "reason": "창작자들이 많이 사용하는 이미지 생성 모델인 FLUX의 3.1 업데이트 소식으로 제작 화질 및 성능 개선에 직결됩니다."
+      },
+      {
+        "title": "Meet Higgsfield Isekai: Turn Your Photos into a Personal Cartoon Gift",
+        "event": "Higgsfield Isekai 신규 기능 출시",
+        "reason": "사진 한 장으로 애니메이션 숏폼 연출 영상을 만들 수 있는 새로운 기능으로 숏폼 콘텐츠에 바로 활용하기 좋습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 1,
+    "chosen": [
+      {
+        "title": "개업 첫날 옆집 칼국수 할머니가 의자에 앉아 한 일 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1674565,
+        "genre": "작품",
+        "reason": "제목과 설명에 '#AI드라마' 및 'AI로 제작한 창작 드라마' 명시됨."
+      },
+      {
+        "title": "사진 한 장으로 만든 AI 영상｜반포퀸 토·일 휴무, 월요일에 만나요! #반포퀸 #중년여성패션 #반포",
+        "channel": "반포퀸 LIVE TV ",
+        "views": 2108,
+        "genre": "정보 전달",
+        "reason": "설명에 '사진 한 장으로 AI 영상을 만들어 보았습니다' 명시됨."
+      }
+    ],
+    "labels": [
+      {
+        "title": "개업 첫날 옆집 칼국수 할머니가 의자에 앉아 한 일 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1674565,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마' 및 'AI로 제작한 창작 드라마' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "100일의 거짓말, 마지막 사진이 눈물 나는 이유!  #100일의거짓말결말, #엔딩크레딧, #드라마명장면 #이가경, #김태웅",
+        "channel": "트롯궁금해",
+        "views": 1591802,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI 로 제작되었음을 알려드립니다' 명시됨.",
+        "kept": false
+      },
+      {
+        "title": "사돈 뺨 때린 시어머니, 친정아빠의 참교육",
+        "channel": "명작가의 숏드라마",
+        "views": 1496306,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 창작 드라마' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "편의점 바깥 불을 열두 시까지 켜 두기 시작한 사장님 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1278172,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마' 및 'AI로 제작한 창작 드라마' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "(AI) 민심이 창나면 나는 이런 선택을 해버려",
+        "channel": "이딴게",
+        "views": 1223630,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '(AI)', 'AI영상입니다' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "새로운 밈이 생겨버린 홀란드",
+        "channel": "들었어?",
+        "views": 1066443,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 관련 내용(AI 합성 영상)을 언급하며 홀란드 소식을 다룸.",
+        "kept": false
+      },
+      {
+        "title": "AI 컨닝 잡는 2036년 수능 미래",
+        "channel": "복덩이",
+        "views": 1035106,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 설명에 AI와 무관하게 AI 안경 컨닝 상황극을 다룸.",
+        "kept": false
+      },
+      {
+        "title": "시누이 때문에 폭발한 며느리",
+        "channel": "웁스드라마 OOPS DRAMA",
+        "views": 867131,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '본 영상은 AI 기술을 활용하여 제작한 창작 드라마입니다' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "상견례에서 정비공 아버지를 무시한 예비 시어머니 | 인생의 품격 EP.03",
+        "channel": "AI 웃참극장",
+        "views": 866217,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '본 영상은 AI 기술을 활용하여 제작한 창작 드라마이며' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "KBS 사극 보다가 너무나 답답했던 시청자가 한 행동..ㅋㅋㅋ",
+        "channel": "잡동샤니",
+        "views": 854947,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI와 관련된 언급 없음.",
+        "kept": false
+      },
+      {
+        "title": "할머니가 버스를 3분동안 붙잡은 이유#AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 817339,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '#AI가상인물' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "뷔페에서 욕심내던 손님의 최후... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 754112,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '#ai드라마' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "'A' 100번에 무너진 AI… 웃다가 갑자기 '섬뜩한 모습' / KNN",
+        "channel": "KNN NEWS",
+        "views": 737013,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 'Emma'에 관한 이슈를 다룬 뉴스 영상.",
+        "kept": false
+      },
+      {
+        "title": "와인바 사장님도 가수도 배우도 부른 AI 머무르의 꿈꾸던어른이되었나요",
+        "channel": "온:잇",
+        "views": 704038,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI가 시작한 커버 노래 영상을 커버해 이어 부른 영상.",
+        "kept": false
+      },
+      {
+        "title": "\"진짜 스님인 줄 알았는데…\" 3천만 뷰 터진 영상의 반전 / KNN",
+        "channel": "KNN NEWS",
+        "views": 585473,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI로 만든 스님 곡예 영상 소식을 다룬 뉴스.",
+        "kept": false
+      },
+      {
+        "title": "너같은 놈한테는 안팔거야 #시니어드라마 #시니어 #ai드라마",
+        "channel": "웃음가득",
+        "views": 559653,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '#ai드라마' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "나라마다 '감성' 다르다는 AI 노래 ㅋㅋㅋ",
+        "channel": "요즘밈",
+        "views": 544607,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 노래와 관련된 밈 내용을 다룸.",
+        "kept": false
+      },
+      {
+        "title": "김치 담궈온 어머니 문전박대한 아들 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 510630,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '| AI드라마 |' 및 'AI로 제작한 창작 드라마입니다' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "'A' 100번 말해보라고 시켰더니 AI가 보인 소름돋는 행동 ㄷㄷ (불쾌한 골짜기) #shorts",
+        "channel": "파이네러 FineError",
+        "views": 490343,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 실시간 아바타 엠마의 소름돋는 현상에 관한 설명 영상.",
+        "kept": false
+      },
+      {
+        "title": "'100일의 거짓말' 송지효, 짧은 등장에 남긴 긴 여운 #송지효, #100일의거짓말, #이애영, #김유정, #진선규",
+        "channel": "트롯궁금해",
+        "views": 451369,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI 로 제작되었음을 알려드립니다' 명시됨.",
+        "kept": false
+      },
+      {
+        "title": "⭐ 케이팝 데몬 헌터스 Vol.3 Soda Pop (AI 실사화) / KPop Demon Hunters K-POP デーモン・ハンターズ 케데헌[AI 영상]",
+        "channel": "안젤로 ANGELO",
+        "views": 22629,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '[AI 영상]', '팬이 제작한 AI 실사 컨셉 영상' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "사진 한 장으로 만든 AI 영상｜반포퀸 토·일 휴무, 월요일에 만나요! #반포퀸 #중년여성패션 #반포",
+        "channel": "반포퀸 LIVE TV ",
+        "views": 2108,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "설명에 '사진 한 장으로 AI 영상을 만들어 보았습니다' 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "Fable 5.2와 힉스필드로 만든 1분 SF 단편",
+        "channel": "피프",
+        "views": 1982,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성이름 도구 '힉스필드'와 '#AI영화'가 명시됨.",
+        "kept": true
+      },
+      {
+        "title": "따라가기 벅찰 정도로 빠르게 업데이트되는 AI에이전트 (클로드 오퍼스 넥스트? Artifacts, Sheets, 제미나이 Neon)12월1주차 업데이트",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 1552,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제미나이 등 AI 에이전트 업데이트 및 활용 사례를 설명하는 정보 전달 영상.",
+        "kept": true
+      },
+      {
+        "title": "Claude Code에 힉스필드 연결, 명령어 한 줄이면 끝 #ClaudeCode #MCP #shorts",
+        "channel": "해시랩 | AI로 직접 만들어보는 채널",
+        "views": 1507,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 생성 도구 '힉스필드' 연결 사용법을 설명하는 정보 전달 영상.",
+        "kept": true
+      },
+      {
+        "title": "깐지와 함께 춤을😽🕺 #wassup #고양이 #힉스필드 #dance",
+        "channel": "유유찬",
+        "views": 1501,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 AI 영상 도구 이름인 '힉스필드'가 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "클로드(Claude)로 그림 파일 한 장 없이 코드만으로 애니? (힉스필드 긴장 해라)",
+        "channel": "누도움 | 누군가에게는 도움이 되겠지",
+        "views": 1336,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "클로드와 AI 영상 도구 '힉스필드'를 언급하며 코드 애니 제작기를 다룸.",
+        "kept": true
+      },
+      {
+        "title": "어머니는 소련 로켓을 설계했다, 아들은 힉스필드를 만들었다",
+        "channel": "CEO 비하인드",
+        "views": 1335,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구 '힉스필드' 창립자 알렉스 마시라보프의 비하인드 스토리 해설 영상.",
+        "kept": false
+      },
+      {
+        "title": "생각이 막힐 땐 힉스필드 #genjutsu 💃🏻🧩",
+        "channel": "LEE01",
+        "views": 1324,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 영상 도구 이름 '힉스필드'와 'AI 인플루언서' 언급이 있음.",
+        "kept": false
+      },
+      {
+        "title": "사진 1장·3,400원으로 드라마부터 카체이스까지 — 2026년 11월 AI 영상 4대장",
+        "channel": "AI Trend",
+        "views": 1316,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "Kling, Seedance 등 최신 AI 영상 모델 사용법을 다룬 정보 전달 영상.",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Flux 3.1 Image",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Meet Higgsfield Isekai: Turn Your Photos into a Personal Cartoon Gift",
+      "source": "Higgsfield",
+      "first_ok": false,
+      "first_problems": [
+        "why에 '무료 체험으로'라는 근거에 없는 가격 정보가 포함되어 있습니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "개업 첫날 옆집 칼국수 할머니가 의자에 앉아 한 일 #AI드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "사진 한 장으로 만든 AI 영상｜반포퀸 토·일 휴무, 월요일에 만나요! #반포퀸 #중년여성패션 #반포",
+      "source": "YouTube",
+      "first_ok": false,
+      "first_problems": [
+        "why의 '무료 또는 저렴한 도구를 활용해'는 근거에서 뒷받침되지 않습니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    }
+  ]
+}
