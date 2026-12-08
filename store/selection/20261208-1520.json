@@ -1,0 +1,540 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Meet Happy Wan on Higgsfield: How It Works and What You Get",
+          "Higgsfield Arena Prompt Battle: A $500,000 AI Video Contest",
+          "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+          "Harness Adapters for All, Now!"
+        ],
+        "dropped": [
+          "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "Sans AI font turns scraped web text into gibberish for AI bots",
+          "Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz",
+          "Interac reports AI-assisted data breach",
+          "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+          "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+          "10 Best AI Tools for Ad Creative Testing in 2026",
+          "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Alibaba Cloud unveils HappyWan, a 45-second native audio-video diffusion model",
+          "Tidal is getting rid of 29 million AI songs nobody asked for",
+          "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+          "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules"
+        ],
+        "dropped": [
+          "Ars Live: How to make sure AI benefits society",
+          "They're Sacrificing Everything for the AI Bubble [video]",
+          "5 Best AI Music Video Generators",
+          "When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography and Being Human [video]",
+          "10 Best Enterprise AI Video Platforms in 2026",
+          "Burj Khalifa builder bets on AI agents and warns labs they'll face lawsuits if they can't keep their models in check",
+          "Show HN: A dedicated inbox for code review",
+          "8 Best Canva Alternatives for AI Videos and Images"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 9,
+        "passed": [
+          "Show HN: A universal CLI for image, video, and audio generation",
+          "Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
+          "Best AI Video Ad Tools for Small Business in 2026",
+          "9 Best AI Meme Generators in 2026"
+        ],
+        "dropped": [
+          "Investor Marc Ganzi blasts Germany's 50 percent renewable rule for data centers while warning the US grid is tapped out",
+          "The NSA just exposed the whole AI shitshow [video]",
+          "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+          "Show HN: VisualCI – Open-source visual review for screenshots and PDFs",
+          "Show HN: GitVolt 2.0, rewritten using GPUI for massive performance improvements"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "Alibaba Cloud unveils HappyWan, a 45-second native audio-video diffusion model",
+        "why": "같은 사건(Higgsfield Happy Wan 모델 출시)"
+      },
+      {
+        "title": "Higgsfield Arena Prompt Battle: A $500,000 AI Video Contest",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Harness Adapters for All, Now!",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "G42 CEO Peng Xiao warns global AI rules will arrive too late to stop a major cybersecurity or biotech incident",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Anthropic CEO Amodei says an investor used \"mafia-style threats\" to fight state safety rules",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Best AI Video Ad Tools for Small Business in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "9 Best AI Meme Generators in 2026",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Meet Happy Wan on Higgsfield: How It Works and What You Get",
+        "event": "Higgsfield Happy Wan 모델 출시",
+        "reason": "최대 45초의 음성 동시 생성 비디오 및 편집 기능 등 숏폼 제작에 즉시 활용할 수 있는 새로운 생성 모델 소식입니다."
+      },
+      {
+        "title": "Show HN: A universal CLI for image, video, and audio generation",
+        "event": "Universal CLI 영상/이미지 생성 도구",
+        "reason": "이미지, 비디오, 오디오 생성을 단일 CLI 도구로 손쉽게 다룰 수 있어 작업 효율을 높여줍니다."
+      },
+      {
+        "title": "Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
+        "event": "비주얼 QR 코드 생성 도구",
+        "reason": "이미지 기반의 비주얼 QR 코드를 생성해 숏폼 및 마케팅 이미지 제작에 이색적인 요소로 활용할 수 있습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "(AI) 민심이 창나면 나는 이런 선택을 해버려",
+        "channel": "이딴게",
+        "views": 1422344,
+        "genre": "밈",
+        "reason": "설명에 '실제 영상이 아닌 AI영상입니다'라고 명시되어 있음"
+      },
+      {
+        "title": "MAGI-2 vs 씨댄스2.5 - AI액션씬, 3D애니메이션, 말하기 성능 비교 (1분)",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 2329,
+        "genre": "정보 전달",
+        "reason": "제목에 AI 생성 도구 시댄스가 포함되어 있음"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI인가 사실인가? 반박못할 증거나오고 있는 저스틴,유하 SM커플 #쇼츠 #shorts",
+        "channel": "결말뭐지",
+        "views": 1550991,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "(AI) 민심이 창나면 나는 이런 선택을 해버려",
+        "channel": "이딴게",
+        "views": 1422344,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '실제 영상이 아닌 AI영상입니다'라고 명시되어 있음",
+        "kept": true
+      },
+      {
+        "title": "새로운 밈이 생겨버린 홀란드",
+        "channel": "들었어?",
+        "views": 1173961,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "시누이 때문에 폭발한 며느리",
+        "channel": "웁스드라마 OOPS DRAMA",
+        "views": 967084,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '본 영상은 AI 기술을 활용하여 제작한 창작 드라마입니다'라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "AI로 학습시킨 카트 근황",
+        "channel": "테드TV",
+        "views": 948989,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI 논란 이후 파묘된 캐릭터들",
+        "channel": "김블루",
+        "views": 891644,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "할머니가 버스를 3분동안 붙잡은 이유#AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 881912,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI가상인물이 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "실제 사진과 AI 사진 구별법",
+        "channel": "쇼츠픽",
+        "views": 845764,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "뷔페에서 욕심내던 손님의 최후... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 813775,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "우리가 김장을 함께 해야 하는 이유 #쇼츠드라마 #가족 #감동 #김장",
+        "channel": "굿럭 드라마",
+        "views": 809856,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "'A' 100번에 무너진 AI… 웃다가 갑자기 '섬뜩한 모습' / KNN",
+        "channel": "KNN NEWS",
+        "views": 745865,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "쌀밥을 싸가면 혼나던 그시절 #시니어 #ai드라마 #시니어드라마",
+        "channel": "추억가득",
+        "views": 670127,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "\"진짜 스님인 줄 알았는데…\" 3천만 뷰 터진 영상의 반전 / KNN",
+        "channel": "KNN NEWS",
+        "views": 651547,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "너같은 놈한테는 안팔거야 #시니어드라마 #시니어 #ai드라마",
+        "channel": "웃음가득",
+        "views": 636545,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "마지막 운행하는 날 #시니어 #ai드라마 #시니어드라마 #드라마",
+        "channel": "감동가득",
+        "views": 613613,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "고깃집 먹튀 손님, 사장님이 붙잡은 이유",
+        "channel": "쇼츠왕 김머슴",
+        "views": 556242,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 연출한 AI 드라마입니다' 및 태그 #AI드라마가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "귀로 기계를 보던 선반공에게 건네진 주황 귀마개 #AI드라마",
+        "channel": "두둠칫",
+        "views": 545589,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 포함되어 있고 설명에 AI 생성 도구 MiniMax가 언급되어 있음",
+        "kept": true
+      },
+      {
+        "title": "사돈에게 X 뿌린 시어머니, 시원한 참교육 #사이다 #시니어드라마 #시댁",
+        "channel": "이영웅 인생실화극장",
+        "views": 529773,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '창작 AI 숏드라마입니다'라고 명시되어 있음",
+        "kept": true
+      },
+      {
+        "title": "'100일의 거짓말' 송지효, 짧은 등장에 남긴 긴 여운 #송지효, #100일의거짓말, #이애영, #김유정, #진선규",
+        "channel": "트롯궁금해",
+        "views": 476177,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI 로 제작되었음을 알려드립니다'라고 기술되어 있음",
+        "kept": true
+      },
+      {
+        "title": "\"둘 다 메인보컬?!\" 리센느 미나미·리브, 원곡자 산과 AI 칼군무 일치율 측정해봄 #리센느 #미나미 #리브 #산 #ATEEZ #BAD #칼군무",
+        "channel": "정신차려야돼",
+        "views": 428695,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "[힉스필드 젠주추#3]검은스커트의 복수전!미녀들의 뺨때리기 대결(A Slapping Contest Between Beautiful Women) #higgsfieldgenjutsu",
+        "channel": "AI TECH LAB",
+        "views": 34014,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성 도구인 힉스필드(higgsfield)가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "⭐ 케이팝 데몬 헌터스 Vol.3 Soda Pop (AI 실사화) / KPop Demon Hunters K-POP デーモン・ハンターズ 케데헌[AI 영상]",
+        "channel": "안젤로 ANGELO",
+        "views": 28473,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '[AI 영상]', '팬이 제작한 AI 실사 컨셉 영상'이라고 기술되어 있음",
+        "kept": true
+      },
+      {
+        "title": "다음 클로드 학습 미룬 앤트로픽 CEO \"업계는 너무 오래 거짓말했다\"",
+        "channel": "원장코딩",
+        "views": 9462,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "Fable 5.2와 힉스필드로 만든 1분 SF 단편",
+        "channel": "피프",
+        "views": 4757,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 도구 이름인 힉스필드와 #AI영화 태그가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "취업 대신 회사 만든 20대 #AI #창업 #취업",
+        "channel": "사업가 전주훈",
+        "views": 4167,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "MAGI-2 vs 씨댄스2.5 - AI액션씬, 3D애니메이션, 말하기 성능 비교 (1분)",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 2329,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성 도구 시댄스가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 구독 중이라면 확인하세요⚡시댄스 2.5에 쓴 크레딧, 최대 100% 돌려받습니다 (12/8 적립 마감)",
+        "channel": "닥또리",
+        "views": 2077,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 도구 이름인 힉스필드와 시댄스가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "푸흡 뭐하니 #힉스필드 #genjutsu",
+        "channel": "해시랩 | AI로 직접 만들어보는 채널",
+        "views": 1738,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성 도구 힉스필드(#힉스필드)가 표기되어 있음",
+        "kept": false
+      },
+      {
+        "title": "따라가기 벅찰 정도로 빠르게 업데이트되는 AI에이전트 (클로드 오퍼스 넥스트? Artifacts, Sheets, 제미나이 Neon)12월1주차 업데이트",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 1694,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 이름인 제미나이(Gemini)가 언급되어 있음",
+        "kept": true
+      },
+      {
+        "title": "EBS AI이솦 무료 이미지 생성, 제미나이 나노바나나2가 맞을까? 한글이 깨진 이유",
+        "channel": "오토프로그 ",
+        "views": 1677,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 도구 이름인 제미나이(Gemini) 및 나노바나나가 포함되어 있음",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Meet Happy Wan on Higgsfield: How It Works and What You Get",
+      "source": "Higgsfield",
+      "first_ok": false,
+      "first_problems": [
+        "summary의 '해피필드'는 근거에 없는 잘못된 표현입니다(플랫폼 이름은 Higgsfield/힉스필드)."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "Show HN: A universal CLI for image, video, and audio generation",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Show HN: Picture as a QR Code – Visual QR Code Generator (Image Fills the Code)",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "(AI) 민심이 창나면 나는 이런 선택을 해버려",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "MAGI-2 vs 씨댄스2.5 - AI액션씬, 3D애니메이션, 말하기 성능 비교 (1분)",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
