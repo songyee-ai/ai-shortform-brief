@@ -1,0 +1,537 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+          "Introducing Nano Banana 3 on Higgsfield",
+          "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "How to Make a Talking AI Avatar in 2026 (Full Guide)"
+        ],
+        "dropped": [
+          "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+          "Amazon rolls out delivery robots again for deliveries to Texas customers",
+          "Meredith Whittaker on Privacy and Challenging the Inevitability of AI [video]",
+          "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "Post-quantum SSH on the Hub",
+          "Microsoft president says AI models converse using \"language\" humans don't understand",
+          "AI tries pronouncing WWE and goes insane for 2 minutes [video]"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Happy Wan Prompt Guide: Prompting and Settings that Work",
+          "Higgsfield Arena Prompt Battle: A $500,000 AI Video Contest",
+          "New York Times sues SpaceX to stop Grok from stealing news in real time",
+          "Higgsfield Surpasses $1.5 Billion in Annualized Revenue"
+        ],
+        "dropped": [
+          "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "Harness Adapters for All, Now!",
+          "Anthropic tells companies to check whether simple code will do before building an AI agent",
+          "Interac reports AI-assisted data breach",
+          "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+          "Car prices to tick up as AI data centers gobble up chips needed by automakers",
+          "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+          "AI systems raise more money and collect more signatures than seasoned pros"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 11,
+        "passed": [
+          "Google unveils Nano Banana 3 image model supporting transparency and layers",
+          "Alibaba Cloud unveils HappyWan, a 45-second native audio-video diffusion model",
+          "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+          "Nano Banana 3 brings new image tools to Gemini"
+        ],
+        "dropped": [
+          "They're Sacrificing Everything for the AI Bubble [video]",
+          "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+          "Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern",
+          "When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography and Being Human [video]",
+          "Show HN: A dedicated inbox for code review",
+          "Show HN: Minimail – A Gmail client for multiple accounts and AI agents",
+          "Show HN: VisualCI – Open-source visual review for screenshots and PDFs"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "Introducing Nano Banana 3 on Higgsfield",
+        "why": "같은 사건(Nano Banana 3 출시)"
+      },
+      {
+        "title": "Happy Wan Prompt Guide: Prompting and Settings that Work",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Higgsfield Arena Prompt Battle: A $500,000 AI Video Contest",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Suno wants to label AI music by human effort but won't explain how it measures creativity",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Higgsfield Surpasses $1.5 Billion in Annualized Revenue",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Nano Banana 3 brings new image tools to Gemini",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+        "event": "Nano Banana 3 출시",
+        "reason": "이미지를 최대 6개 레이어와 편집 가능한 SVG로 분리해 주는 구글의 신규 이미지 모델 Nano Banana 3 출시 소식으로 숏폼 썸네일 및 그래픽 제작에 매우 유용합니다."
+      },
+      {
+        "title": "How to Make a Talking AI Avatar in 2026 (Full Guide)",
+        "event": "힉스필드 AI 아바타 제작 가이드",
+        "reason": "AI 아바타에 목소리를 입히고 립싱크 영상을 쉽게 제작할 수 있는 최신 단계별 가이드를 제공합니다."
+      },
+      {
+        "title": "Alibaba Cloud unveils HappyWan, a 45-second native audio-video diffusion model",
+        "event": "알리바바 HappyWan 출시",
+        "reason": "알리바바 클라우드가 선보인 45초 분량의 오디오-비디오 동시 생성 AI 모델 HappyWan 소식으로 신규 생성 도구 선택 폭을 넓혀줍니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "뷔페에서 욕심내던 손님의 최후... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 845066,
+        "genre": "작품",
+        "reason": "태그에 #ai드라마 사용"
+      },
+      {
+        "title": "구글 이미지 AI 찐 맛집, 나노바나나 3 | 구글이 새로 공개한 이미지 모델 #AI #나노바나나",
+        "channel": "찐AI",
+        "views": 3102,
+        "genre": "정보 전달",
+        "reason": "제목과 설명에 AI 생성 모델 나노바나나3(Nano Banana 3) 해설"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI인가 사실인가? 반박못할 증거나오고 있는 저스틴,유하 SM커플 #쇼츠 #shorts",
+        "channel": "결말뭐지",
+        "views": 1557710,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "새로운 밈이 생겨버린 홀란드",
+        "channel": "들었어?",
+        "views": 1179382,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI로 학습시킨 카트 근황",
+        "channel": "테드TV",
+        "views": 1048270,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI로 학습시킨' 내용 언급",
+        "kept": false
+      },
+      {
+        "title": "AI 논란 이후 파묘된 캐릭터들",
+        "channel": "김블루",
+        "views": 895667,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 'AI 논란' 언급",
+        "kept": false
+      },
+      {
+        "title": "뷔페에서 욕심내던 손님의 최후... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 845066,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "우리가 김장을 함께 해야 하는 이유 #쇼츠드라마 #가족 #감동 #김장",
+        "channel": "굿럭 드라마",
+        "views": 816086,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "쌀밥을 싸가면 혼나던 그시절 #시니어 #ai드라마 #시니어드라마",
+        "channel": "추억가득",
+        "views": 762714,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "마지막 운행하는 날 #시니어 #ai드라마 #시니어드라마 #드라마",
+        "channel": "감동가득",
+        "views": 748276,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "\"진짜 스님인 줄 알았는데…\" 3천만 뷰 터진 영상의 반전 / KNN",
+        "channel": "KNN NEWS",
+        "views": 705587,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명과 태그에 #ai 언급",
+        "kept": false
+      },
+      {
+        "title": "너같은 놈한테는 안팔거야 #시니어드라마 #시니어 #ai드라마",
+        "channel": "웃음가득",
+        "views": 688316,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "암행어사 제18화 | 가짜 어사 등장! 마패를 잃어버린 암행어사 #shorts #ai드라마 #드라마 #암행어사",
+        "channel": "AI 백만 스튜디오",
+        "views": 626490,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명, 태그에 #ai드라마, AI 백만 스튜디오 명시",
+        "kept": true
+      },
+      {
+        "title": "사돈에게 X 뿌린 시어머니, 시원한 참교육 #사이다 #시니어드라마 #시댁",
+        "channel": "이영웅 인생실화극장",
+        "views": 575869,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 숏드라마' 제작 명시",
+        "kept": true
+      },
+      {
+        "title": "고깃집 먹튀 손님, 사장님이 붙잡은 이유",
+        "channel": "쇼츠왕 김머슴",
+        "views": 568559,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 드라마' 및 태그 #AI드라마 명시",
+        "kept": true
+      },
+      {
+        "title": "귀로 기계를 보던 선반공에게 건네진 주황 귀마개 #AI드라마",
+        "channel": "두둠칫",
+        "views": 547005,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #AI드라마 및 설명에 MiniMax H3로 제작 명시",
+        "kept": true
+      },
+      {
+        "title": "\"둘 다 메인보컬?!\" 리센느 미나미·리브, 원곡자 산과 AI 칼군무 일치율 측정해봄 #리센느 #미나미 #리브 #산 #ATEEZ #BAD #칼군무",
+        "channel": "정신차려야돼",
+        "views": 461194,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 'AI 칼군무' 언급",
+        "kept": false
+      },
+      {
+        "title": "음식을 하나도 남김없이 시누이 싸주라는 시어머니... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 419690,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "새벽 청소 마치고 작업복 그대로 온 손님을 막은 분양 실장의 최후 #시니어드라마 #드라마 #ai드라마",
+        "channel": "오뚜기3분드라마",
+        "views": 384662,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "\"한 번만 말합니다\" 후배 가족 건드린 경호원들의 최후 #ai드라마 #참교육",
+        "channel": "귀환극장",
+        "views": 355797,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마 사용",
+        "kept": true
+      },
+      {
+        "title": "결혼식 대기실에 서류 봉투를 던진 시어머니의 최후 (1부) #쇼츠드라마 #시니어쇼츠 #고부갈등",
+        "channel": "살림살이",
+        "views": 347487,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI 해킹 10번 중 3번 성공 = 100% 뚫린다 #shorts",
+        "channel": "특이점탐구생활",
+        "views": 325412,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI 해킹' 및 AI 보안 관련 해설",
+        "kept": false
+      },
+      {
+        "title": "[힉스필드 젠주추#3]검은스커트의 복수전!미녀들의 뺨때리기 대결(A Slapping Contest Between Beautiful Women) #higgsfieldgenjutsu",
+        "channel": "AI TECH LAB",
+        "views": 53393,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성 도구 이름 힉스필드(Higgsfield) 사용",
+        "kept": true
+      },
+      {
+        "title": "⭐ 케이팝 데몬 헌터스 Vol.3 Soda Pop (AI 실사화) / KPop Demon Hunters K-POP デーモン・ハンターズ 케데헌[AI 영상]",
+        "channel": "안젤로 ANGELO",
+        "views": 30065,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI 실사화', 'AI 영상' 명시",
+        "kept": true
+      },
+      {
+        "title": "RUNWAY BABY EP.5.5 런웨이 베이비 ✈️ #blseries #aibl #blshorts",
+        "channel": "Beluluga Film",
+        "views": 12020,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #aibl 및 설명에 AI BL series 명시",
+        "kept": true
+      },
+      {
+        "title": "마지막까지 버티는 강아지는? 😴🐶 #shorts #힉스필드",
+        "channel": "해시랩 | AI로 직접 만들어보는 채널",
+        "views": 6600,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 AI 생성 도구 이름 힉스필드 사용",
+        "kept": true
+      },
+      {
+        "title": "Fable 5.2와 힉스필드로 만든 1분 SF 단편",
+        "channel": "피프",
+        "views": 5373,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성 도구 이름 힉스필드 사용",
+        "kept": true
+      },
+      {
+        "title": "취업 대신 회사 만든 20대 #AI #창업 #취업",
+        "channel": "사업가 전주훈",
+        "views": 4248,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI로 만든 회사' 언급",
+        "kept": false
+      },
+      {
+        "title": "구글 이미지 AI 찐 맛집, 나노바나나 3 | 구글이 새로 공개한 이미지 모델 #AI #나노바나나",
+        "channel": "찐AI",
+        "views": 3102,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 모델 나노바나나3(Nano Banana 3) 해설",
+        "kept": true
+      },
+      {
+        "title": "EBS AI이솦 무료 이미지 생성, 제미나이 나노바나나2가 맞을까? 한글이 깨진 이유",
+        "channel": "오토프로그 ",
+        "views": 2240,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 이미지 생성 모델 나노바나나2, 제미나이 언급",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 구독 중이라면 확인하세요⚡시댄스 2.5에 쓴 크레딧, 최대 100% 돌려받습니다 (12/8 적립 마감)",
+        "channel": "닥또리",
+        "views": 2153,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 도구 힉스필드, 시댄스 언급 및 정보 전달",
+        "kept": true
+      },
+      {
+        "title": "뒤집어 놓으심ㅋㅋㅋ#연애의조건#힉스필드#ai",
+        "channel": "도전 김하정!",
+        "views": 2038,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성 도구 힉스필드 및 #ai 사용",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "How to Make a Talking AI Avatar in 2026 (Full Guide)",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Alibaba Cloud unveils HappyWan, a 45-second native audio-video diffusion model",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "뷔페에서 욕심내던 손님의 최후... #시니어 #시니어드라마 #ai드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "구글 이미지 AI 찐 맛집, 나노바나나 3 | 구글이 새로 공개한 이미지 모델 #AI #나노바나나",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
