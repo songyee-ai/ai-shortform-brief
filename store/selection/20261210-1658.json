@@ -1,0 +1,539 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+          "How to Upscale Any Video with AI (Step-by-Step)",
+          "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "Best AI Video Platforms with Dedicated Support and Onboarding for Teams"
+        ],
+        "dropped": [
+          "Try your Google AI Ultra plan in eligible coding agents",
+          "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "OpenAI's ChatGPT text watermark is too unreliable for everyday use",
+          "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+          "We’re co-designing an AI research assistant for policymakers.",
+          "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "The CIA is reportedly sharing top-secret intelligence with private US AI companies for the first time",
+          "AI and Society: The Future of Math [video]"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "How to Access MiniMax H3 in 2026",
+          "Best Platforms to Use Happy Wan in 2026",
+          "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+          "Join Google and Kaggle’s new AI Evaluation Intensive"
+        ],
+        "dropped": [
+          "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "OpenAI says its internal model's compute-driven jump unlocks \"exciting frontier capabilities\"",
+          "Automating a Korean lawmaker's office: 1,049 graduation videos, not AI-generated",
+          "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "SPECTER3: Embeddings for scientific search and patent retrieval",
+          "Meredith Whittaker on Privacy and Challenging the Inevitability of AI [video]",
+          "Post-quantum SSH on the Hub",
+          "Higgsfield Appoints Amy Shapero as Its First Chief Financial Officer"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 12,
+        "passed": [
+          "Introducing Nano Banana 3 on Higgsfield",
+          "Happy Wan Prompt Guide: Prompting and Settings that Work",
+          "Higgsfield Arena Prompt Battle: A $500,000 AI Video Contest",
+          "Nano Banana 3 brings new image tools to Gemini"
+        ],
+        "dropped": [
+          "Gemini 4 Carbon nears human practice gains on Earthborne Rangers",
+          "AI tries pronouncing WWE and goes insane for 2 minutes [video]",
+          "Unclear ownership and superficial security checks leave companies weeks behind AI-driven attackers, SACR finds",
+          "Interac reports AI-assisted data breach",
+          "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+          "Higgsfield Surpasses $1.5 Billion in Annualized Revenue",
+          "They're Sacrificing Everything for the AI Bubble [video]",
+          "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+        ]
+      },
+      {
+        "batch": 4,
+        "size": 1,
+        "passed": [],
+        "dropped": [
+          "Show HN: Minimail – A Gmail client for multiple accounts and AI agents"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+        "why": "같은 사건(Nano Banana 3 모델 출시)"
+      },
+      {
+        "title": "Nano Banana 3 brings new image tools to Gemini",
+        "why": "같은 사건(Nano Banana 3 모델 출시)"
+      },
+      {
+        "title": "How to Upscale Any Video with AI (Step-by-Step)",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Happy Wan Prompt Guide: Prompting and Settings that Work",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Best Platforms to Use Happy Wan in 2026",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Higgsfield Arena Prompt Battle: A $500,000 AI Video Contest",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Best AI Video Platforms with Dedicated Support and Onboarding for Teams",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "How to Access MiniMax H3 in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+        "event": "Ideogram 4.6 Dev 출시",
+        "reason": "이미지 편집을 고품질로 자유롭게 수행할 수 있는 오픈웨이트 모델 출시 소식으로 즉시 활용도가 높습니다."
+      },
+      {
+        "title": "Introducing Nano Banana 3 on Higgsfield",
+        "event": "Nano Banana 3 모델 출시",
+        "reason": "Higgsfield 플랫폼에서 고해상도 이미지 및 투명 배경 편집 기능을 제공하는 신규 모델 소식입니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "아내는 석 달째 저녁마다 차려입고 노래교실에 갔습니다 #AI드라마",
+        "channel": "두둠칫",
+        "views": 2341040,
+        "genre": "작품",
+        "reason": "설명에 이 영상은 AI로 제작한 창작 드라마라고 밝히고 있다."
+      },
+      {
+        "title": "#광고 도면 한 장에서 3D 게임까지. 클로드 + 블렌더 + 힉스필드 해피완 워크플로우입니다.",
+        "channel": "릴스 드래곤",
+        "views": 15021,
+        "genre": "정보 전달",
+        "reason": "설명에 힉스필드 도구와 워크플로우를 설명하고 있다."
+      }
+    ],
+    "labels": [
+      {
+        "title": "친구한테 거짓말했는데 테슬라한테 좀 감동받음",
+        "channel": "MuskLab",
+        "views": 2937874,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 테슬라 AI 그록이 언급되지만 영상 자체는 사람이 찍은 일상 영상이므로 AI 무관이다.",
+        "kept": false
+      },
+      {
+        "title": "아내는 석 달째 저녁마다 차려입고 노래교실에 갔습니다 #AI드라마",
+        "channel": "두둠칫",
+        "views": 2341040,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 이 영상은 AI로 제작한 창작 드라마라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI인가 사실인가? 반박못할 증거나오고 있는 저스틴,유하 SM커플 #쇼츠 #shorts",
+        "channel": "결말뭐지",
+        "views": 1565019,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 연예인 커플 이슈를 다루고 있으며 AI 제작 언급이 없다.",
+        "kept": false
+      },
+      {
+        "title": "두 시 넘어 오던 작업복 손님의 빈 김치 종지 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1362502,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 이 영상은 AI로 제작한 창작 드라마이며 Made with MiniMax H3라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI 논란 이후 파묘된 캐릭터들",
+        "channel": "김블루",
+        "views": 907247,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 게임/방송 관련 내용이며 AI로 만들었다는 근거가 없다.",
+        "kept": false
+      },
+      {
+        "title": "마지막 운행하는 날 #시니어 #ai드라마 #시니어드라마 #드라마",
+        "channel": "감동가득",
+        "views": 856244,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 ai드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "쌀밥을 싸가면 혼나던 그시절 #시니어 #ai드라마 #시니어드라마",
+        "channel": "추억가득",
+        "views": 849919,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 ai드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "너같은 놈한테는 안팔거야 #시니어드라마 #시니어 #ai드라마",
+        "channel": "웃음가득",
+        "views": 761401,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 ai드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "차무식이 먼저 쐈다면? 카지노 결말, AI로 다시 만들었습니다 (AI 팬필름)",
+        "channel": "천은영 ",
+        "views": 713204,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 드라마 결말을 AI로 만들었다고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "암행어사 제18화 | 가짜 어사 등장! 마패를 잃어버린 암행어사 #shorts #ai드라마 #드라마 #암행어사",
+        "channel": "AI 백만 스튜디오",
+        "views": 635909,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 ai드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "사돈에게 X 뿌린 시어머니, 시원한 참교육 #사이다 #시니어드라마 #시댁",
+        "channel": "이영웅 인생실화극장",
+        "views": 606392,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 창작 AI 숏드라마라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "\"어르신 돈은 안 받습니다\" 매주 찾아오는 할아버지에게 계산을 거부한 중국집 사장의 정체 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마 #감동드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 586126,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI가상인물과 시니어드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "귀로 기계를 보던 선반공에게 건네진 주황 귀마개 #AI드라마",
+        "channel": "두둠칫",
+        "views": 548851,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 영상은 생성형 AI로 제작했다고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "(실화바탕) 예약 손님만 받는다는 말에 할머니는 문을 열지 못했습니다 #AI드라마",
+        "channel": "두둠칫",
+        "views": 520818,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 영상은 생성형 AI로 제작했습니다라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "상견례 자리에서 신혼집 계약서를 찢어버린 시어머니 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 520053,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI가상인물과 시니어드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "음식을 하나도 남김없이 시누이 싸주라는 시어머니... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 509069,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 ai드라마가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "선수들도 벽느끼는 카트라이더 AI",
+        "channel": "정너굴",
+        "views": 455439,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 카트라이더 AI가 언급되나 게임 플레이 영상으로 AI 무관이다.",
+        "kept": false
+      },
+      {
+        "title": "[AI 칼군무 판독 시리즈] EP.29 하츠투하츠 소원을 말해봐",
+        "channel": "AI돌 분석가",
+        "views": 416114,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI가 정밀 판독했다고 나와 있어 아이돌 칼군무를 AI로 분석하는 내용이다.",
+        "kept": false
+      },
+      {
+        "title": "회사에서 잘리고 식당으로 출근하던 남편 #숏드라마 #시니어드라마 #ai드라마",
+        "channel": "인생역전사연집",
+        "views": 415779,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 일부 영상과 음성은 AI로 제작되었다고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI 해킹 10번 중 3번 성공 = 100% 뚫린다 #shorts",
+        "channel": "특이점탐구생활",
+        "views": 407559,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 해킹 관련 소식을 다루고 있다.",
+        "kept": false
+      },
+      {
+        "title": "[힉스필드 젠주추#3]검은스커트의 복수전!미녀들의 뺨때리기 대결(A Slapping Contest Between Beautiful Women) #higgsfieldgenjutsu",
+        "channel": "AI TECH LAB",
+        "views": 113712,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 힉스필드 도구가 언급되고 AI 생성 영상이다.",
+        "kept": true
+      },
+      {
+        "title": "마지막까지 버티는 강아지는? 😴🐶 #shorts #힉스필드",
+        "channel": "해시랩 | AI로 직접 만들어보는 채널",
+        "views": 42759,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 힉스필드 및 AI로 직접 만들어보는 채널이라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "⭐ 케이팝 데몬 헌터스 Vol.3 Soda Pop (AI 실사화) / KPop Demon Hunters K-POP デーモン・ハンターズ 케데헌[AI 영상]",
+        "channel": "안젤로 ANGELO",
+        "views": 31350,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 실사화, AI 영상이라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "뒤집어 놓으심ㅋㅋㅋ#연애의조건#힉스필드#ai",
+        "channel": "도전 김하정!",
+        "views": 16659,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 힉스필드와 ai가 포함되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "#광고 도면 한 장에서 3D 게임까지. 클로드 + 블렌더 + 힉스필드 해피완 워크플로우입니다.",
+        "channel": "릴스 드래곤",
+        "views": 15021,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 힉스필드 도구와 워크플로우를 설명하고 있다.",
+        "kept": true
+      },
+      {
+        "title": "RUNWAY BABY EP.5.5 런웨이 베이비 ✈️ #blseries #aibl #blshorts",
+        "channel": "Beluluga Film",
+        "views": 12889,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI BL romantic comedy series라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "나노바나나 3로 만드는 영화 같은 웹사이트, 나노바나나 패럴랙스 #AI #나노바나나",
+        "channel": "찐AI",
+        "views": 12222,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 나노바나나 3를 이용해 웹사이트를 만드는 스킬을 다루고 있다.",
+        "kept": true
+      },
+      {
+        "title": "Runway Baby 런웨이 베이비 | Preview | AI BL Drama",
+        "channel": "Beluluga Film",
+        "views": 7958,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI BL Drama라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "Fable 5.2와 힉스필드로 만든 1분 SF 단편",
+        "channel": "피프",
+        "views": 5557,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 힉스필드로 만든 1분 SF 단편이라고 밝히고 있다.",
+        "kept": true
+      },
+      {
+        "title": "공부 자료가 만화로, Gemini 노트북 만화 | 나노바나나 3가 그려 주는 공부 만화 #AI #Gemini",
+        "channel": "찐AI",
+        "views": 5415,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 Gemini와 나노바나나 3를 이용해 공부 만화를 만드는 방법을 다루고 있다.",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Ideogram 4.6 Dev: Open-Weights Image Editing Model",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Introducing Nano Banana 3 on Higgsfield",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "아내는 석 달째 저녁마다 차려입고 노래교실에 갔습니다 #AI드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "#광고 도면 한 장에서 3D 게임까지. 클로드 + 블렌더 + 힉스필드 해피완 워크플로우입니다.",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
