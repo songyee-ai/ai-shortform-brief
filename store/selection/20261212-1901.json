@@ -1,0 +1,557 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Midjourney is back with a major V9 update to its AI image generator",
+          "How to Turn a Manga or Webtoon into Anime with AI",
+          "New updates to SynthID Detector",
+          "Soungyun Park and Woojin Park: How Two Filmmakers Made MUTE on Higgsfield After Work"
+        ],
+        "dropped": [
+          "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+          "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+          "No, AI Doesn't Democratize Art [video]",
+          "Playground is expanding to more countries and languages around the world.",
+          "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+          "China Elevates Jobs and AI Risks in 2027 Policy Agenda",
+          "Search Live adds new visual responses for your voice conversations.",
+          "The Open Data Behind Nemotron Models"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+          "Higgsfield Musical Cards: Make a Personalized Song Card With AI",
+          "Show HN: I made a VHS video effect app that simulates real tape and signal wear",
+          "Lovescape launches Lovecut, an AI video studio for adult content"
+        ],
+        "dropped": [
+          "9 Best AI Video Translators in 2026 (Compared)",
+          "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+          "Our work with the Farm Bureau to support U.S. farmers",
+          "Training the next Olmo with Google Cloud TPUs",
+          "Try your Google AI Ultra plan in eligible coding agents",
+          "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "Best AI Video Generators for Long Videos in 2026, Compared by Length",
+          "OpenAI's first usage figures show that a tiny slice of heavy users is driving AI's real resource load"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 12,
+        "passed": [
+          "How to Upscale Any Video with AI (Step-by-Step)",
+          "Phonon TTS now speaks 15 languages",
+          "How to Connect AI Ad Creatives to Revenue",
+          "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations"
+        ],
+        "dropped": [
+          "Terence Tao on AI, Encryption and Letting Kids Fail – The Daily Show [video]",
+          "We’re co-designing an AI research assistant for policymakers.",
+          "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+          "Sir Demis Hassabis – Is Humanity Ready for the AI Revolution? [video]",
+          "Accelerating Color’s beta development with open models",
+          "AI and Society: The Future of Math [video]",
+          "Best AI Video Platforms with Dedicated Support and Onboarding for Teams",
+          "Automating a Korean lawmaker's office: 1,049 graduation videos, not AI-generated"
+        ]
+      },
+      {
+        "batch": 4,
+        "size": 7,
+        "passed": [
+          "How to Access MiniMax H3 in 2026",
+          "Best Platforms to Use HappyWan in 2026",
+          "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+          "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)"
+        ],
+        "dropped": [
+          "Show HN: A logic puzzle game where you guide lasers with mirrors and portals",
+          "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "Show HN: A modeling kernel for architecture based on paper surfaces, built solo"
+        ]
+      }
+    ],
+    "survivors": 16,
+    "final_skipped": [
+      {
+        "title": "How to Upscale Any Video with AI (Step-by-Step)",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "New updates to SynthID Detector",
+        "why": "본문 부족(469자)"
+      },
+      {
+        "title": "Alibaba's Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Soungyun Park and Woojin Park: How Two Filmmakers Made MUTE on Higgsfield After Work",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Show HN: I made a VHS video effect app that simulates real tape and signal wear",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Higgsfield Musical Cards: Make a Personalized Song Card With AI",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Lovescape launches Lovecut, an AI video studio for adult content",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "How to Connect AI Ad Creatives to Revenue",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "How to Access MiniMax H3 in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Best Platforms to Use HappyWan in 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Midjourney is back with a major V9 update to its AI image generator",
+        "event": "Midjourney V9 출시",
+        "reason": "Midjourney V9 업데이트로 텍스트 묘사력, 4K 업스케일러, 텍스트 생성 기능 등이 대폭 향상되어 고품질 AI 숏폼 이미지 제작에 즉시 활용할 수 있습니다."
+      },
+      {
+        "title": "How to Turn a Manga or Webtoon into Anime with AI",
+        "event": "웹툰의 AI 애니메이션 변환 가이드",
+        "reason": "웹툰이나 만화カット을 AI 비디오 모델(Kling 등)을 사용해 연출하고 애니메이션 숏폼으로 변환하는 실전 가이드를 제공합니다."
+      },
+      {
+        "title": "Phonon TTS now speaks 15 languages",
+        "event": "Phonon TTS 다국어 지원",
+        "reason": "15개 언어를 지원하는 오픈 TTS 모델로, 다국어 숏폼 내레이션 제작에 바로 활용할 수 있습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "두 시 넘어 오던 작업복 손님의 빈 김치 종지 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1825188,
+        "genre": "작품",
+        "reason": "제목과 설명에 'AI드라마', '이 영상은 AI로 제작한 창작 드라마이며', 'Made with MiniMax H3' 문구가 있음"
+      },
+      {
+        "title": "클로드 · 챗GPT 잘 쓴다는 거 증명할 수 있어요? | 회사가 직접 주는 AI 수료증 · 배지 7가지",
+        "channel": "PICKIT",
+        "views": 69235,
+        "genre": "정보 전달",
+        "reason": "클로드, 챗GPT 등 AI 도구 사용 수료증 획득법을 안내함"
+      }
+    ],
+    "labels": [
+      {
+        "title": "친구한테 거짓말했는데 테슬라한테 좀 감동받음",
+        "channel": "MuskLab",
+        "views": 3734479,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "테슬라 AI 그록을 이용한 일상 코미디 에피소드를 다룸",
+        "kept": false
+      },
+      {
+        "title": "두 시 넘어 오던 작업복 손님의 빈 김치 종지 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1825188,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI드라마', '이 영상은 AI로 제작한 창작 드라마이며', 'Made with MiniMax H3' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "AI인가 사실인가? 반박못할 증거나오고 있는 저스틴,유하 SM커플 #쇼츠 #shorts",
+        "channel": "결말뭐지",
+        "views": 1572055,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "\"어머니 여행은 다음에도 갈 수 있잖아요~\" 칠순 날 손주 맡기고 제주도 가려던 아들 부부의 최후",
+        "channel": "하루한편 극장",
+        "views": 1332530,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "AI 때문에 반드시 조심해야 할 것",
+        "channel": "김블루",
+        "views": 1291166,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "매일 떡볶이 1인분을 사 가던 할머니, 두 달 뒤 #AI드라마",
+        "channel": "골목극장",
+        "views": 1246926,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마', '이 영상은 AI로 제작한 창작 드라마이며' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "시어머니 빈소에서 웃던 며느리, 유언장이 열리자",
+        "channel": "손작가의 참교육극장",
+        "views": 975018,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 창작 드라마입니다.' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "돈은 네 남편한테 빌렸지 너한테 빌렸니?...30년 친구에게 결국 벌어진 일",
+        "channel": "마실길 인생",
+        "views": 929937,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "방금 공개된 테슬라 옵티머스 새 로봇 손… 피아노에 라즈베리까지 이 정도라고? #테슬라 #옵티머스 #로봇손",
+        "channel": "조선영상실록",
+        "views": 754348,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "테슬라 옵티머스 로봇 손 시연 소식을 설명함",
+        "kept": false
+      },
+      {
+        "title": "[버린 건 너희야 1화] 여행비까지 받아놓고 시어머니를 휴게소에 버린 며느리, 그녀는 시어머니의 정체를 몰랐다…",
+        "channel": "박감독의 어머나 드라마",
+        "views": 710907,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 #AI드라마 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "암행어사 제18화 | 가짜 어사 등장! 마패를 잃어버린 암행어사 #shorts #ai드라마 #드라마 #암행어사",
+        "channel": "AI 백만 스튜디오",
+        "views": 642324,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 #ai드라마, #AI드라마 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "\"어르신 돈은 안 받습니다\" 매주 찾아오는 할아버지에게 계산을 거부한 중국집 사장의 정체 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마 #감동드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 623648,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #AI가상인물 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "낡은 근무복 입었다고 경비원 자르겠다던 입주자대표의 최후 #감동드라마 #숏드라마 #AI드라마",
+        "channel": "숏드라마방송",
+        "views": 608983,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 #AI드라마 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "상견례 자리에서 신혼집 계약서를 찢어버린 시어머니 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 588752,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #AI가상인물 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "음식을 하나도 남김없이 시누이 싸주라는 시어머니... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 556073,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "귀로 기계를 보던 선반공에게 건네진 주황 귀마개 #AI드라마",
+        "channel": "두둠칫",
+        "views": 550502,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마', '이 영상은 AI로 제작한 창작 드라마이며', 'Made with MiniMax H3' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "시어머니 며느리 혼내러 왔다가, 혼난 건 아들이었다 [시어머니 며느리]  #드라마 #반전드라마",
+        "channel": "품격극장",
+        "views": 546758,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '본 영상은 AI를 활용해 제작한 창작 드라마입니다.' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "회사에서 잘리고 식당으로 출근하던 남편 #숏드라마 #시니어드라마 #ai드라마",
+        "channel": "인생역전사연집",
+        "views": 519474,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#ai드라마', '일부 영상과 음성은 AI로 제작되었습니다.' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "테슬라 리얼리티뷰 동작 원리 | 아무도 찍지 않은 장면을 AI가 하늘에서 새로 그린다",
+        "channel": "대체되었음 청년",
+        "views": 517322,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "테슬라 FSD 리얼리티뷰 AI 작동 원리를 해설함",
+        "kept": false
+      },
+      {
+        "title": "AI 때문에 난리 났다는 카드 게임 근황",
+        "channel": "뭐임마",
+        "views": 402794,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "[힉스필드 젠주추#3]검은스커트의 복수전!미녀들의 뺨때리기 대결(A Slapping Contest Between Beautiful Women) #higgsfieldgenjutsu",
+        "channel": "AI TECH LAB",
+        "views": 232681,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 태그에 AI 이미지 생성 도구 이름 '힉스필드(higgsfield)'가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "마지막까지 버티는 강아지는? 😴🐶 #shorts #힉스필드",
+        "channel": "해시랩 | AI로 직접 만들어보는 채널",
+        "views": 99094,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 채널 설명에 '힉스필드', 'AI로 직접 만들어보는 채널' 문구가 있음",
+        "kept": true
+      },
+      {
+        "title": "클로드 · 챗GPT 잘 쓴다는 거 증명할 수 있어요? | 회사가 직접 주는 AI 수료증 · 배지 7가지",
+        "channel": "PICKIT",
+        "views": 69235,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "클로드, 챗GPT 등 AI 도구 사용 수료증 획득법을 안내함",
+        "kept": true
+      },
+      {
+        "title": "뒤집어 놓으심ㅋㅋㅋ#연애의조건#힉스필드#ai",
+        "channel": "도전 김하정!",
+        "views": 27495,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 이미지 생성 도구 이름 '힉스필드'와 #ai 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "픽셀 아트 끝? Nano Banana 미쳤습니다.",
+        "channel": "수상한개발자",
+        "views": 23634,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구 '나노바나나(Nano Banana)' 사용법과 기능을 정보 전달함",
+        "kept": true
+      },
+      {
+        "title": "나노 바나나 3 대박이다! | 글 한 줄 · 레이어 분리 · 색상 코드 · 8K 확대 · 벡터 파일",
+        "channel": "PICKIT",
+        "views": 17965,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구 '나노바나나 3(Nano Banana 3)' 기능을 소개하고 설명함",
+        "kept": true
+      },
+      {
+        "title": "나노바나나 3로 만드는 영화 같은 웹사이트, 나노바나나 패럴랙스 #AI #나노바나나",
+        "channel": "찐AI",
+        "views": 16670,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구 '나노바나나 3'를 활용한 웹사이트 제작 스킬을 설명함",
+        "kept": true
+      },
+      {
+        "title": "RUNWAY BABY EP.5.5 런웨이 베이비 ✈️ #blseries #aibl #blshorts",
+        "channel": "Beluluga Film",
+        "views": 14148,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'aibl', 'AI BL romantic comedy series' 등 AI 기반 제작물임을 밝힘",
+        "kept": true
+      },
+      {
+        "title": "Runway Baby 런웨이 베이비 | EP.12.5 Preview | AI BL Drama",
+        "channel": "Beluluga Film",
+        "views": 12335,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI BL Drama', 'AI BL romantic comedy series' 등 AI 기반 제작물임을 밝힘",
+        "kept": true
+      },
+      {
+        "title": "[4K] MISS ME｜죽이러 갔는데 키스함 (대혁 × 레오 OFFRAME AU MV) | AI BL",
+        "channel": "NOTTE STUDIO",
+        "views": 10667,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI BL', 'Seedance 2.5로 제작한 AI 픽션 영상입니다.' 문구가 있음",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "How to Turn a Manga or Webtoon into Anime with AI",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Phonon TTS now speaks 15 languages",
+      "source": "Hugging Face",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
