@@ -1,0 +1,505 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+          "Why AI Video Generations Fail: Causes, Fixes, and What Happens to Your Credits (2026)",
+          "How to Make Real Estate Video Ads with AI",
+          "How to Add AI Video Generation to a Claude Agent Pipeline"
+        ],
+        "dropped": [
+          "People worry they'll forget how to think for themselves, Anthropic survey finds",
+          "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+          "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+          "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+          "AI Video Production Workflow for Social Media Agencies (Step-by-Step)",
+          "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+          "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+          "Show HN: Sacho – Automatic Musical Recording and Notation"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 10,
+        "passed": [
+          "Soungyun Park and Woojin Park: How Two Filmmakers Made MUTE on Higgsfield After Work",
+          "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+          "No, AI Doesn't Democratize Art [video]",
+          "Generating Images Without Neural Networks: A Probabilistic Approach"
+        ],
+        "dropped": [
+          "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+          "Open-Source AI's Growing Safety Problem [video]",
+          "How decades of human management research could guide the design of AI agent teams",
+          "Show HN: I left AI agents running for 15 days to build a video codec",
+          "Why Hasn't AI Given Us Software Yet? – Adam Leventhal (Oxide) [video]",
+          "Show HN: A logic puzzle game where you guide lasers with mirrors and portals"
+        ]
+      }
+    ],
+    "survivors": 8,
+    "final_skipped": [
+      {
+        "title": "Soungyun Park and Woojin Park: How Two Filmmakers Made MUTE on Higgsfield After Work",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Make Real Estate Video Ads with AI",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Add AI Video Generation to a Claude Agent Pipeline",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "No, AI Doesn't Democratize Art [video]",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Generating Images Without Neural Networks: A Probabilistic Approach",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Why AI Video Generations Fail: Causes, Fixes, and What Happens to Your Credits (2026)",
+        "event": "AI 영상 생성 실패 대처 및 크레딧 환불 안내",
+        "reason": "AI 영상 생성 실패 원인 해결법과 실패 시 플랫폼별 크레딧 환불 정책을 상세히 다루고 있어 실무 제작자에게 매우 유용합니다."
+      },
+      {
+        "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+        "event": "WanMint 도구 출시",
+        "reason": "45초 AI 영상 샷 기획과 초당 API 비용을 비교할 수 있는 새 무료/유용한 오픈소스 도구를 소개합니다."
+      },
+      {
+        "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+        "event": "Kavero Studio 오픈소스 캔버스 출시",
+        "reason": "창작자가 결과물의 소유권을 온전히 갖는 오픈소스 AI 디자인 캔버스 도구를 소개합니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "[버린 건 너희야 1화] 여행비까지 받아놓고 시어머니를 휴게소에 버린 며느리, 그녀는 시어머니의 정체를 몰랐다…",
+        "channel": "박감독의 어머나 드라마",
+        "views": 758304,
+        "genre": "작품",
+        "reason": "태그에 #AI드라마가 포함됨"
+      },
+      {
+        "title": "픽셀 아트 끝? Nano Banana 미쳤습니다.",
+        "channel": "수상한개발자",
+        "views": 28830,
+        "genre": "정보 전달",
+        "reason": "AI 생성 도구인 Nano Banana 사용법 및 기능을 다룸"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 때문에 반드시 조심해야 할 것",
+        "channel": "김블루",
+        "views": 1495296,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "로봇과 속이고 속이는 심리전 #AI공포 #shorts #영화 #인공지능",
+        "channel": "이야기술사",
+        "views": 1029864,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 #AI공포, 로봇에 대한 이야기만 나올 뿐 AI 도구로 영상이 제작되었다는 명시적 근거가 없음",
+        "kept": false
+      },
+      {
+        "title": "[버린 건 너희야 1화] 여행비까지 받아놓고 시어머니를 휴게소에 버린 며느리, 그녀는 시어머니의 정체를 몰랐다…",
+        "channel": "박감독의 어머나 드라마",
+        "views": 758304,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "옆 건물 중2에게 공짜로 수학을 가르친 대학생, 1년 반 뒤 #AI드라마",
+        "channel": "디테일극장",
+        "views": 741413,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "팔순 잔칫날, 큰며느리의 마지막 한마디 #shorts",
+        "channel": "능청상회",
+        "views": 738100,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 사진, 영상만 도움을 받아서 제작한 창작 드라마입니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "어머니 자리는 없다던 며느리 #드라마  #가족드라마",
+        "channel": "하루 단편극장",
+        "views": 709484,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 창작 드라마입니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "테슬라 리얼리티뷰 동작 원리 | 아무도 찍지 않은 장면을 AI가 하늘에서 새로 그린다",
+        "channel": "대체되었음 청년",
+        "views": 693165,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "테슬라 FSD의 AI 관련 원리를 설명하는 내용으로 사람이 찍은 영상임",
+        "kept": false
+      },
+      {
+        "title": "이 영상은 AI일까요? 아닐까요?",
+        "channel": "수마일_soomile",
+        "views": 667204,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "암행어사 제18화 | 가짜 어사 등장! 마패를 잃어버린 암행어사 #shorts #ai드라마 #드라마 #암행어사",
+        "channel": "AI 백만 스튜디오",
+        "views": 643911,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 #ai드라마, #AI드라마가 명시됨",
+        "kept": true
+      },
+      {
+        "title": "AI컨닝 사태 때 대치동이 조용했던 진짜 이유 #쇼츠",
+        "channel": "망고이슈",
+        "views": 640141,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "상견례 자리에서 신혼집 계약서를 찢어버린 시어머니 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 615112,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #AI가상인물이 포함됨",
+        "kept": true
+      },
+      {
+        "title": "줄섰으니까 음식 달라는 진상 #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 563525,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "\"우리 아들이 여기 동장이야\" 동지 팥죽을 솥째 퍼 간 할머니가 부른 아들",
+        "channel": "한끗인생극장",
+        "views": 529427,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 창작 숏드라마입니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "물 한 잔에 세 시간 앉아 있던 할머니, 리조트를 만든 사람이었다 #숏드라마 #Shorts",
+        "channel": "미드나잇 서울 드라마 | Midnight Seoul Drama",
+        "views": 427231,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "칠순 생신상 간장 종지를 엎어버린 막내며느리…대감이 맏며느리에게 내린 섬뜩한 명령! 민담 | 옛날이야기 | 야담 | 야담이야기채널 | 야담과옛날이야기 | 설화 | 조선야담 | 쇼츠",
+        "channel": "야담보따리",
+        "views": 423932,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "예순넷 배달 기사는 오늘도 정문부터 걸어 들어갑니다 #AI드라마",
+        "channel": "두둠칫",
+        "views": 398667,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '영상은 생성형 AI로 제작했습니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "인간이 절대 따라할수없는 AI의 카트라이더 주행",
+        "channel": "문호준",
+        "views": 382229,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "'왕좌의 게임'에 '한준호 놀이'까지...쏟아지는 '밈' / YTN",
+        "channel": " YTN",
+        "views": 381198,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 AI로 만든 노래 등 밈 재생산 관련 뉴스를 다룸",
+        "kept": false
+      },
+      {
+        "title": "국밥 말던 며느리가 전설의 다모였다… 1~4화 몰아보기 #다모국밥 #사극 #조선시대",
+        "channel": "씨네마하우스",
+        "views": 372290,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 만든 창작 드라마입니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "시아버지 보약을 흙바닥에 쏟아부은 막내며느리의 소름 돋는 반전 | 민담 | 옛날이야기 | 야담 | 야담이야기채널 | 야담과옛날이야기 | 설화 | 조선야담 | 쇼츠",
+        "channel": "야담보따리",
+        "views": 358356,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 영상 · 음성 기술을 활용해', '생성형 AI 도구를 활용하여'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "마지막까지 버티는 강아지는? 😴🐶 #shorts #힉스필드",
+        "channel": "해시랩 | AI로 직접 만들어보는 채널",
+        "views": 135936,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성 도구인 #힉스필드 태그가 포함됨",
+        "kept": false
+      },
+      {
+        "title": "뒤집어 놓으심ㅋㅋㅋ#연애의조건#힉스필드#ai",
+        "channel": "도전 김하정!",
+        "views": 38823,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성 도구인 #힉스필드가 포함됨",
+        "kept": false
+      },
+      {
+        "title": "픽셀 아트 끝? Nano Banana 미쳤습니다.",
+        "channel": "수상한개발자",
+        "views": 28830,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 생성 도구인 Nano Banana 사용법 및 기능을 다룸",
+        "kept": true
+      },
+      {
+        "title": "요즘 AI 포스터가 역겨운 이유",
+        "channel": "실전압축 AI 방현",
+        "views": 23098,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 생성 도구 나노바나나3 및 제미나이에 대해 다룸",
+        "kept": true
+      },
+      {
+        "title": "나노 바나나 3 대박이다! | 글 한 줄 · 레이어 분리 · 색상 코드 · 8K 확대 · 벡터 파일",
+        "channel": "PICKIT",
+        "views": 19580,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구인 나노 바나나 3의 새로운 기능을 다룸",
+        "kept": true
+      },
+      {
+        "title": "나노바나나 3로 만드는 영화 같은 웹사이트, 나노바나나 패럴랙스 #AI #나노바나나",
+        "channel": "찐AI",
+        "views": 16873,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구인 나노바나나 3를 활용한 웹사이트 제작 방식을 다룸",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 100만 달러 공모전 우승작은 어떻게 만들어졌을까?",
+        "channel": "오웬 | 게으른 빌더",
+        "views": 15183,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구인 힉스필드 공모전 우승작에 대한 해설을 다룸",
+        "kept": false
+      },
+      {
+        "title": "Runway Baby 런웨이 베이비 | EP.12.5 Preview | AI BL Drama",
+        "channel": "Beluluga Film",
+        "views": 14069,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI BL Drama가 명시됨",
+        "kept": true
+      },
+      {
+        "title": "그림 한 장이 Live2D 아바타로, Nano Banana 3 스킬 LangCore Live2D Studio",
+        "channel": "찐AI",
+        "views": 12381,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구인 Nano Banana 3를 활용한 라이브2D 제작법을 다룸",
+        "kept": true
+      },
+      {
+        "title": "[4K] MISS ME｜죽이러 갔는데 키스함 (대혁 × 레오 OFFRAME AU MV) | AI BL",
+        "channel": "NOTTE STUDIO",
+        "views": 11816,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 영상 생성 도구인 Seedance 2.5로 제작한 AI 픽션 영상이라고 명시됨",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Why AI Video Generations Fail: Causes, Fixes, and What Happens to Your Credits (2026)",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Show HN: WanMint – plan 45s AI video shots and compare per-second API costs",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Show HN: Kavero Studio – Open-source design canvas where you own everything",
+      "source": "Hacker News",
+      "first_ok": false,
+      "first_problems": [
+        "why: '무료 체험' 및 '사진 한 장을 만화 스타일로 바꾼다'는 기능은 근거에서 뒷받침되지 않습니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "[버린 건 너희야 1화] 여행비까지 받아놓고 시어머니를 휴게소에 버린 며느리, 그녀는 시어머니의 정체를 몰랐다…",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "픽셀 아트 끝? Nano Banana 미쳤습니다.",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
