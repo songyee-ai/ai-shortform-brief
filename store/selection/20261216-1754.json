@@ -1,0 +1,543 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Google announces Lyria 4 music AI with more \"creative control\"",
+          "A more helpful creative agent in Google Flow",
+          "ByteDance runs Seedance 2.6 video inference on $30 retired search chips",
+          "GPT-6.3 Astra can guess your phone password from a video"
+        ],
+        "dropped": [
+          "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+          "Best Ways to Use Kling 4.5 in 2026",
+          "Anthropic rejects UK Parliament's second request for unredacted AI safety report",
+          "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+          "How Gemini 4 is helping scientists accelerate their research",
+          "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+          "Best OpenArt Alternatives in 2027",
+          "Companies are using more AI, but the leaders are pulling further ahead, OpenAI says"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+          "Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started",
+          "Introducing Diffusers.js: local image, video and music generation in your browser",
+          "Show HN: Open AI video pricing index – 3,974 live rates across 100 platforms"
+        ],
+        "dropped": [
+          "How scientists really use AI, according to new data",
+          "Building Robust and Domain-Adapted Tabular Foundation Models",
+          "Google opens background Computer Use to free Gemini Mac users",
+          "3 things we learned from 60 million AI interactions",
+          "Deepseek's newest model beat rivals on hacking performance and price",
+          "Show HN: Pond, A local-first library for everything you save online",
+          "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+          "AI systems tasked with cyber-attacks can be distracted with video games"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 12,
+        "passed": [
+          "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers",
+          "Show HN: Substrate, have your testers talk to your local agent",
+          "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+          "Claude's new widgets hint at a future where you prompt your own phone OS"
+        ],
+        "dropped": [
+          "Claude Enterprise gets an automatic model router that picks between Haiku, Sonnet, and Opus",
+          "Haiku OS Bans AI, Prompting Board Member Resignation [video]",
+          "How to Be a Great Engineer in the AI Era – Mitchell Hashimoto [video]",
+          "Nvidia halts shipments of four US-compliant AI chips to China",
+          "Thick factory manuals were always out of date, so now AI just watches workers through head-mounted cameras",
+          "Haiku OS board member resigns due to no-AI policy",
+          "Perplexity says pairing a strong AI with a cheap one beats automatic model routers on agent tasks",
+          "Diffusers.js: local image, video and music generation in the browser"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "Kling 4.5 Exclusively on Higgsfield: Features, Pricing, and How to Get Started",
+        "why": "같은 사건(kling-4.5-release)"
+      },
+      {
+        "title": "Show HN: Open AI video pricing index – 3,974 live rates across 100 platforms",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "Google announces Lyria 4 music AI with more \"creative control\"",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "A more helpful creative agent in Google Flow",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "ByteDance runs Seedance 2.6 video inference on $30 retired search chips",
+        "why": "본선 순위 밖"
+      },
+      {
+        "title": "GPT-6.3 Astra can guess your phone password from a video",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Substrate, have your testers talk to your local agent",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Open-source CAD for AI agents, generates assembly instruction videos",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Claude's new widgets hint at a future where you prompt your own phone OS",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+        "event": "kling-4.5-release",
+        "reason": "최대 45초 길이의 롱폼 영상 및 립싱크 음성을 한 번에 생성하는 Kling 4.5 프리뷰 모델이 출시되어 숏폼 제작에 즉각 활용할 수 있습니다."
+      },
+      {
+        "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+        "event": "diffusers-js-launch",
+        "reason": "웹 브라우저 상에서 서버 비용 없이 로컬로 이미지, 영상, 음악을 생성할 수 있는 Diffusers.js가 공개되었습니다."
+      },
+      {
+        "title": "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers",
+        "event": "nano-banana-3-launch",
+        "reason": "8K 고해상도 AI 이미지 및 투명 배경 PNG 레이어 생성을 지원하는 Nano Banana 3 소식입니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 2,
+    "chosen": [
+      {
+        "title": "명품관에서 쫓겨난 노부부,  그 이 후 사장의 참교육 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 1009124,
+        "genre": "작품",
+        "reason": "태그에 #AI가상인물 등이 명시되어 있다."
+      },
+      {
+        "title": "나노 바나나3 미쳤네요.. 근데 반전 ㅋㅋ",
+        "channel": "라이브렉스 LiveREX",
+        "views": 105026,
+        "genre": "정보 전달",
+        "reason": "AI 도구인 나노바나나3에 대한 리뷰 및 소개 영상이다."
+      }
+    ],
+    "labels": [
+      {
+        "title": "[자막뉴스] \"AI 안경 쓰면 통역도 필요 없다\", 외국인과 실시간 대화 상황 / KBS 2026.12.10.",
+        "channel": "KBS News",
+        "views": 1758350,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "삼성-구글과 함께 출시한 AI 안경 및 제미나이 관련 뉴스를 사람이 취재한 영상이다.",
+        "kept": true
+      },
+      {
+        "title": "이세돌이 알파고의 수를 이해하지 못한 이유",
+        "channel": "온기록",
+        "views": 1644012,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이세돌과 알파고 제로 AI의 바둑 경기에 대한 해설 내용이다.",
+        "kept": false
+      },
+      {
+        "title": "AI 때문에 반드시 조심해야 할 것",
+        "channel": "김블루",
+        "views": 1621171,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목, 설명, 태그에 AI 영상 제작 관련 언급이나 근거가 없다.",
+        "kept": false
+      },
+      {
+        "title": "명품관에서 쫓겨난 노부부,  그 이 후 사장의 참교육 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "훈작가의 숏드라마",
+        "views": 1009124,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI가상인물 등이 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "아빠 수술비로 차 할부 낸 가짜 수험생 아들 참교육 #참교육 #사이다 #가족드라마 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+        "channel": "한편쯤은",
+        "views": 944344,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI가상인물 이 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "옆 건물 중2에게 공짜로 수학을 가르친 대학생, 1년 반 뒤 #AI드라마",
+        "channel": "디테일극장",
+        "views": 827931,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 있고 설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "팔순 잔칫날, 큰며느리의 마지막 한마디 #shorts",
+        "channel": "능청상회",
+        "views": 755630,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '본 영상은 직접 기획하고 있으며 AI로 사진, 영상만 도움을 받아서 제작한 창작 드라마입니다'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI컨닝 사태 때 대치동이 조용했던 진짜 이유 #쇼츠",
+        "channel": "망고이슈",
+        "views": 643313,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI컨닝 사태에 관한 설명 및 소식을 전하는 영상이다.",
+        "kept": false
+      },
+      {
+        "title": "[와글와글] \"AI 영상인 줄\"‥폭설 속 설악산에 무슨 일이? (2026.12.15/뉴스투데이/MBC)",
+        "channel": "MBCNEWS",
+        "views": 577064,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "폭설 속 설악산 등산 뉴스 영상으로 제목의 'AI 영상인 줄' 외에 AI 제작 근거는 없다.",
+        "kept": false
+      },
+      {
+        "title": "줄섰으니까 음식 달라는 진상 #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 575532,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "새벽 상하차장에서 신입 앞에만 놓이던 20킬로 상자 #AI드라마",
+        "channel": "골목극장",
+        "views": 532206,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 있고 설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "할머니의 3천만원을 가로챈 은행원, 김상철을 만나자 벌어진 일",
+        "channel": "AI인생스토리",
+        "views": 499331,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '본 영상은 AI 기술을 활용하여 제작한 창작 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI 영상 어떻게 만드는지 몰라서 그냥 춰버림",
+        "channel": "에나스쿨 ENA School",
+        "views": 488123,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 영상 어떻게 만드는지 몰라서 춤을 췄다는 내용으로 AI로 제작된 영상이 아니다.",
+        "kept": false
+      },
+      {
+        "title": "시아버지 보약을 흙바닥에 쏟아부은 막내며느리의 소름 돋는 반전 | 민담 | 옛날이야기 | 야담 | 야담이야기채널 | 야담과옛날이야기 | 설화 | 조선야담 | 쇼츠",
+        "channel": "야담보따리",
+        "views": 420984,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 영상 · 음성 기술을 활용해 새롭게 창작한 오리지널 숏(롱)드라마입니다'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "[버린 건 너희야 2화] 나를 버린 대가, 이제 너희가 치러라. 시어머니가 숨겨온 충격적인 비밀",
+        "channel": "박감독의 어머나 드라마",
+        "views": 418540,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "장 본 차만 오면 그냥 올라가던 시장 주차장 차단기 #AI드라마",
+        "channel": "두둠칫",
+        "views": 418027,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 있고 설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "'왕좌의 게임'에 '한준호 놀이'까지...쏟아지는 '밈' / YTN",
+        "channel": " YTN",
+        "views": 413229,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI로 만든 노래 등 정치인 관련 패러디 밈 현상에 대한 뉴스 보도이다.",
+        "kept": false
+      },
+      {
+        "title": "예순넷 배달 기사는 오늘도 정문부터 걸어 들어갑니다 #AI드라마",
+        "channel": "두둠칫",
+        "views": 400274,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 있고 설명에 '영상은 생성형 AI로 제작했습니다'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "\"구급차가 대수야?!\"",
+        "channel": "시네드라마",
+        "views": 391375,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목, 설명, 태그에 AI 제작 근거가 없다.",
+        "kept": false
+      },
+      {
+        "title": "당근에서 AI짤로 거짓말 변명하는 빌런🥕.jpg",
+        "channel": "똘킹",
+        "views": 383343,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "당근마켓에서 AI 짤을 이용한 변명에 대한 유머 콘텐츠이다.",
+        "kept": false
+      },
+      {
+        "title": "나노 바나나3 미쳤네요.. 근데 반전 ㅋㅋ",
+        "channel": "라이브렉스 LiveREX",
+        "views": 105026,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구인 나노바나나3에 대한 리뷰 및 소개 영상이다.",
+        "kept": true
+      },
+      {
+        "title": "요즘 AI 포스터가 역겨운 이유",
+        "channel": "실전압축 AI 방현",
+        "views": 25969,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 도구 나노바나나3 및 제미나이 등 AI 포스터 생성 기술 비교 해설 영상이다.",
+        "kept": true
+      },
+      {
+        "title": "나노 바나나 3 대박이다! | 글 한 줄 · 레이어 분리 · 색상 코드 · 8K 확대 · 벡터 파일",
+        "channel": "PICKIT",
+        "views": 20133,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "구글의 AI 이미지 모델 나노 바나나 3에 대한 사용법 및 설명이다.",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 100만 달러 공모전 우승작은 어떻게 만들어졌을까?",
+        "channel": "오웬 | 게으른 빌더",
+        "views": 16336,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 생성 도구인 힉스필드 공모전 우승작에 대한 설명 영상이다.",
+        "kept": true
+      },
+      {
+        "title": "Runway Baby 런웨이 베이비 | EP.12.5 Preview | AI BL Drama",
+        "channel": "Beluluga Film",
+        "views": 15622,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 설명에 'AI BL Drama', 'cinematic AI BL series'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "GPT-6.3 Astra × 클링 4.0, 만화가 애니가 됐다 #shorts",
+        "channel": "다니모노!",
+        "views": 14820,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 생성 도구 클링 4.0과 GPT-6.3의 기능 정리 및 사용 설명이다.",
+        "kept": true
+      },
+      {
+        "title": "그림 한 장이 Live2D 아바타로, Nano Banana 3 스킬 LangCore Live2D Studio",
+        "channel": "찐AI",
+        "views": 13362,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 이미지 모델 Nano Banana 3를 활용한 제작 방식 기술 설명이다.",
+        "kept": true
+      },
+      {
+        "title": "60대 중년도 AI를 배웁니다｜배움에는 나이가 없다 #반포퀸 #중년여성패션 #5060패션",
+        "channel": "반포퀸 LIVE TV ",
+        "views": 11643,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "클로드를 활용한 영상 제작 방법 등 AI 수업을 들은 후기 내용이다.",
+        "kept": false
+      },
+      {
+        "title": "구글 Flow에 들어온 나노 바나나 3, 이제 클릭으로 고치는 AI 이미지 편집",
+        "channel": "찐AI",
+        "views": 7156,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "구글 Flow 및 나노 바나나 3 편집 기능에 관한 정보 전달 영상이다.",
+        "kept": true
+      },
+      {
+        "title": "60대의 새로운 취미, AI 영상 만들기 #반포퀸 #중년여성패션 #5060패션 #반포 #동대문패션",
+        "channel": "반포퀸 LIVE TV ",
+        "views": 5279,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "설명에 'AI를 활용해서 반포퀸 홍보 영상을 만들어봤어요'라고 명시되어 있다.",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Kling AI launches Kling 4.5 Preview, generating 45-second AI video clips in one pass",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "source": "Hugging Face",
+      "first_ok": false,
+      "first_problems": [
+        "why에서 '무료로'라는 내용은 근거에 나와 있지 않습니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "Show HN: Nano Banana 3 – 8K AI images, native RGBA transparent PNGs and layers",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "명품관에서 쫓겨난 노부부,  그 이 후 사장의 참교육 #AI가상인물 #시니어드라마 #시니어쇼츠 #시니어 #반전드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "나노 바나나3 미쳤네요.. 근데 반전 ㅋㅋ",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
