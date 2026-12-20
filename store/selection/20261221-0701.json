@@ -1,0 +1,533 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "How to Generate Multi-Shot Videos With Kling 4.5: Step-by-Step Guide",
+          "How to Make AI Anime Videos",
+          "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+          "Tech companies are using terms of service to block independent AI tests"
+        ],
+        "dropped": [
+          "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+          "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+          "Nintendo patent filing details AI for shrinking game files without quality loss",
+          "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+          "I passionately hate video tutorials",
+          "The day mathematics changed: the AI crisis – Alain Goriely [video]"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+          "AI Video API Pricing vs Subscriptions: Which Is Cheaper at Scale",
+          "Higgsfield Joins OpenAI as a Launch Partner of ChatGPT for Marketing",
+          "Muse Video 2"
+        ],
+        "dropped": [
+          "OpenAI shows the AI self-optimization potential Anthropic warned about",
+          "I passionately hate video tutorials",
+          "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+          "The state of mathematics and AI [video]",
+          "Maybe your AI setup doesn't need a whole team of agents after all",
+          "8 Best AI Photo Editors in 2027 (Compared)",
+          "Neil Lawrence says AI can now handle \"almost any abstract deductive thinking\" humans have done",
+          "How Apple Won the AI Race (By Skipping It) [video]"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 9,
+        "passed": [
+          "Introducing Seedance 2.6 on Higgsfield",
+          "How to Make Videos with Seedance 2.6",
+          "Muse Video 2 and Muse Image 2",
+          "Show HN: Linjal – A vector drawing and animation editor in the browser"
+        ],
+        "dropped": [
+          "OpenAI claims its internal AI model has cracked another major unsolved problem in mathematics",
+          "Our sons trusted AI. Now they're dead – BBC News [video]",
+          "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+          "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+          "The year AI blindsided math [video]"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "Introducing Seedance 2.6 on Higgsfield",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Make Videos with Seedance 2.6",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Make AI Anime Videos",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "AI Video API Pricing vs Subscriptions: Which Is Cheaper at Scale",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Tech companies are using terms of service to block independent AI tests",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Higgsfield Joins OpenAI as a Launch Partner of ChatGPT for Marketing",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Muse Video 2",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Linjal – A vector drawing and animation editor in the browser",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "How to Generate Multi-Shot Videos With Kling 4.5: Step-by-Step Guide",
+        "event": "Kling 4.5 멀티샷 영상 제작 가이드",
+        "reason": "Kling 4.5 모델을 사용해 멀티샷 영상을 제작하는 상세한 프롬프트 기법과 프롬프트 예시를 제공하여 숏폼 영상 품질을 개선하는 데 직접적인 도움이 됩니다."
+      },
+      {
+        "title": "Muse Video 2 and Muse Image 2",
+        "event": "Muse Video 2 및 Muse Image 2 발표",
+        "reason": "새로운 비디오 및 이미지 생성 도구인 Muse Video 2와 Muse Image 2 소식으로 신규 도구 탐색에 도움이 됩니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 1,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1929816,
+        "genre": "작품",
+        "reason": "태그에 #AI드라마가 있고 설명에 'AI로 제작한 창작 드라마'라고 명시함"
+      },
+      {
+        "title": "애니메이션 AI 근황",
+        "channel": "테드TV",
+        "views": 518212,
+        "genre": "정보 전달",
+        "reason": "설명 및 태그에 AI 영상 생성 도구 클링(klingai)이 명시되어 있음"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 합성이 아니라 진짜 쇠 깎아 만든 반으로 갈라지는 마티즈",
+        "channel": "발견 zzip",
+        "views": 5319707,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "\"이미 특이점 시작됐다\"...머스크의 파격 예언 [자막뉴스] / YTN",
+        "channel": " YTN",
+        "views": 3568688,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에서 머스크의 AI 특이점 발언 및 AI 발전에 관한 뉴스 전달",
+        "kept": false
+      },
+      {
+        "title": "\"문서 태워서 버려야 할 듯\" 파쇄 조각 되살린 놀라운 AI / KNN",
+        "channel": "KNN NEWS",
+        "views": 3203151,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 파쇄된 종잇조각을 AI에 입력하여 복원하는 소식을 다룸",
+        "kept": false
+      },
+      {
+        "title": "이세돌이 알파고의 수를 이해하지 못한 이유",
+        "channel": "온기록",
+        "views": 2337495,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 인간의 기보를 배우지 않고 성장한 바둑 AI 알파고에 대해 다룸",
+        "kept": false
+      },
+      {
+        "title": "시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마",
+        "channel": "디테일극장",
+        "views": 1929816,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI드라마가 있고 설명에 'AI로 제작한 창작 드라마'라고 명시함",
+        "kept": true
+      },
+      {
+        "title": "작업복 차림의 노인을 고급 식당에서 쫓아내려던 매니저의 최후 l 인생의 품격 EP.13",
+        "channel": "AI 웃참극장",
+        "views": 1196197,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 'AI 창작 드라마'라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "AI 영상 어떻게 만드는지 몰라서 그냥 춰버림",
+        "channel": "에나스쿨 ENA School",
+        "views": 1039501,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "대 AI 시대에 '가장' 완벽하다는 인간",
+        "channel": "잡동샤니",
+        "views": 996235,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 GPT-6.3 아스트라 AI 결과물 및 AI 기술 발전에 관한 통찰을 다룸",
+        "kept": false
+      },
+      {
+        "title": "30년 육수를 하수구에 부은 사장, 혼자 온 손님이 누군지 몰랐다 | 놋쇠 국자 3화 #ai드라마 #사이다드라마",
+        "channel": "2geel-drama",
+        "views": 902025,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 존재함",
+        "kept": true
+      },
+      {
+        "title": "한 달 뒤 주가 흐름까지 맞혀버린 중1 AI영재 #영재발굴단",
+        "channel": "세나드",
+        "views": 874808,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명 및 제목에서 주가 흐름을 맞히는 AI영재 관련 영재발굴단 프로그램 소식을 다룸",
+        "kept": false
+      },
+      {
+        "title": "\"문서 태워서 버려야 할 듯\" 파쇄 조각 되살린 놀라운 AI / KNN",
+        "channel": "KNN NEWS",
+        "views": 872026,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 파쇄된 종잇조각을 AI로 복원하는 뉴스를 다룸",
+        "kept": false
+      },
+      {
+        "title": "아내몰래 비싼골프채를 샀는데... #시니어드라마 #시니어 #ai드라마",
+        "channel": "웃음가득",
+        "views": 851813,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 포함되어 있음",
+        "kept": true
+      },
+      {
+        "title": "요즘 대세라는 Ai 노래... 인간이 직접 불러봤습니다~ [머무르 - 꿈꾸던 어른이 되었나요?] #cover #shorts",
+        "channel": "습관처럼 김경호",
+        "views": 818481,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에서 AI 노래를 사람이 직접 커버해서 부르는 내용임을 밝힘",
+        "kept": false
+      },
+      {
+        "title": "\"매주 영상 7천 개 올려\" 촬영 없이 돈 버는 'AI 폰 팜' / KNN",
+        "channel": "KNN NEWS",
+        "views": 780754,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명 및 제목에서 촬영 없이 스마트폰으로 돈 버는 'AI 폰 팜' 뉴스를 다룸",
+        "kept": false
+      },
+      {
+        "title": "한 해 마지막 날 눈에 갇힌 산 대피소, 혼자 온 여자가 처음 보는 직원과 새해 떡국을 먹었다 #시니어드라마",
+        "channel": "산혼철조",
+        "views": 687396,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #시니어드라마 태그가 있으나 AI로 제작했다는 명확한 언급이나 AI 생성 도구 이름이 없음",
+        "kept": false
+      },
+      {
+        "title": "냄비 두 개로 라면 스무 그릇을 끓인 할머니, 이듬해 여름 #AI드라마",
+        "channel": "미담극장",
+        "views": 660443,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #AI드라마가 있고 설명에 MiniMax H3 도구 이름 및 AI 제작 창작 드라마라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "마누라? 밥솥이지! #쇼츠드라마 #부부이야기",
+        "channel": "오늘도 마음한편",
+        "views": 656380,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "엄마 비밀을 만 원에 판 아들 (AI 영상)",
+        "channel": "AI Trend Future",
+        "views": 651620,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 (AI 영상) 표기가 있고 설명에 AI 생성 도구 힉스필드(Higgsfield) 이름이 나옴",
+        "kept": true
+      },
+      {
+        "title": "[와글와글] \"AI 영상인 줄\"‥폭설 속 설악산에 무슨 일이? (2026.12.15/뉴스투데이/MBC)",
+        "channel": "MBCNEWS",
+        "views": 622730,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목의 \"AI 영상인 줄\" 표현 외에 AI 생성 도구 사용이나 제작 관련 직접 근거가 없음",
+        "kept": false
+      },
+      {
+        "title": "폐지를 비싸게 사가는 남자 #ai드라마 #반전드라마 #시니어드라마",
+        "channel": "또르르밤",
+        "views": 614563,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "애니메이션 AI 근황",
+        "channel": "테드TV",
+        "views": 518212,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명 및 태그에 AI 영상 생성 도구 클링(klingai)이 명시되어 있음",
+        "kept": true
+      },
+      {
+        "title": "애니 강자 클링 4.5… 프롬프트 하나로 45초 액션 #shorts",
+        "channel": "Themong_ai",
+        "views": 70866,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 영상 생성 도구 클링(Kling) 4.5 및 힉스필드를 사용하여 영상을 한 번에 생성했다고 나옴",
+        "kept": true
+      },
+      {
+        "title": "진짜냐 AI냐 아직도 논란 중인 인플루언서 모델 빅토리아 엘리(@victoriaellystra)",
+        "channel": "숏아우라",
+        "views": 39333,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에서 가상 인플루언서 모델이 진짜인지 AI인지에 대해 다룸",
+        "kept": false
+      },
+      {
+        "title": "2026년 12월 18일",
+        "channel": "빈제이 TV",
+        "views": 23436,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 AI 생성 도구 이름인 힉스필드가 포함되어 있음",
+        "kept": false
+      },
+      {
+        "title": "픽셀 애니메이션도 끝? Nano Banana 미쳤습니다.",
+        "channel": "수상한개발자",
+        "views": 14712,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명 및 태그에 AI 생성이 언급되며 나노바나나(Nano Banana), 제미나이(Gemini) 등 AI 도구 이름이 포함됨",
+        "kept": true
+      },
+      {
+        "title": "직접 녹음한 랩으로 20초 뮤직비디오, 힉스필드 프리비즈면 됩니다⚡️#shorts",
+        "channel": "오빠두엑셀 l 엑셀 강의 대표채널",
+        "views": 5332,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 설명에 AI 영상 생성 도구 힉스필드가 사용된 AI 뮤직비디오임을 밝힘",
+        "kept": true
+      },
+      {
+        "title": "포토샵급 성능 보여준다는 나노바나나 3",
+        "channel": "조코딩 JoCoding",
+        "views": 5257,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 설명에서 포토샵급 성능의 AI 도구 나노바나나 3에 관해 다룸",
+        "kept": true
+      },
+      {
+        "title": "리마인 능력자를 소개합니다 - 힉스필드AI HighfieldAI | shorts | RESCENE (리센느) | リセンヌ | 원이  | 리브 | 미나미 | 메이 | 제나 | 이리단",
+        "channel": "리센느닷없이",
+        "views": 2659,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목 및 설명에 AI 생성 도구 이름인 힉스필드AI(HiggsfieldAI)가 명시됨",
+        "kept": false
+      },
+      {
+        "title": "악마 대신 고죠 사토루랑 마셔봤습니다.. #픽셀아트 #나노바나나 #claude #gemini",
+        "channel": "수상한개발자",
+        "views": 2528,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 이미지/영상 도구인 나노바나나(Nano Banana) 및 제미나이(Gemini)로 그림을 그렸다고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "이걸 전부 AI가 만들었다 #다큐프라임 #AI사피엔스 #AI #힉스필드 #AI광고 #AI영화",
+        "channel": "EBS",
+        "views": 2500,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '이걸 전부 AI가 만들었다'와 태그에 AI 생성 도구 힉스필드가 명시됨",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "How to Generate Multi-Shot Videos With Kling 4.5: Step-by-Step Guide",
+      "source": "Higgsfield",
+      "first_ok": false,
+      "first_problems": [
+        "headline의 '프라이빗'은 근거에 없는 내용입니다. (원문은 Preview)"
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "Muse Video 2 and Muse Image 2",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "시어머니 생신날, 큰며느리가 한 달 치 짐을 싸 왔습니다 #AI드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "애니메이션 AI 근황",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
