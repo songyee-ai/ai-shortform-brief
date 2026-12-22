@@ -1,0 +1,503 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "How to Make Video Ads for Your Small Business With AI"
+        ],
+        "dropped": [
+          "70 of our most helpful tips and prompts of 2026",
+          "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+          "\"Peter Thiel Called Me Traitor\" Google Whistleblower Warns Vatican on AI Fallout [video]",
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "8 Best AI Anime Generators to Use in 2027",
+          "When AI can outthink us, what still makes humans special?",
+          "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "9 Best Grok Image Alternatives in 2027",
+          "Robots build solar farms as US solar power growth faces labor shortage",
+          "Show HN: Open-source RTS game Beyond All Reason running in the browser"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+          "How to Make AI Anime Videos",
+          "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+          "AI Video API Pricing vs Subscriptions: Which Is Cheaper at Scale"
+        ],
+        "dropped": [
+          "“The answer is no”: What comes next after Americans voted against data centers?",
+          "The Scam of AI \"Demand\" [video]",
+          "Napster – Visible AI Agents with Voice, Video and Memory",
+          "The Ideological Totalism of AI Eschatology",
+          "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+          "Show HN: Two browser games designed by a 3-year-old and a 5-year-old",
+          "Nintendo patent filing details AI for shrinking game files without quality loss",
+          "I passionately hate video tutorials"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 7,
+        "passed": [
+          "Muse Video 2",
+          "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+          "Show HN: Linjal – A vector drawing and animation editor in the browser"
+        ],
+        "dropped": [
+          "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+          "I passionately hate video tutorials",
+          "The state of mathematics and AI [video]",
+          "Show HN: Barry – A new open-source barcode decoding library"
+        ]
+      }
+    ],
+    "survivors": 8,
+    "final_skipped": [
+      {
+        "title": "How to Make AI Anime Videos",
+        "why": "같은 사건(higgsfield_anime)"
+      },
+      {
+        "title": "How to Make Video Ads for Your Small Business With AI",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "AI Video API Pricing vs Subscriptions: Which Is Cheaper at Scale",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Muse Video 2",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Show HN: Linjal – A vector drawing and animation editor in the browser",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+        "event": "higgsfield_anime",
+        "reason": "힉스필드가 스크립트나 만화를 1080p 애니메이션 영상으로 만들어주는 애니메이션 스튜디오를 출시하여 숏폼 제작 폭이 넓어졌습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "냄비 두 개로 라면 스무 그릇을 끓인 할머니, 이듬해 여름 #AI드라마",
+        "channel": "미담극장",
+        "views": 735689,
+        "genre": "작품",
+        "reason": "이 영상은 AI로 제작한 창작 드라마이며 등장인물과 사건은 허구입니다."
+      },
+      {
+        "title": "애니 강자 클링 4.5… 프롬프트 하나로 45초 액션 #shorts",
+        "channel": "Themong_ai",
+        "views": 74004,
+        "genre": "정보 전달",
+        "reason": "45초짜리 애니 액션, 프롬프트 한 번에 나왔어요."
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 합성이 아니라 진짜 쇠 깎아 만든 반으로 갈라지는 마티즈",
+        "channel": "발견 zzip",
+        "views": 5546503,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI 합성이 아니라 진짜 쇠 깎아 만든 반으로 갈라지는 마티즈",
+        "kept": false
+      },
+      {
+        "title": "\"문서 태워서 버려야 할 듯\" 파쇄 조각 되살린 놀라운 AI / KNN",
+        "channel": "KNN NEWS",
+        "views": 3211209,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "파쇄기로 잘게 잘려 형체조차 알아볼 수 없는 수많은 종잇조각들. 그런데 이 조각들을 인공지능, AI에 입력하자 놀라운 일이 벌어집니다.",
+        "kept": true
+      },
+      {
+        "title": "AI 영상 어떻게 만드는지 몰라서 그냥 춰버림",
+        "channel": "에나스쿨 ENA School",
+        "views": 1119651,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "대 AI 시대에 '가장' 완벽하다는 인간",
+        "channel": "잡동샤니",
+        "views": 1078006,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "세계적인 흥행을 기록한 게임 검은 신화: 오공의 제작자 펑지가 최근 공개된 GPT-6.3 아스트라의 결과물을 직접 보고 남긴 충격적인 통찰에 대해 알아보겠습니다.",
+        "kept": false
+      },
+      {
+        "title": "[뉴스'픽'] '생각'하기 시작한 아틀라스 실증 영상 공개되자 '소름'",
+        "channel": "OBS뉴스",
+        "views": 996704,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "현대자동차그룹의 로봇 전문 계열사 보스턴 다이내믹스가 실제 자동차 제조 현장에서 돌발 변수까지 스스로 해결하는 휴머노이드 로봇 아틀라스의 진화한 모습을 선보였습니다.",
+        "kept": false
+      },
+      {
+        "title": "\"문서 태워서 버려야 할 듯\" 파쇄 조각 되살린 놀라운 AI / KNN",
+        "channel": "KNN NEWS",
+        "views": 939959,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "파쇄기로 잘게 잘려 형체조차 알아볼 수 없는 수많은 종잇조각들. 그런데 이 조각들을 인공지능, AI에 입력하자 놀라운 일이 벌어집니다.",
+        "kept": true
+      },
+      {
+        "title": "한 달 뒤 주가 흐름까지 맞혀버린 중1 AI영재 #영재발굴단",
+        "channel": "세나드",
+        "views": 907314,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "인공지능, 물리학, 천문학, 화학, 역학, 생물학, 기계공학 저마다 다른 분야에 빠져든 일곱 아이가 한자리에 모인다.",
+        "kept": false
+      },
+      {
+        "title": "엄마 비밀을 만 원에 판 아들 (AI 영상)",
+        "channel": "AI Trend Future",
+        "views": 848853,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 힉스필드 MAGI-2로 만들었어요.",
+        "kept": true
+      },
+      {
+        "title": "\"매주 영상 7천 개 올려\" 촬영 없이 돈 버는 'AI 폰 팜' / KNN",
+        "channel": "KNN NEWS",
+        "views": 815203,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "벽면을 가득 채운 스마트폰 100대.",
+        "kept": false
+      },
+      {
+        "title": "냄비 두 개로 라면 스무 그릇을 끓인 할머니, 이듬해 여름 #AI드라마",
+        "channel": "미담극장",
+        "views": 735689,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 AI로 제작한 창작 드라마이며 등장인물과 사건은 허구입니다.",
+        "kept": true
+      },
+      {
+        "title": "한 해 마지막 날 눈에 갇힌 산 대피소, 혼자 온 여자가 처음 보는 직원과 새해 떡국을 먹었다 #시니어드라마",
+        "channel": "산혼철조",
+        "views": 730502,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "본 영상은 AI 기술을 활용하여 제작되었습니다.",
+        "kept": true
+      },
+      {
+        "title": "폐업하는 분식집에서 라면 하나 시키고 안 가는 동네 형",
+        "channel": "반전시네마",
+        "views": 688759,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "본 영상은 AI 기술을 활용하여 제작되었습니다.",
+        "kept": true
+      },
+      {
+        "title": "병렬처리한 사랑 | 나는 가수다 (본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다)",
+        "channel": "떡밥연구소",
+        "views": 686889,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI로 제작한 가상의 패러디 영상입니다.",
+        "kept": true
+      },
+      {
+        "title": "고기를 원가에 외상으로 대 준 정육점 사장님, 1년 뒤 #AI드라마",
+        "channel": "두둠칫",
+        "views": 674371,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 AI로 제작한 창작 드라마이며 등장인물과 사건은 허구입니다.",
+        "kept": true
+      },
+      {
+        "title": "마누라? 밥솥이지! #쇼츠드라마 #부부이야기",
+        "channel": "오늘도 마음한편",
+        "views": 657230,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "폐지를 비싸게 사가는 남자 #ai드라마 #반전드라마 #시니어드라마",
+        "channel": "또르르밤",
+        "views": 633842,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "새벽 상하차장에서 신입 앞에만 놓이던 20킬로 상자 #AI드라마",
+        "channel": "골목극장",
+        "views": 562385,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 AI로 제작한 창작 드라마이며 등장인물과 사건은 허구입니다.",
+        "kept": true
+      },
+      {
+        "title": "식당일을 하느라 둘곳없는 아이... #시니어 #시니어드라마 #ai드라마",
+        "channel": "감동가득",
+        "views": 546351,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "구렁이에게 시집간 막내딸, 첫날밤 신랑이 한 부탁 | 구렁덩덩 신선비 #Shorts",
+        "channel": "AI단편극장",
+        "views": 541203,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "〈구렁덩덩 신선비〉 본편은 쇼츠 아래 관련 동영상을 눌러 AI단편극장에서 이어 보세요.",
+        "kept": true
+      },
+      {
+        "title": "#바이오하자드 #AI #웃긴영상 #코믹영상 #실사화",
+        "channel": "ANI:REAL",
+        "views": 537165,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI로 재현한 바이오하자드 RE:4 실사화 패러디 영상입니다.",
+        "kept": true
+      },
+      {
+        "title": "애니 강자 클링 4.5… 프롬프트 하나로 45초 액션 #shorts",
+        "channel": "Themong_ai",
+        "views": 74004,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "45초짜리 애니 액션, 프롬프트 한 번에 나왔어요.",
+        "kept": true
+      },
+      {
+        "title": "진짜냐 AI냐 아직도 논란 중인 인플루언서 모델 빅토리아 엘리(@victoriaellystra)",
+        "channel": "숏아우라",
+        "views": 40665,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "표정과 피부 광택, 드레스 질감만 보면 영락없는 현장 직캠 같은데 진짜인지 AI인지 논쟁이 이어지고 있음.",
+        "kept": false
+      },
+      {
+        "title": "2026년 12월 18일",
+        "channel": "빈제이 TV",
+        "views": 23609,
+        "slot": "도구 검색어",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "픽셀 애니메이션도 끝? Nano Banana 미쳤습니다.",
+        "channel": "수상한개발자",
+        "views": 15808,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "픽셀 애니메이션도 끝? Nano Banana 미쳤습니다.",
+        "kept": true
+      },
+      {
+        "title": "직접 녹음한 랩으로 20초 뮤직비디오, 힉스필드 프리비즈면 됩니다⚡️#shorts",
+        "channel": "오빠두엑셀 l 엑셀 강의 대표채널",
+        "views": 5420,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "직접 녹음한 랩으로 20초 뮤직비디오, 힉스필드 프리비즈면 됩니다",
+        "kept": true
+      },
+      {
+        "title": "포토샵급 성능 보여준다는 나노바나나 3",
+        "channel": "조코딩 JoCoding",
+        "views": 5350,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "포토샵급 성능 보여준다는 나노바나나 3",
+        "kept": true
+      },
+      {
+        "title": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3 #shorts",
+        "channel": "범쌤",
+        "views": 4572,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3",
+        "kept": true
+      },
+      {
+        "title": "AI에게 게임 아트 통째로 맡기기 ( ㅋㅋ이게되네 ) #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 3591,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI에게 게임 아트 통째로 맡기기",
+        "kept": true
+      },
+      {
+        "title": "리마인 능력자를 소개합니다 - 힉스필드AI HighfieldAI | shorts | RESCENE (리센느) | リセンヌ | 원이  | 리브 | 미나미 | 메이 | 제나 | 이리단",
+        "channel": "리센느닷없이",
+        "views": 2883,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "리마인 능력자를 소개합니다 - 힉스필드AI HighfieldAI",
+        "kept": false
+      },
+      {
+        "title": "악마 대신 고죠 사토루랑 마셔봤습니다.. #픽셀아트 #나노바나나 #claude #gemini",
+        "channel": "수상한개발자",
+        "views": 2603,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "그림은 전부 Nano Banana(Gemini)로 그린 픽셀아트입니다.",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Meet Higgsfield Anime Studio: Short Story to Anime Video",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "냄비 두 개로 라면 스무 그릇을 끓인 할머니, 이듬해 여름 #AI드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "애니 강자 클링 4.5… 프롬프트 하나로 45초 액션 #shorts",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
