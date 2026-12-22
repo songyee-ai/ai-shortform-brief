@@ -1,0 +1,546 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "How to Generate Videos with Meta Muse: A Step-by-Step Guide",
+          "How to Make Video Ads for Your Small Business With AI",
+          "70 of our most helpful tips and prompts of 2026",
+          "8 Best AI Anime Generators to Use in 2027"
+        ],
+        "dropped": [
+          "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+          "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+          "Congress just made it a lot harder for Trump to keep his trade truce with China",
+          "Jonathan Blow: If AI Makes Us 10x Faster, Where's the Software? [video]",
+          "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "Anthropic says AI agents now handle roughly half of its AI research work",
+          "Show HN: Vibe Typing – Type without moving your fingers",
+          "\"Vibe hacking\" let GPT-6.2 Cyber crack a router's firmware with almost no human help"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+          "How to Make AI Anime Videos",
+          "9 Best Grok Image Alternatives in 2027",
+          "How to prompt Claude Opus 5.6 according to Anthropic's new guide"
+        ],
+        "dropped": [
+          "\"Peter Thiel Called Me Traitor\" Google Whistleblower Warns Vatican on AI Fallout [video]",
+          "Anthropic filters out select training data that could turn Claude against the company",
+          "Anthropic Just Exposed the Whole AI Shitshow [video]",
+          "Amazon opens its product catalog to AI assistant Instinct",
+          "Show HN: Open-source RTS game Beyond All Reason running in the browser",
+          "Moonshot's Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens",
+          "The Scam of AI \"Demand\" [video]",
+          "Napster – Visible AI Agents with Voice, Video and Memory"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 10,
+        "passed": [
+          "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+          "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+          "Nintendo patent filing details AI for shrinking game files without quality loss",
+          "Did AI Just Read Trump and Epstein's Lips from 1992? [video]"
+        ],
+        "dropped": [
+          "Claude Code creator Boris Cherny says the \"software singularity\" has arrived",
+          "Around 9,100 malicious skills trick AI agents into installing malware",
+          "Show HN: Two browser games designed by a 3-year-old and a 5-year-old",
+          "I passionately hate video tutorials",
+          "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+          "Show HN: Barry – A new open-source barcode decoding library"
+        ]
+      }
+    ],
+    "survivors": 12,
+    "final_skipped": [
+      {
+        "title": "How to Make Video Ads for Your Small Business With AI",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Build an AI-Powered TikTok Content Pipeline (Step by Step)",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Make AI Anime Videos",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "70 of our most helpful tips and prompts of 2026",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "8 Best AI Anime Generators to Use in 2027",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "9 Best Grok Image Alternatives in 2027",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Nintendo patent filing details AI for shrinking game files without quality loss",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Did AI Just Read Trump and Epstein's Lips from 1992? [video]",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "How to Generate Videos with Meta Muse: A Step-by-Step Guide",
+        "event": "Meta Muse Video",
+        "reason": "메타 뮤즈 영상 생성 도구의 사용법을 단계별로 익혀 오늘 바로 숏폼 제작에 적용할 수 있습니다."
+      },
+      {
+        "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+        "event": "Claude Prompt Guide",
+        "reason": "앤스로픽의 새 가이드를 통해 클로드 모델의 프롬프트 작성 및 최적화 요령을 배울 수 있습니다."
+      },
+      {
+        "title": "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+        "event": "Nano Banana 3 Image",
+        "reason": "나노 바나나 3를 이용해 어색하지 않은 고품질 이미지를 생성하는 기법을 다룹니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 1,
+    "chosen": [
+      {
+        "title": "신이 된 둠 몰래 살아남은 한 남자 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 2139279,
+        "genre": "작품",
+        "reason": "마블 캐릭터를 AI로 만든 팬 영상이에요"
+      },
+      {
+        "title": "AI 픽셀아트, 대부분 가짜입니다 (진짜 만드는 법 공개함 ㅋㅋ) #나노바나나 #gemini #claude",
+        "channel": "수상한개발자",
+        "views": 22539,
+        "genre": "정보 전달",
+        "reason": "나노바나나(Gemini)로 32×32 픽셀아트 아이템 1,000개를 만들었습니다."
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 합성이 아니라 진짜 쇠 깎아 만든 반으로 갈라지는 마티즈",
+        "channel": "발견 zzip",
+        "views": 5747759,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "\"문서 태워서 버려야 할 듯\" 파쇄 조각 되살린 놀라운 AI / KNN",
+        "channel": "KNN NEWS",
+        "views": 3219152,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "신이 된 둠 몰래 살아남은 한 남자 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 2139279,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "마블 캐릭터를 AI로 만든 팬 영상이에요",
+        "kept": true
+      },
+      {
+        "title": "대 AI 시대에 '가장' 완벽하다는 인간",
+        "channel": "잡동샤니",
+        "views": 1185586,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "[뉴스'픽'] '생각'하기 시작한 아틀라스 실증 영상 공개되자 '소름'",
+        "channel": "OBS뉴스",
+        "views": 1035077,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "\"문서 태워서 버려야 할 듯\" 파쇄 조각 되살린 놀라운 AI / KNN",
+        "channel": "KNN NEWS",
+        "views": 980790,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "엄마 비밀을 만 원에 판 아들 (AI 영상)",
+        "channel": "AI Trend Future",
+        "views": 975337,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 힉스필드 MAGI-2로 만들었어요.",
+        "kept": true
+      },
+      {
+        "title": "\"매주 영상 7천 개 올려\" 촬영 없이 돈 버는 'AI 폰 팜' / KNN",
+        "channel": "KNN NEWS",
+        "views": 821350,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "병렬처리한 사랑 | 나는 가수다 (본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다)",
+        "channel": "떡밥연구소",
+        "views": 777819,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다",
+        "kept": true
+      },
+      {
+        "title": "고기를 원가에 외상으로 대 준 정육점 사장님, 1년 뒤 #AI드라마",
+        "channel": "두둠칫",
+        "views": 753226,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 AI로 제작한 창작 드라마이며",
+        "kept": true
+      },
+      {
+        "title": "\"다 벗고 나가\" 맨몸으로 쫓겨난 며느리, 일주일 뒤 계약식에서 #숏드라마 #AI박대표",
+        "channel": "AI 박대표 | AI CEO PARK",
+        "views": 734262,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI드라마 만드는 법, AI 박대표 유튜브에서 무료로 알려드려요.",
+        "kept": true
+      },
+      {
+        "title": "폐업하는 분식집에서 라면 하나 시키고 안 가는 동네 형",
+        "channel": "반전시네마",
+        "views": 703543,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "본 영상은 AI 기술을 활용하여",
+        "kept": true
+      },
+      {
+        "title": "#바이오하자드 #AI #웃긴영상 #코믹영상 #실사화",
+        "channel": "ANI:REAL",
+        "views": 693109,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI로 재현한 바이오하자드 RE:4 실사화 패러디 영상입니다.",
+        "kept": true
+      },
+      {
+        "title": "AI를 여친으로 사귀면 생기는 일💗🤖.jpg",
+        "channel": "똘킹",
+        "views": 676873,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "마누라? 밥솥이지! #쇼츠드라마 #부부이야기",
+        "channel": "오늘도 마음한편",
+        "views": 657736,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "\"우리 형편에 캠핑이 말이 돼?\" 설거지하다 폭발한 큰며느리 #ai드라마  #숏드라마 #시니어드라마 #감동사연",
+        "channel": "인생역전사연집",
+        "views": 636163,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "“오늘부터 내 첩이 안방 쓴다” 남편 말에 아내가 꺼낸 문서 한 장 #사이다 #반전드라마",
+        "channel": "1분 속시원극장",
+        "views": 525748,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 AI를 활용해 만든 창작 드라마입니다.",
+        "kept": true
+      },
+      {
+        "title": "할머니의 발걸음을 돌린 새끼 강아지 #ai드라마 #몽실이",
+        "channel": "cinamu studio",
+        "views": 427905,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "한국의 숙련공이 AI 시대의 무기가 되는 이유",
+        "channel": "온기록",
+        "views": 410696,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "태권도 하원 줄이 매일 만둣집 문 앞에 서는 이유 #AI드라마",
+        "channel": "디테일극장",
+        "views": 385346,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "이 영상은 AI로 제작한 창작 드라마이며",
+        "kept": true
+      },
+      {
+        "title": "애니메이션 업계 다 죽었다는 AI 근황",
+        "channel": "김니피그",
+        "views": 167560,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "진짜냐 AI냐 아직도 논란 중인 인플루언서 모델 빅토리아 엘리(@victoriaellystra)",
+        "channel": "숏아우라",
+        "views": 41122,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "2026년 12월 18일",
+        "channel": "빈제이 TV",
+        "views": 23655,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI 픽셀아트, 대부분 가짜입니다 (진짜 만드는 법 공개함 ㅋㅋ) #나노바나나 #gemini #claude",
+        "channel": "수상한개발자",
+        "views": 22539,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "나노바나나(Gemini)로 32×32 픽셀아트 아이템 1,000개를 만들었습니다.",
+        "kept": true
+      },
+      {
+        "title": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3 #shorts",
+        "channel": "범쌤",
+        "views": 6536,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "AI에게 게임 아트 통째로 맡기기 ( ㅋㅋ이게되네 ) #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 5823,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "AI(나노바나나)한테 통째로 맡겨서 전부 새로 그렸습니다.",
+        "kept": true
+      },
+      {
+        "title": "역대급 제미나이 나노바나나3 신기능 3가지",
+        "channel": "스마트 라라힐",
+        "views": 4604,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제미나이 나노바나나3에 새로운 기능들이 아주 놀라웠습니다.",
+        "kept": true
+      },
+      {
+        "title": "이게 AI로 만든 애니라고? 힉스필드 Anime Studio 공개",
+        "channel": "내가궁금해서하는채널",
+        "views": 4305,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "힉스필드가 AI 애니메이션 제작 도구 Anime Studio를 공개했습니다.",
+        "kept": true
+      },
+      {
+        "title": "#유행챌린지 #베스티 #연애의조건 #힉스필드",
+        "channel": "넹커피tv",
+        "views": 3324,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "리마인 능력자를 소개합니다 - 힉스필드AI HighfieldAI | shorts | RESCENE (리센느) | リセンヌ | 원이  | 리브 | 미나미 | 메이 | 제나 | 이리단",
+        "channel": "리센느닷없이",
+        "views": 3038,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "How to Generate Videos with Meta Muse: A Step-by-Step Guide",
+      "source": "Higgsfield",
+      "first_ok": false,
+      "first_problems": [
+        "why: '15분짜리 숏폼 영상'은 근거와 다릅니다. 근거에서는 15초(15s) 길이의 비디오를 제작한다고 설명합니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "How to prompt Claude Opus 5.6 according to Anthropic's new guide",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Nano Banana 3 can reliably generate images that are not \"AI Slop\"",
+      "source": "Hacker News",
+      "first_ok": false,
+      "first_problems": [
+        "why의 '숏폼 콘텐츠용 이미지 제작 효율성'은 근거에 언급되어 있지 않습니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "신이 된 둠 몰래 살아남은 한 남자 #닥터둠 #마블",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "AI 픽셀아트, 대부분 가짜입니다 (진짜 만드는 법 공개함 ㅋㅋ) #나노바나나 #gemini #claude",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
