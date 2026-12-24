@@ -1,0 +1,472 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [],
+        "dropped": [
+          "7 Best AI Video Makers for YouTube",
+          "How Claude Code's creator Boris Cherny changed the way he works with his own tool",
+          "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+          "9 Best AI Video MCP Servers for Claude, ChatGPT and Cursor in 2027",
+          "Gemini Helium for cyber is Google's latest AI model for cyber defense",
+          "Are AI Walled Gardens Breaking Open Source? [video]",
+          "7 Best AI Image Background Removers in 2027",
+          "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+          "AI in 2026: attackers won the first round [video]",
+          "11 Best Platforms to Use Nano Banana 3",
+          "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+          "Jonathan Blow: If AI Makes Us 10x Faster, Where's the Software? [video]"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 5,
+        "passed": [
+          "How to Make Video Ads for Your Small Business With AI",
+          "ChatGPT and Codex now turn text prompts into layered stereo audio tracks"
+        ],
+        "dropped": [
+          "Mathematicians call for boycott of Anthropic researcher over millions spent on supposedly historic proofs they dismiss as \"Leanslop\"",
+          "Show HN: Vibe Typing – Type without moving your fingers",
+          "I'm a radiologist. Before you upload your MRI to an AI chatbot, read this"
+        ]
+      }
+    ],
+    "survivors": 2,
+    "final_skipped": [],
+    "chosen": [
+      {
+        "title": "How to Make Video Ads for Your Small Business With AI",
+        "event": "higgsfield_marketing_studio",
+        "reason": "힉스필드 마케팅 스튜디오를 활용해 제품 사진으로 UGC 광고 영상을 만드는 방법을 안내합니다."
+      },
+      {
+        "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+        "event": "chatgpt_codex_audio",
+        "reason": "챗GPT와 코덱스가 텍스트 프롬프트로 다중 레이어 스테레오 오디오 트랙을 생성하는 기능을 선보였습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 4,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "O Holy Night - 거룩한 밤 | 열린음악회 (본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다)",
+        "channel": "떡밥연구소",
+        "views": 1733285,
+        "genre": "밈",
+        "reason": "제목과 설명에 '본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다'라고 밝힘."
+      },
+      {
+        "title": "메타 뮤즈가 이제 콘텐츠 시장을 박살 내는 중 | 뮤즈 비디오 2로 영상 편집하는 법",
+        "channel": "MODZ",
+        "views": 31253,
+        "genre": "정보 전달",
+        "reason": "설명에 '메타가 AI 영상 모델 뮤즈 비디오 2를 공개했습니다'라고 밝힘."
+      }
+    ],
+    "labels": [
+      {
+        "title": "O Holy Night - 거룩한 밤 | 열린음악회 (본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다)",
+        "channel": "떡밥연구소",
+        "views": 1733285,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "제목과 설명에 '본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "인부들 고봉밥을 덜어내고 추가요금 받은 함바집 며느리 참교육 #시니어드라마 #쇼츠드라마 #사이다 #반전드라마 #ai드라마 #시니어사연",
+        "channel": "이웃집드라마",
+        "views": 1242186,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 기술 참여 내용과 해시태그 #ai드라마가 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "\"다 벗고 나가\" 맨몸으로 쫓겨난 며느리, 일주일 뒤 계약식에서 #숏드라마 #AI박대표",
+        "channel": "AI 박대표 | AI CEO PARK",
+        "views": 1097142,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 해시태그에 #AI드라마가 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "고기를 원가에 외상으로 대 준 정육점 사장님, 1년 뒤 #AI드라마",
+        "channel": "두둠칫",
+        "views": 1013903,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "병렬처리한 사랑 | 나는 가수다 (본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다)",
+        "channel": "떡밥연구소",
+        "views": 974290,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI 기술로 제작된 가상의 패러디 영상입니다'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "\"매주 영상 7천 개 올려\" 촬영 없이 돈 버는 'AI 폰 팜' / KNN",
+        "channel": "KNN NEWS",
+        "views": 826928,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 뉴스로 제보 연락처와 방송국 이름이 있음.",
+        "kept": false
+      },
+      {
+        "title": "이제 사진 찍고 브이포즈 절대 올리면 안되는 이유 ㄷㄷ",
+        "channel": "만렙백수",
+        "views": 806924,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI를 여친으로 사귀면 생기는 일💗🤖.jpg",
+        "channel": "똘킹",
+        "views": 797533,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "며느리의 퇴직금 삼천만 원을 마음대로 써버린 남편 #숏드라마 #시니어드라마  #7080 #kdrama #5060",
+        "channel": "썰도르르",
+        "views": 755708,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '썰도르르 AI창작 드라마'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "길목에 고급차를 주차해둔 차주... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 566188,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "해시태그에 #ai드라마가 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "고의로 벽에 박는, 카트라이더 AI",
+        "channel": "박도현",
+        "views": 540027,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "결혼식 뒷풀이  #ai드라마 #aidrama  #shortdrama",
+        "channel": "나는 내로남불이다 ",
+        "views": 535189,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "해시태그와 제목에 #ai드라마가 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "둘째가 생겨 이만 원짜리 유모차를 보러 갔더니 #AI드라마",
+        "channel": "디테일극장",
+        "views": 520017,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "AI로 애니를 만들었다가 난리 난 한국 웹툰",
+        "channel": "모두의 명작",
+        "views": 517590,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 애니를 만들었다가 난리 난' 내용이 있음.",
+        "kept": false
+      },
+      {
+        "title": "이렇게 꼬시는데 참기 가능? | 여백 | EP.07 Preview",
+        "channel": "표태일",
+        "views": 515035,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "해시태그에 #aibldrama와 #aibl이 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "천원어치도 팔던 떡볶이집 할머니의 일흔 번째 생일 #AI드라마",
+        "channel": "골목극장",
+        "views": 504163,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "세계 최초로 광산 4초를 뚫어버린 AI등장ㅋㅋㅋㅋㅋ",
+        "channel": "문호준",
+        "views": 483081,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "겉모습만 보고 손님 가려받는 식당 사장의 최후 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 467354,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작되었습니다'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "저승사자도 포기한 할머니 #드라마 #ai드라마 #코미디 #스케치코미디 #김장 #할머니 #웃긴영상",
+        "channel": "위로온 상담 센터",
+        "views": 451358,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "제목과 설명에 'ai드라마'가 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "휠체어 탄 엄마 요양원 보내려던 아들딸의 최후 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 450690,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작되었습니다'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "90년대 전설의 사이버펑크 OVA, AI가 그대로 부활시켰다 #shorts #AI영상",
+        "channel": "KKOMABOT",
+        "views": 106995,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '미드저니와 클링 4.5로 만든 압도적인 몰입감'이라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "퀄리티가 말도 안된다는 AI 애니메이션 근황",
+        "channel": "제삐",
+        "views": 40187,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 'AI 애니메이션 근황'이라고 언급됨.",
+        "kept": false
+      },
+      {
+        "title": "메타 뮤즈가 이제 콘텐츠 시장을 박살 내는 중 | 뮤즈 비디오 2로 영상 편집하는 법",
+        "channel": "MODZ",
+        "views": 31253,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '메타가 AI 영상 모델 뮤즈 비디오 2를 공개했습니다'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "AI 하나로 10명이 할 일을 끝냈습니다! 일하는 방식이 완전히 바뀝니다",
+        "channel": "KANG DOHYUN | 강도현",
+        "views": 28607,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '인공지능을 활용해 반복적인 업무를 자동화하고'라고 밝힘.",
+        "kept": true
+      },
+      {
+        "title": "2026년 12월 18일",
+        "channel": "빈제이 TV",
+        "views": 23909,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "해시태그에 #ai와 #힉스필드가 포함됨.",
+        "kept": false
+      },
+      {
+        "title": "AI가 프레임 단위로 분석한 리센느 런어웨이 칼군무 일치율 #RESCENE #리센느 #Runaway #칼군무 #쇼츠",
+        "channel": "랄랄라컷",
+        "views": 8676,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI가 프레임 단위로 측정한' 내용이 있음.",
+        "kept": true
+      },
+      {
+        "title": "AI 딸깍으로 픽셀아트 8방향 캐릭터 무한으로 뽑는 법 (사기 아님)  #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 7630,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 나노 바나나(Gemini)로 이미지 생성하는 법을 다룸.",
+        "kept": true
+      },
+      {
+        "title": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3 #shorts",
+        "channel": "범쌤",
+        "views": 7613,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 'GPT 아스트라 6.3 + 나노바나나 3'이 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "역대급 제미나이 나노바나나3 신기능 3가지",
+        "channel": "스마트 라라힐",
+        "views": 7183,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '제미나이 나노바나나3 신기능'이 포함됨.",
+        "kept": true
+      },
+      {
+        "title": "AI에게 게임 아트 통째로 맡기기 ( ㅋㅋ이게되네 ) #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 7003,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI(나노바나나)한테 통째로 맡겨서'라고 밝힘.",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "How to Make Video Ads for Your Small Business With AI",
+      "source": "Higgsfield",
+      "first_ok": false,
+      "first_problems": [
+        "요약에서 챗 기반의 '랩스 스튜디오'라고 언급했으나 근거에는 'Ads Studio'로 되어 있습니다 (번역 실수일 수 있으나 명칭 오류)."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "ChatGPT and Codex now turn text prompts into layered stereo audio tracks",
+      "source": "The Decoder",
+      "first_ok": false,
+      "first_problems": [
+        "why 항목에서 '숏폼 영상에 합성해 보세요'라는 표현은 근거에 없는 구체적 용도를 추가한 것입니다."
+      ],
+      "rewritten": true,
+      "final_ok": true,
+      "final_problems": []
+    },
+    {
+      "title": "O Holy Night - 거룩한 밤 | 열린음악회 (본 영상은 AI 기술로 제작된 가상의 패러디 영상입니다)",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "메타 뮤즈가 이제 콘텐츠 시장을 박살 내는 중 | 뮤즈 비디오 2로 영상 편집하는 법",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
