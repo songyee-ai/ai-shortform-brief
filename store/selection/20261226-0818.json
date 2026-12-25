@@ -1,0 +1,450 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [],
+        "dropped": [
+          "7 Most Realistic AI Video Generators",
+          "FlashCUA is a fast, open-source alternative to OpenAI's Skydive for computer use",
+          "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+          "9 Best Platforms to Use Seedance 2.6",
+          "Nvidia's open-source nano-code2video agent turns code into editable 3D scenes",
+          "Are AI Walled Gardens Breaking Open Source? [video]",
+          "7 Best AI Video Makers for YouTube",
+          "Dutch court orders Meta to stop selling its AI smart glasses immediately",
+          "AI in 2026: attackers won the first round [video]",
+          "Most Realistic AI Photo Generators",
+          "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
+          "Show HN: Atlas: on-device Wikipedia and on-device AI"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 10,
+        "passed": [
+          "Arena Zero Contest: Win $50,000 for an Original Episode"
+        ],
+        "dropped": [
+          "AI agents still struggle to turn meeting videos into finished file edits, study shows",
+          "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+          "9 Best AI Video Platforms for Brand Control",
+          "New text models aim to fool AI detectors into thinking a human wrote the text",
+          "AI weddings and a daughter: A human-designed problem, not machine consciousness",
+          "9 Best AI Video MCP Servers for Claude, ChatGPT and Cursor in 2027",
+          "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+          "I'm a radiologist. Before you upload your MRI to an AI chatbot, read this",
+          "7 Best AI Image Background Removers in 2027"
+        ]
+      }
+    ],
+    "survivors": 1,
+    "final_skipped": [],
+    "chosen": [
+      {
+        "title": "Arena Zero Contest: Win $50,000 for an Original Episode",
+        "event": "Higgsfield Arena Zero Contest",
+        "reason": "5만 달러의 상금이 걸린 창작자 대상 영상 공모전 소식으로 즉시 참여를 고려해볼 만합니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 2,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "인부들 고봉밥을 덜어내고 추가요금 받은 함바집 며느리 참교육 #시니어드라마 #쇼츠드라마 #사이다 #반전드라마 #ai드라마 #시니어사연",
+        "channel": "이웃집드라마",
+        "views": 1421983,
+        "genre": "작품",
+        "reason": "제목에 #ai드라마 태그가 포함되어 AI로 만든 영상입니다."
+      },
+      {
+        "title": "AI 하나로 10명이 할 일을 끝냈습니다! 일하는 방식이 완전히 바뀝니다",
+        "channel": "KANG DOHYUN | 강도현",
+        "views": 31623,
+        "genre": "정보 전달",
+        "reason": "설명에 인공지능을 활용해 업무를 자동화하는 방법을 알아봅니다라고 적혀 있습니다."
+      }
+    ],
+    "labels": [
+      {
+        "title": "인부들 고봉밥을 덜어내고 추가요금 받은 함바집 며느리 참교육 #시니어드라마 #쇼츠드라마 #사이다 #반전드라마 #ai드라마 #시니어사연",
+        "channel": "이웃집드라마",
+        "views": 1421983,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 포함되어 AI로 만든 영상입니다.",
+        "kept": true
+      },
+      {
+        "title": "\"다 벗고 나가\" 맨몸으로 쫓겨난 며느리, 일주일 뒤 계약식에서 #숏드라마 #AI박대표",
+        "channel": "AI 박대표 | AI CEO PARK",
+        "views": 1303824,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 Made in @dreamina_ai 태그와 #AI드라마 태그가 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "시아버지 장례식에 빨간 원피스 입고 온 며느리 | 상복 1화 #반전 #막장 #드라마",
+        "channel": "반전극장",
+        "views": 843040,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI로 제작한 드라마라는 문구가 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "AI를 여친으로 사귀면 생기는 일💗🤖.jpg",
+        "channel": "똘킹",
+        "views": 829213,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 또는 AI 생성이라는 언급이 없습니다.",
+        "kept": false
+      },
+      {
+        "title": "결혼식 뒷풀이  #ai드라마 #aidrama  #shortdrama",
+        "channel": "나는 내로남불이다 ",
+        "views": 720549,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 포함되어 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "AI는 딱 이런 데 쓰라고 만든 거지ㅋㅋ",
+        "channel": "1분패드",
+        "views": 719861,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 생성 패러디 쇼츠라는 언급이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "천원어치도 팔던 떡볶이집 할머니의 일흔 번째 생일 #AI드라마",
+        "channel": "골목극장",
+        "views": 628851,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI로 제작한 창작 드라마라는 문구가 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "저승사자도 포기한 할머니 #드라마 #ai드라마 #코미디 #스케치코미디 #김장 #할머니 #웃긴영상",
+        "channel": "위로온 상담 센터",
+        "views": 625664,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "제목과 태그에 #ai드라마가 포함되어 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "기술보다 먼저 사람을 향하는 AI, 대한민국 새로운 AI수도는 충남입니다ㅣAI수도충남편",
+        "channel": "충청남도(Chungnam) 충남TV",
+        "views": 591978,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 도민 누구나 일상에서 누리는 AI수도 충남에 대한 설명이 있습니다.",
+        "kept": false
+      },
+      {
+        "title": "설렘이 가득한 체육시간, 고등학교때 느낄 수 있는 감정",
+        "channel": "핑거스탑 FINGER STOP",
+        "views": 589520,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #ai드라마가 포함되어 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "길목에 고급차를 주차해둔 차주... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 583356,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 포함되어 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "AI로 애니를 만들었다가 난리 난 한국 웹툰",
+        "channel": "모두의 명작",
+        "views": 567481,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI로 애니를 만들었다는 언급이 있습니다.",
+        "kept": false
+      },
+      {
+        "title": "고의로 벽에 박는, 카트라이더 AI",
+        "channel": "박도현",
+        "views": 564301,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목, 설명, 태그에 AI로 만들었다는 근거가 없습니다.",
+        "kept": false
+      },
+      {
+        "title": "이렇게 꼬시는데 참기 가능? | 여백 | EP.07 Preview",
+        "channel": "표태일",
+        "views": 555991,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #aibl 등 AI 관련 태그가 포함되어 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "둘째가 생겨 이만 원짜리 유모차를 보러 갔더니 #AI드라마",
+        "channel": "디테일극장",
+        "views": 546459,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI로 제작한 창작 드라마라는 문구가 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "휠체어 탄 엄마 요양원 보내려던 아들딸의 최후 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 541611,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 이 영상은 AI로 제작되었습니다라는 문구가 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "(삭제된 클립) 2026.12.19 마지막 방송",
+        "channel": "컬트황",
+        "views": 531510,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 창작 영상이라는 문구가 있습니다.",
+        "kept": false
+      },
+      {
+        "title": "겉모습만 보고 손님 가려받는 식당 사장의 최후 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 512301,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 이 영상은 AI로 제작되었습니다라는 문구가 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "천원짜리 돈가스 #시니어 #시니어드라마 #ai드라마",
+        "channel": "감동가득",
+        "views": 474022,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 #ai드라마 태그가 포함되어 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "현재 큰일 났다는 방송인들 근황",
+        "channel": "원정상",
+        "views": 458421,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 #AI 등이 포함되어 있으나 사람이 만든 정보 전달 영상입니다.",
+        "kept": false
+      },
+      {
+        "title": "퀄리티가 말도 안된다는 AI 애니메이션 근황",
+        "channel": "제삐",
+        "views": 40639,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 애니메이션 근황이라는 언급이 있습니다.",
+        "kept": false
+      },
+      {
+        "title": "AI 하나로 10명이 할 일을 끝냈습니다! 일하는 방식이 완전히 바뀝니다",
+        "channel": "KANG DOHYUN | 강도현",
+        "views": 31623,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 인공지능을 활용해 업무를 자동화하는 방법을 알아봅니다라고 적혀 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "AI가 프레임 단위로 분석한 리센느 런어웨이 칼군무 일치율 #RESCENE #리센느 #Runaway #칼군무 #쇼츠",
+        "channel": "랄랄라컷",
+        "views": 8813,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI가 프레임 단위로 측정한 칼군무 일치율 분석이라는 언급이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "AI 딸깍으로 픽셀아트 8방향 캐릭터 무한으로 뽑는 법 (사기 아님)  #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 8650,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 나노바나나, gemini 등 AI 생성 도구 이름이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "역대급 제미나이 나노바나나3 신기능 3가지",
+        "channel": "스마트 라라힐",
+        "views": 8226,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 제미나이, 나노바나나3 등 AI 도구 이름이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3 #shorts",
+        "channel": "범쌤",
+        "views": 7812,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 GPT 아스트라, 나노바나나 3, 힉스필드 등 AI 도구 이름이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "불과 1년 만에 AI가 이렇게 발전함 ㄷㄷ #shorts #ai #이슈",
+        "channel": "일침왕",
+        "views": 7696,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI에게 똑같은 명령을 내려 만들어진 영상이라는 언급이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "AI에게 게임 아트 통째로 맡기기 ( ㅋㅋ이게되네 ) #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 7163,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI(나노바나나)한테 통째로 맡겨서 새로 그렸다는 언급이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "클로드 오퍼스 5.6 영상 비교 | 같은 프롬프트 Opus 4.5 차이 #클로드 #오퍼스 #힉스필드",
+        "channel": "디셋",
+        "views": 7046,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 힉스필드 등 AI 도구 이름과 영상 비교라는 언급이 있습니다.",
+        "kept": true
+      },
+      {
+        "title": "나도해본 딸깍생성 숏츠🫨 #힉스필드",
+        "channel": "큰고모지만 작은고모",
+        "views": 5118,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 #힉스필드 등 AI 도구 이름이 포함되어 있습니다.",
+        "kept": false
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Arena Zero Contest: Win $50,000 for an Original Episode",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "AI 하나로 10명이 할 일을 끝냈습니다! 일하는 방식이 완전히 바뀝니다",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
