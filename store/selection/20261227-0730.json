@@ -1,0 +1,506 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Nano Banana 3 Prompt Guide: 10 Prompts and Settings That Work",
+          "7 Best Platforms to Use GPT Image 2.6",
+          "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+          "7 Most Realistic AI Video Generators"
+        ],
+        "dropped": [
+          "Anthropic's internal \"Model 7\" can solve complex problems without showing its work",
+          "AI Videos are just like Six Seven",
+          "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+          "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
+          "7 Best Kling AI Alternatives",
+          "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+          "AI Is Running Out of Internet. You're Next [video]",
+          "ChatGPT Calls Police and Bomb Squad on Santa in Viral Christmas Video"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "9 Best Platforms to Use Seedance 2.6",
+          "Most Realistic AI Photo Generators",
+          "7 Best AI Video Makers for YouTube",
+          "9 Best AI Video Platforms for Brand Control"
+        ],
+        "dropped": [
+          "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
+          "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+          "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
+          "Are AI Walled Gardens Breaking Open Source? [video]",
+          "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
+          "AI in 2026: attackers won the first round [video]",
+          "Researchers test AI agents on cloning popular open-source software without source code",
+          "Show HN: Atlas: on-device Wikipedia and on-device AI"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 4,
+        "passed": [],
+        "dropped": [
+          "9 Best AI Video MCP Servers for Claude, ChatGPT and Cursor in 2027",
+          "Researchers strip 97% of neurons from Alibaba's Qwen model and find its reasoning core still intact",
+          "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+          "AI weddings and a daughter: A human-designed problem, not machine consciousness"
+        ]
+      }
+    ],
+    "survivors": 8,
+    "final_skipped": [
+      {
+        "title": "7 Best Platforms to Use GPT Image 2.6",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "7 Most Realistic AI Video Generators",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "9 Best Platforms to Use Seedance 2.6",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Most Realistic AI Photo Generators",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "7 Best AI Video Makers for YouTube",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "9 Best AI Video Platforms for Brand Control",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Nano Banana 3 Prompt Guide: 10 Prompts and Settings That Work",
+        "event": "Nano Banana 3 Prompt Guide",
+        "reason": "이미지 생성 도구의 구체적인 프롬프트 설정과 정확한 크레딧 비용을 포함하여 바로 콘텐츠 제작에 활용할 수 있습니다."
+      },
+      {
+        "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+        "event": "Alibaba HappyShrimp 2.0 Release",
+        "reason": "레퍼런스 음성을 복제해 최대 10분 길이의 노래를 생성할 수 있는 새로운 AI 음악 모델 소식으로 영상 오디오 제작에 유용합니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 2,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "\"다 벗고 나가\" 맨몸으로 쫓겨난 며느리, 일주일 뒤 계약식에서 #숏드라마 #AI박대표",
+        "channel": "AI 박대표 | AI CEO PARK",
+        "views": 1379499,
+        "genre": "작품",
+        "reason": "설명에 #AI드라마 및 @dreamina_ai가 명시되어 있다."
+      },
+      {
+        "title": "힉스필드 대신 내 컴퓨터로 — 완 2.2 + 클로드 영상 만들기",
+        "channel": "트렌드코어 TRENDCORE",
+        "views": 13849,
+        "genre": "정보 전달",
+        "reason": "근거 없음"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 때문에 유행 중인 손오공 밈",
+        "channel": "패타쿠",
+        "views": 2942959,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "로봇 400대가 24시간 설거지만…5분마다 경험 공유 '집단 학습'｜지금 이 장면",
+        "channel": "JTBC News",
+        "views": 1478340,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "\"다 벗고 나가\" 맨몸으로 쫓겨난 며느리, 일주일 뒤 계약식에서 #숏드라마 #AI박대표",
+        "channel": "AI 박대표 | AI CEO PARK",
+        "views": 1379499,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #AI드라마 및 @dreamina_ai가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "시아버지 장례식에 빨간 원피스 입고 온 며느리 | 상복 1화 #반전 #막장 #드라마",
+        "channel": "반전극장",
+        "views": 930625,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "결혼식 뒷풀이  #ai드라마 #aidrama  #shortdrama",
+        "channel": "나는 내로남불이다 ",
+        "views": 858802,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "설명에 #ai드라마가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI는 딱 이런 데 쓰라고 만든 거지ㅋㅋ",
+        "channel": "What If Stage",
+        "views": 855359,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 생성 패러디 영상'이라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI를 여친으로 사귀면 생기는 일💗🤖.jpg",
+        "channel": "똘킹",
+        "views": 845056,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "저승사자도 포기한 할머니 #드라마 #ai드라마 #코미디 #스케치코미디 #김장 #할머니 #웃긴영상",
+        "channel": "위로온 상담 센터",
+        "views": 784752,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "설명에 ai드라마가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "천원어치도 팔던 떡볶이집 할머니의 일흔 번째 생일 #AI드라마",
+        "channel": "골목극장",
+        "views": 762269,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "기술보다 먼저 사람을 향하는 AI, 대한민국 새로운 AI수도는 충남입니다ㅣAI수도충남편",
+        "channel": "충청남도(Chungnam) 충남TV",
+        "views": 728295,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI인줄 알면서도 사람들이 좋아하는 영상 #동심지켜",
+        "channel": "adra",
+        "views": 664616,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작된 영상을'이라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "AI로 애니를 만들었다가 난리 난 한국 웹툰",
+        "channel": "모두의 명작",
+        "views": 609000,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "둘째가 생겨 이만 원짜리 유모차를 보러 갔더니 #AI드라마",
+        "channel": "디테일극장",
+        "views": 600156,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "길목에 고급차를 주차해둔 차주... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 594847,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 ai드라마가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "이렇게 꼬시는데 참기 가능? | 여백 | EP.07 Preview",
+        "channel": "표태일",
+        "views": 592509,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "(삭제된 클립) 2026.12.19 마지막 방송",
+        "channel": "컬트황",
+        "views": 584760,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '실제 사건이 아닌 AI 창작 영상입니다.'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "겉모습만 보고 손님 가려받는 식당 사장의 최후 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 582547,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작되었습니다'라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "동짓날 밤 찾아온 저승사자에게 팥죽부터 퍼 준 할머니… 한 입 먹은 저승사자의 손이 떨렸다 | 야담",
+        "channel": "사이다한컵",
+        "views": 577545,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #AI드라마가 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "고의로 벽에 박는, 카트라이더 AI",
+        "channel": "박도현",
+        "views": 576120,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "포켓몬스터 뮤츠 VS 뮤 #애니",
+        "channel": "애니쏙",
+        "views": 556311,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "90년대 전설의 사이버펑크 OVA, AI가 그대로 부활시켰다 #shorts #AI영상",
+        "channel": "KKOMABOT",
+        "views": 163709,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '미드저니와 클링 4.5로 만든 압도적인 몰입감'이라고 명시되어 있다.",
+        "kept": true
+      },
+      {
+        "title": "주술회전·원피스 감독 폭발, AI 애니 만족? \"나 애니 안 만든다\"",
+        "channel": "파이네러 FineError",
+        "views": 116439,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "힉스필드 대신 내 컴퓨터로 — 완 2.2 + 클로드 영상 만들기",
+        "channel": "트렌드코어 TRENDCORE",
+        "views": 13849,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "AI 딸깍으로 픽셀아트 8방향 캐릭터 무한으로 뽑는 법 (사기 아님)  #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 9530,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "불과 1년 만에 AI가 이렇게 발전함 ㄷㄷ #shorts #ai #이슈",
+        "channel": "일침왕",
+        "views": 9258,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "역대급 제미나이 나노바나나3 신기능 3가지",
+        "channel": "스마트 라라힐",
+        "views": 8990,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "AI가 프레임 단위로 분석한 리센느 런어웨이 칼군무 일치율 #RESCENE #리센느 #Runaway #칼군무 #쇼츠",
+        "channel": "랄랄라컷",
+        "views": 8891,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3 #shorts",
+        "channel": "범쌤",
+        "views": 7992,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "AI에게 게임 아트 통째로 맡기기 ( ㅋㅋ이게되네 ) #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 7278,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      },
+      {
+        "title": "클로드 오퍼스 5.6 영상 비교 | 같은 프롬프트 Opus 4.5 차이 #클로드 #오퍼스 #힉스필드",
+        "channel": "디셋",
+        "views": 7160,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Nano Banana 3 Prompt Guide: 10 Prompts and Settings That Work",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "\"다 벗고 나가\" 맨몸으로 쫓겨난 며느리, 일주일 뒤 계약식에서 #숏드라마 #AI박대표",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "힉스필드 대신 내 컴퓨터로 — 완 2.2 + 클로드 영상 만들기",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
