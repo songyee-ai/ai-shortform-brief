@@ -1,0 +1,516 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "Why AI Video Credits Run Out So Fast: Costs by Model and How to Save",
+          "How to Make AI Video Look Real, Like It Was Filmed",
+          "Inside Higgsfield #4: How We Make Animated Films",
+          "I deleted my most viewed video because of AI [video]"
+        ],
+        "dropped": [
+          "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+          "AI Will Make Everything Cheaper. That's the Problem [video]",
+          "AI models think GPT-6.2 Astra is hilarious, humans don't",
+          "PlayStation's new policy allows AI training on player-data and no opt out [video",
+          "9 Best AI Video Generators for Social Media Content",
+          "\"Poisonless Poisoning\" lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+          "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+          "AI Videos are just like Six Seven"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "9 Best Platforms to Use Seedance 2.6",
+          "7 Best Platforms to Use GPT Image 2.6",
+          "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+          "A guide for detecting AI Imagery [pdf]"
+        ],
+        "dropped": [
+          "Some Conspiracies Are Real – Tim Maudlin on Epstein, Watergate, Aliens, AI, God [video]",
+          "7 Best Kling AI Alternatives",
+          "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+          "AI Is Running Out of Internet. You're Next [video]",
+          "7 Most Realistic AI Video Generators",
+          "ChatGPT Calls Police and Bomb Squad on Santa in Viral Christmas Video",
+          "7 Best AI Video Makers for YouTube",
+          "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 5,
+        "passed": [
+          "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+          "Most Realistic AI Photo Generators"
+        ],
+        "dropped": [
+          "Show HN: Atlas: on-device Wikipedia and on-device AI",
+          "Show HN: Lightkeeper – a server monitoring and management tool, with MCP support",
+          "AI weddings and a daughter: A human-designed problem, not machine consciousness"
+        ]
+      }
+    ],
+    "survivors": 10,
+    "final_skipped": [
+      {
+        "title": "How to Make AI Video Look Real, Like It Was Filmed",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "I deleted my most viewed video because of AI [video]",
+        "why": "본문 부족(151자)"
+      },
+      {
+        "title": "A guide for detecting AI Imagery [pdf]",
+        "why": "본문 부족(0자)"
+      },
+      {
+        "title": "Inside Higgsfield #4: How We Make Animated Films",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "9 Best Platforms to Use Seedance 2.6",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "7 Best Platforms to Use GPT Image 2.6",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Most Realistic AI Photo Generators",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "Why AI Video Credits Run Out So Fast: Costs by Model and How to Save",
+        "event": "Higgsfield 크레딧 절약 팁",
+        "reason": "AI 영상 제작 시 크레딧 차감 구조와 비용을 아끼는 실질적인 팁을 다루고 있어 창작자에게 매우 유용합니다."
+      },
+      {
+        "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+        "event": "Tencent Hy World 3 출시",
+        "reason": "텍스트나 이미지를 편집 가능한 3D 공간으로 변환해주는 텐센트의 신규 AI 생성 도구 소식입니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "시아버지 장례식에 빨간 원피스 입고 온 며느리 | 상복 1화 #반전 #막장 #드라마",
+        "channel": "한정드라마",
+        "views": 1057866,
+        "genre": "작품",
+        "reason": "설명에 'AI로 제작한 드라마이며' 및 '#AI드라마' 명시"
+      },
+      {
+        "title": "AI 딸깍으로 픽셀아트 8방향 캐릭터 무한으로 뽑는 법 (사기 아님)  #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 10191,
+        "genre": "정보 전달",
+        "reason": "제목과 설명에 AI 도구 이름 나노바나나, gemini 사용법 설명"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 때문에 유행 중인 손오공 밈",
+        "channel": "패타쿠",
+        "views": 3248484,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "로봇 400대가 24시간 설거지만…5분마다 경험 공유 '집단 학습'｜지금 이 장면",
+        "channel": "JTBC News",
+        "views": 1489949,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '미국 로봇 기업 피규어 AI가 휴머노이드 로봇 400대를 동원해...'라는 AI 소식이 들어 있음",
+        "kept": false
+      },
+      {
+        "title": "레전드 상황 터졌다는 게임 업계 AI 근황",
+        "channel": "짧주",
+        "views": 1277988,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '게임 업계 AI 근황' 언급",
+        "kept": false
+      },
+      {
+        "title": "시아버지 장례식에 빨간 원피스 입고 온 며느리 | 상복 1화 #반전 #막장 #드라마",
+        "channel": "한정드라마",
+        "views": 1057866,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 드라마이며' 및 '#AI드라마' 명시",
+        "kept": true
+      },
+      {
+        "title": "저승사자도 포기한 할머니 #드라마 #ai드라마 #코미디 #스케치코미디 #김장 #할머니 #웃긴영상",
+        "channel": "위로온 상담 센터",
+        "views": 900374,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#ai드라마' 명시",
+        "kept": true
+      },
+      {
+        "title": "AI인줄 알면서도 사람들이 좋아하는 영상 #동심지켜",
+        "channel": "adra",
+        "views": 879762,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI가 만들어낸 상상 속 한 장면', 'AI로 제작된 영상' 명시",
+        "kept": true
+      },
+      {
+        "title": "AI를 여친으로 사귀면 생기는 일💗🤖.jpg",
+        "channel": "똘킹",
+        "views": 869059,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 'AI를 여친으로 사귀면 생기는 일' 언급",
+        "kept": false
+      },
+      {
+        "title": "천원어치도 팔던 떡볶이집 할머니의 일흔 번째 생일 #AI드라마",
+        "channel": "골목극장",
+        "views": 862181,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마', '이 영상은 AI로 제작한 창작 드라마이며' 명시",
+        "kept": true
+      },
+      {
+        "title": "내 돈 300만 원을 다 쓰고, 택시비까지 달라는 청년",
+        "channel": "반전시네마",
+        "views": 766674,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며' 및 '#ai드라마' 명시",
+        "kept": true
+      },
+      {
+        "title": "포켓몬스터 뮤츠 VS 뮤 #애니",
+        "channel": "애니쏙",
+        "views": 672091,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "둘째가 생겨 이만 원짜리 유모차를 보러 갔더니 #AI드라마",
+        "channel": "디테일극장",
+        "views": 670431,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마', '이 영상은 AI로 제작한 창작 드라마이며' 명시",
+        "kept": true
+      },
+      {
+        "title": "겉모습만 보고 손님 가려받는 식당 사장의 최후 | AI드라마 | 참교육",
+        "channel": "악연의 끝",
+        "views": 668380,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI드라마', '이 영상은 AI로 제작되었습니다' 명시",
+        "kept": true
+      },
+      {
+        "title": "\"여보… 계속 따라와\" 입구부터 나만 따라오던 할아버지의 정체 #shorts #숏드라마",
+        "channel": "쇼츠드라마zip",
+        "views": 657545,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작된 가상의 이야기입니다' 명시",
+        "kept": true
+      },
+      {
+        "title": "변기 '물 튀김'과의 전쟁 AI가 설계한 신형 변기들? / KNN",
+        "channel": "KNN NEWS",
+        "views": 649710,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI가 설계한 신형 변기들', '#AI' 언급",
+        "kept": false
+      },
+      {
+        "title": "(삭제된 클립) 2026.12.19 마지막 방송",
+        "channel": "컬트황",
+        "views": 626380,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 창작 영상입니다' 및 '#AI영상' 명시",
+        "kept": true
+      },
+      {
+        "title": "길목에 고급차를 주차해둔 차주... #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 607646,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '#ai드라마' 명시",
+        "kept": true
+      },
+      {
+        "title": "청소부라고 무시한 사돈, 그날 모든 게 뒤집혔다 #숏드라마 #AI박대표",
+        "channel": "AI 박대표 | AI CEO PARK",
+        "views": 580155,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 '#AI드라마', 'AI드라마 만드는 법' 명시",
+        "kept": true
+      },
+      {
+        "title": "천원짜리 돈가스 #시니어 #시니어드라마 #ai드라마",
+        "channel": "감동가득",
+        "views": 568841,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 '#ai드라마' 명시",
+        "kept": true
+      },
+      {
+        "title": "하투하 으르렁 안무 파워 비교 분석",
+        "channel": "AI돌 분석가",
+        "views": 568085,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI가 영상을 프레임 단위로 보면서...'라고 AI 분석을 다룸",
+        "kept": false
+      },
+      {
+        "title": "며느리가 어머니 집을 팔았다 | 보따리 1화 #반전 #가족 #드라마",
+        "channel": "한정드라마",
+        "views": 550767,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 드라마이며' 명시",
+        "kept": true
+      },
+      {
+        "title": "주술회전·원피스 감독 폭발, AI 애니 만족? \"나 애니 안 만든다\"",
+        "channel": "파이네러 FineError",
+        "views": 191760,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 Kling 4.5 등 AI 생성 도구 관련 애니메이션 이슈 해설",
+        "kept": false
+      },
+      {
+        "title": "90년대 전설의 사이버펑크 OVA, AI가 그대로 부활시켰다 #shorts #AI영상",
+        "channel": "KKOMABOT",
+        "views": 177258,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 도구 미드저니, 클링 4.5로 제작했음을 명시",
+        "kept": true
+      },
+      {
+        "title": "#연애의조건 #나는솔로 6기 #힉스필드 #ai영상",
+        "channel": "뿌리네강아지(PPURIPUPPY)",
+        "views": 20012,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성 도구 이름 '힉스필드' 및 '#ai영상' 명시",
+        "kept": false
+      },
+      {
+        "title": "AI 딸깍으로 픽셀아트 8방향 캐릭터 무한으로 뽑는 법 (사기 아님)  #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 10191,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 이름 나노바나나, gemini 사용법 설명",
+        "kept": true
+      },
+      {
+        "title": "역대급 제미나이 나노바나나3 신기능 3가지",
+        "channel": "스마트 라라힐",
+        "views": 10156,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 이름 제미나이 나노바나나3 신기능 설명",
+        "kept": true
+      },
+      {
+        "title": "불과 1년 만에 AI가 이렇게 발전함 ㄷㄷ #shorts #ai #이슈",
+        "channel": "일침왕",
+        "views": 9380,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI의 발전과 AI 생성 결과 비교 다룸",
+        "kept": false
+      },
+      {
+        "title": "AI가 프레임 단위로 분석한 리센느 런어웨이 칼군무 일치율 #RESCENE #리센느 #Runaway #칼군무 #쇼츠",
+        "channel": "랄랄라컷",
+        "views": 8923,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI가 프레임 단위로 분석한...' 분석 다룸",
+        "kept": false
+      },
+      {
+        "title": "코딩 없이 만든 인터랙티브 웹사이트｜GPT 아스트라 6.3 + 나노바나나 3 #shorts",
+        "channel": "범쌤",
+        "views": 8057,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 이름 나노바나나 3, 힉스필드 명시하며 웹사이트 제작법 설명",
+        "kept": true
+      },
+      {
+        "title": "AI에게 게임 아트 통째로 맡기기 ( ㅋㅋ이게되네 ) #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+        "channel": "수상한개발자",
+        "views": 7374,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 이름 나노바나나를 활용한 게임 아트 교체 제작기 설명",
+        "kept": true
+      },
+      {
+        "title": "AI로 픽셀 애니메이션 만드는 방법( 벽력일섬 만들어봤습니다. ) #나노바나나 #픽셀아트 #게임 #ai #claude #gemini #귀멸의칼날",
+        "channel": "수상한개발자",
+        "views": 7211,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 도구 이름 나노바나나를 이용한 픽셀 애니메이션 만드는 방법 설명",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "Why AI Video Credits Run Out So Fast: Costs by Model and How to Save",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "Tencent's Hy World 3 turns text or images into editable 3D worlds",
+      "source": "The Decoder",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "시아버지 장례식에 빨간 원피스 입고 온 며느리 | 상복 1화 #반전 #막장 #드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "AI 딸깍으로 픽셀아트 8방향 캐릭터 무한으로 뽑는 법 (사기 아님)  #나노바나나 #게임 #픽셀아트 #gemini #인디게임",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
