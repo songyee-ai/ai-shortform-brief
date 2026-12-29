@@ -1,0 +1,513 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [
+          "The latest AI news we announced in December 2026",
+          "10 Best Free AI Video Generators",
+          "10 Best Free AI Image Generators",
+          "Linus Tech Tips: I Replaced a $6000 subscription with Local AI [video]"
+        ],
+        "dropped": [
+          "60 of our biggest announcements in 2026",
+          "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+          "10 Best RunwayML Alternatives",
+          "Hacker steals code from two of Google's Gemini AI models",
+          "AI Hackers Are Open Source Now [video]",
+          "6 ways to stick to your 2027 resolutions with Search",
+          "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+          "Show HN: League of Legends (Patch 16.19) – Full 5v5 Games Trained Agent [video]"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "MAGI-2.5 on Higgsfield: Features, Settings and Pricing",
+          "How to Use Higgsfield Unlimited Models Through MCP",
+          "How to Master AI Filmmaking in 2027: From Script to Final Cut (Full Guide)",
+          "PlayStation's new policy allows AI training on player-data and no opt out [video"
+        ],
+        "dropped": [
+          "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+          "YouTube's AI Rabbit Hole [Video]",
+          "Higgsfield vs Kling: Plans, Pricing, and Kling 4.5 Compared",
+          "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+          "Meredith Whittaker explains risks of Agentic AI [video]",
+          "Amazon's Health AI points out potential security flaws in its own code",
+          "AI Will Make Everything Cheaper. That's the Problem [video]",
+          "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser"
+        ]
+      },
+      {
+        "batch": 3,
+        "size": 6,
+        "passed": [
+          "Higgsfield vs Runway: Plans, Models, and How to Switch"
+        ],
+        "dropped": [
+          "I deleted my most viewed video because of AI [video]",
+          "Inside Higgsfield #4: How We Make Animated Films",
+          "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+          "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+          "A guide for detecting AI Imagery [pdf]"
+        ]
+      }
+    ],
+    "survivors": 9,
+    "final_skipped": [
+      {
+        "title": "How to Use Higgsfield Unlimited Models Through MCP",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "How to Master AI Filmmaking in 2027: From Script to Final Cut (Full Guide)",
+        "why": "Higgsfield 하루 상한"
+      },
+      {
+        "title": "Linus Tech Tips: I Replaced a $6000 subscription with Local AI [video]",
+        "why": "본문 부족(0자)"
+      },
+      {
+        "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
+        "why": "본문 부족(0자)"
+      },
+      {
+        "title": "10 Best Free AI Video Generators",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "10 Best Free AI Image Generators",
+        "why": "본선 탈락"
+      },
+      {
+        "title": "Higgsfield vs Runway: Plans, Models, and How to Switch",
+        "why": "본선 탈락"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "MAGI-2.5 on Higgsfield: Features, Settings and Pricing",
+        "event": "MAGI-2.5 출시",
+        "reason": "최고 1080p 해상도와 소리를 지원하는 MAGI-2.5 신규 모델 출시 및 요금제 정보로 숏폼 영상 제작에 바로 활용할 수 있습니다."
+      },
+      {
+        "title": "The latest AI news we announced in December 2026",
+        "event": "구글 AI 12월 업데이트",
+        "reason": "Gemini 라인업과 창작용 모델인 Lyria 4 등 최신 AI 기능 업데이트 소식을 담고 있습니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 0,
+    "info_rule_fixed": 0,
+    "chosen": [
+      {
+        "title": "둠에게 진 토르를 기다린 로키 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 2476934,
+        "genre": "작품",
+        "reason": "제목과 설명에 'AI로 만든 팬 영상', '#AI영상'이 명시됨"
+      },
+      {
+        "title": "나노바나나3를 활용한 실사같은 3D 게임 재질 만들기 -3",
+        "channel": " 민스틴 Minstin",
+        "views": 104167,
+        "genre": "정보 전달",
+        "reason": "제목에 AI 생성이미지 도구 이름인 '나노바나나'가 포함됨"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 때문에 유행 중인 손오공 밈",
+        "channel": "패타쿠",
+        "views": 3362209,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "둠에게 진 토르를 기다린 로키 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 2476934,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI로 만든 팬 영상', '#AI영상'이 명시됨",
+        "kept": true
+      },
+      {
+        "title": "스티브 잡스가 샘 올트먼을 만난다면",
+        "channel": "MuskLab",
+        "views": 1924982,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI로 제작한 가상의 패러디입니다'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "GPT 때문에 난리 난 3D 영상 업계 근황",
+        "channel": "평양냉면",
+        "views": 1062749,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "뇌절을 시작해 버린 오공 블랙 밈",
+        "channel": "패타쿠",
+        "views": 873180,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "아줌마 거긴 임산부석이라구요! #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 757224,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 '#ai드라마'가 사용됨",
+        "kept": true
+      },
+      {
+        "title": "둘째가 생겨 이만 원짜리 유모차를 보러 갔더니 #AI드라마",
+        "channel": "디테일극장",
+        "views": 726967,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "하투하 으르렁 안무 파워 비교 분석",
+        "channel": "AI돌 분석가",
+        "views": 615717,
+        "slot": "조회수",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 분석 도구를 사용했다고 나오지만 영상 자체를 AI 생성 도구로 제작했다는 언급이 없음",
+        "kept": true
+      },
+      {
+        "title": "'영감아 잠깐 앉아봐' #인생노래 #ai노래 #shorts",
+        "channel": "석선학 아코디언",
+        "views": 610750,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 '#ai노래'가 사용됨",
+        "kept": true
+      },
+      {
+        "title": "작은 안전화를 왜 사셨냐고 아저씨께 물었더니 #AI드라마",
+        "channel": "골목극장",
+        "views": 564414,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 '이 영상은 AI로 제작한 창작 드라마이며'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "[현대 AU] 조심해, 나도 규칙을 잊어버릴지 몰라 #로판 #ai드라마 #드라마 #로맨스판타지 #로판냥 #drama #연애 #aidrama",
+        "channel": "로판냥 | RopanNyang ",
+        "views": 556544,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 '#ai드라마', '#aidrama'가 사용됨",
+        "kept": true
+      },
+      {
+        "title": "역대급으로 소름돋는 주행, 카트라이더 AI",
+        "channel": "박도현",
+        "views": 503745,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI 영상 보다 더 AI 같은 영상 만드는 남자",
+        "channel": "숏스마일",
+        "views": 497507,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "호그와트 3인방 댄스 챌린지",
+        "channel": "What If Stage",
+        "views": 497482,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 'AI 패러디 댄스 챌린지', 'AI 패러디 클립'이라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "둠을 이길 유일한 스파이더맨 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 447896,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 'AI로 만든 팬 영상', '#AI영상'이 명시됨",
+        "kept": true
+      },
+      {
+        "title": "북한 자극할까 봐 크리스마스 트리도 눈치 보네 #ai영상 #정치",
+        "channel": "우만동",
+        "views": 444011,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 '#ai영상'이 사용됨",
+        "kept": false
+      },
+      {
+        "title": "딸 남자친구한테 술 대결 건 아빠가 결국 업혀 들어감. #시니어드라마 #반전드라마 #딸바보",
+        "channel": "일일막장",
+        "views": 420562,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "나를 죽인 남편과 결혼하기 5분 전으로 돌아왔다 #shorts",
+        "channel": "딸깍숏드",
+        "views": 408841,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "태그에 '#AI드라마'가 사용됨",
+        "kept": true
+      },
+      {
+        "title": "병수발 삼 년 든 막내며느리에게 늙은 소 한 마리만 주고 쫓아낸 큰아들… 소가 멈춰 선 집에서 벌어진 일 | 야담",
+        "channel": "사이다한컵",
+        "views": 406029,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "미친 마르세유턴 빌드 보여주는 카트라이더 AI",
+        "channel": "한상현",
+        "views": 404312,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "나노바나나3를 활용한 실사같은 3D 게임 재질 만들기 -3",
+        "channel": " 민스틴 Minstin",
+        "views": 104167,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성이미지 도구 이름인 '나노바나나'가 포함됨",
+        "kept": true
+      },
+      {
+        "title": "클린트 이스트우드를 추모하며... AI가 만들어 준 서부로 간 규서비!",
+        "channel": "박규섭",
+        "views": 26870,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 'AI가 만들어 준 서부로 간 규서비'라고 명시됨",
+        "kept": true
+      },
+      {
+        "title": "액션까지 미쳐버린 Kling 4.5 발표 ㄷㄷ",
+        "channel": "조코딩 JoCoding",
+        "views": 23047,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 생성이미지 도구 이름인 'Kling'이 포함됨",
+        "kept": false
+      },
+      {
+        "title": "#연애의조건 #나는솔로 6기 #힉스필드 #ai영상",
+        "channel": "뿌리네강아지(PPURIPUPPY)",
+        "views": 20755,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성이미지 도구 이름인 '힉스필드'와 '#ai영상'이 포함됨",
+        "kept": true
+      },
+      {
+        "title": "AI가 프레임 단위로 분석한 리센느 런어웨이 칼군무 일치율 #RESCENE #리센느 #Runaway #칼군무 #쇼츠",
+        "channel": "랄랄라컷",
+        "views": 8969,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 프레임 분석 도구를 사용했다고 나오지만 영상 자체를 AI 생성 도구로 만들었다는 근거는 없음",
+        "kept": true
+      },
+      {
+        "title": "AI로 픽셀 애니메이션 만드는 방법( 벽력일섬 만들어봤습니다. ) #나노바나나 #픽셀아트 #게임 #ai #claude #gemini #귀멸의칼날",
+        "channel": "수상한개발자",
+        "views": 8568,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 도구 이름인 '나노바나나', 'gemini' 및 'AI로 만든' 내용이 언급됨",
+        "kept": true
+      },
+      {
+        "title": "클로드 오퍼스 5.6 영상 비교 | 같은 프롬프트 Opus 4.5 차이 #클로드 #오퍼스 #힉스필드",
+        "channel": "디셋",
+        "views": 7250,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성 도구 이름인 '힉스필드'와 AI 모델 비교 해설 내용이 포함됨",
+        "kept": true
+      },
+      {
+        "title": "나도해본 딸깍생성 숏츠🫨 #힉스필드",
+        "channel": "큰고모지만 작은고모",
+        "views": 6054,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 태그에 AI 생성이미지 도구 이름인 '힉스필드'가 사용됨",
+        "kept": false
+      },
+      {
+        "title": "힉스필드 ai를 이용하여 요즘 유행하는 베스티의 연애의조건을 합성한 영상을 만들어보았어요 #연애의조건 #loveoption #bestie #베스티 #musica #trend",
+        "channel": "여행하는 범이제니 Traveling Beomi & Jenny",
+        "views": 4119,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성이미지 도구 이름인 '힉스필드'를 이용해 영상을 합성했다는 내용이 명시됨",
+        "kept": true
+      },
+      {
+        "title": "힉스필드 구독료 없이 AI 영상 만드는 무료 오픈소스 #shorts",
+        "channel": "THE TECH MOMENTUM",
+        "views": 3319,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 AI 생성 도구 이름인 '힉스필드'와 '시댄스'가 언급되며 AI 영상 만드는 오픈소스에 관해 해설함",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "MAGI-2.5 on Higgsfield: Features, Settings and Pricing",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "The latest AI news we announced in December 2026",
+      "source": "Google AI",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "둠에게 진 토르를 기다린 로키 #닥터둠 #마블",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "나노바나나3를 활용한 실사같은 3D 게임 재질 만들기 -3",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
