@@ -1,0 +1,474 @@
+{
+  "tools": {
+    "batches": [
+      {
+        "batch": 1,
+        "size": 12,
+        "passed": [],
+        "dropped": [
+          "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+          "Most Realistic AI Photo Generators",
+          "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+          "Physical AI’s big year came with warning signs of a possible slowdown",
+          "New Video: Y Combinator CEO Explains: The New Rules of Building a Company",
+          "10 Best AI Tools for TikTok Videos and Ads",
+          "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+          "Lex Fridman: Bruce Schneier: AI Breaking Cryptography, Security, Spying, Privacy [video]",
+          "Best AI Image Generators",
+          "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+          "Show HN: A catalogue and marketplace for old computers, consoles and games",
+          "8 Best ElevenLabs Alternatives"
+        ]
+      },
+      {
+        "batch": 2,
+        "size": 12,
+        "passed": [
+          "How to Make 100+ Ad Variations From One Product",
+          "California outlaws free AI tools that won't tag your pictures",
+          "Qwen-Image-3.5"
+        ],
+        "dropped": [
+          "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+          "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
+          "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+          "Show HN: Strict – Peer-to-peer Mac screen sharing over Tailscale",
+          "Meta AI chief apologizes for using a slur to describe humans",
+          "Show HN: Pawbar, a status bar made of kitty windows",
+          "AI clones are flooding the gaming market and developers can't keep up",
+          "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+          "Show HN: 98.8% on MNIST with 39 hand-drawn templates and no training"
+        ]
+      }
+    ],
+    "survivors": 3,
+    "final_skipped": [
+      {
+        "title": "Qwen-Image-3.5",
+        "why": "본문 부족(0자)"
+      }
+    ],
+    "chosen": [
+      {
+        "title": "How to Make 100+ Ad Variations From One Product",
+        "event": "higgsfield_ads_studio",
+        "reason": "상품 웹사이트 하나로 광고 영상과 이미지 변형을 대량 제작할 수 있는 실용적인 툴 업데이트 소식입니다."
+      },
+      {
+        "title": "California outlaws free AI tools that won't tag your pictures",
+        "event": "california_ai_tagging_law",
+        "reason": "AI 이미지 워터마크 및 표기 의무화와 관련된 캘리포니아주의 새로운 법안 통과 소식으로 플랫폼 정책 변화에 해당합니다."
+      }
+    ]
+  },
+  "trend": {
+    "prelim": 30,
+    "unlabeled": 0,
+    "meme_rule_fixed": 1,
+    "info_rule_fixed": 2,
+    "chosen": [
+      {
+        "title": "아줌마 거긴 임산부석이라구요! #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 1147720,
+        "genre": "작품",
+        "reason": "설명에 #ai드라마 태그가 있음"
+      },
+      {
+        "title": "AI 애니메이션, 이제 이 정도까지 된다고? 원본 영상 | Kling 4.5 by midjourney. #ai #애니메이션 #animation  #게임개발 #게임 #게임제작",
+        "channel": "얌얌코딩 (게임 개발)",
+        "views": 190506,
+        "genre": "정보 전달",
+        "reason": "제목과 설명에 Kling, midjourney 등 AI 툴이 언급됨"
+      }
+    ],
+    "labels": [
+      {
+        "title": "AI 전략 싸움의 승자는 누구일까",
+        "channel": "쇼츠츄러스",
+        "views": 3149074,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "2027년 첫날 테슬라가 공개한 충격적인 영상",
+        "channel": "과학좋아하는아저씨 - Science Uncle",
+        "views": 2191421,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "AI가 선택한 놀라운 역대급 대한민국 최고의 미남 스타 TOP10 #연예계이슈 #연예인 #이슈 #랭킹 #스타",
+        "channel": "서이드미",
+        "views": 1655166,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "결국 밈이 되어버린 스네이프 흑인 배우 근황",
+        "channel": "평양냉면",
+        "views": 1167629,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "아줌마 거긴 임산부석이라구요! #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 1147720,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #ai드라마 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "둠에게 절하라 한 폭군 타노스 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 1141791,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "뇌절을 시작해 버린 오공 블랙 밈",
+        "channel": "패타쿠",
+        "views": 949615,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "해외에서 난리난 《어벤져스: 둠스데이》 AI 영상 ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "channel": "카러플후아",
+        "views": 925999,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목에 AI 영상이라는 표현이 있음",
+        "kept": false
+      },
+      {
+        "title": "손님 가득한데 매일 아르바이트생을 쫓아내는 사장님",
+        "channel": "웁스드라마 OOPS DRAMA",
+        "views": 824056,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #AI드라마 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "작은 안전화를 왜 사셨냐고 아저씨께 물었더니 #AI드라마",
+        "channel": "골목극장",
+        "views": 608181,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 이 영상은 AI로 제작한 창작 드라마라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "맛없다면서 29일째 매일 오는 택시 기사",
+        "channel": "반전시네마",
+        "views": 557369,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI로 만든 창작 드라마라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "1초만 늦었어도... #shorts #쇼츠 #kkove #꼬브 #사연드라마 #지하철 #지하철빌런 #슬리퍼 #반전 #반전영상 #실화 #눈치게임 #웃긴영상 #유머 #코미디 #병맛 #밈",
+        "channel": "꼬브 사연드라마",
+        "views": 548748,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": true,
+        "info_rule": false,
+        "reason": "설명에 #AI드라마 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "모든걸 꿰뚫어본 로키의 계획 #둠스데이 #AI팬메이드 #timeory",
+        "channel": "숏킹콩",
+        "views": 539893,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 팬메이드 영상을 바탕으로 한다고 밝힘",
+        "kept": false
+      },
+      {
+        "title": "아니,왜 하필 이자리에서 그래요? #시니어 #시니어드라마 #ai드라마",
+        "channel": "웃음가득",
+        "views": 524572,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #ai드라마 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "둠을 이길 유일한 스파이더맨 #닥터둠 #마블",
+        "channel": "어아오음",
+        "views": 522048,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 마블 캐릭터를 AI로 만든 팬 영상이라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "할머니가 줍던 떡을 구둣발로 밟은 경호원의 최후 | AI드라마 | 조선제일검",
+        "channel": "홈런드라마",
+        "views": 509949,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI로 만든 창작 드라마라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "이거 AI 아니야?",
+        "channel": "탑교육TV",
+        "views": 455815,
+        "slot": "조회수",
+        "ai_made": "AI 무관",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "근거 없음",
+        "kept": false
+      },
+      {
+        "title": "제이블랙 MC해머춤 따라하기 #댄스챌린지 #제이블랙 #mc해머댄스 #ai영상 #정국챌린지",
+        "channel": "동네오빠 짬낚시",
+        "views": 434010,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "밈",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #ai영상 태그가 있음",
+        "kept": true
+      },
+      {
+        "title": "첫인사온 예비며느리, 숟가락을 내려놓다 #ai드라마 #drama #감동드라마 #드라마",
+        "channel": "꽃피는 드라마",
+        "views": 432652,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI 기술을 활용하여 제작한 창작 드라마라고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "[실화] 돈 없이 배달 시킨 미혼모 집에 사장이 직접 찾아갔더니...",
+        "channel": "울림극장",
+        "views": 424811,
+        "slot": "조회수",
+        "ai_made": "AI로 만듦",
+        "genre": "작품",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 영상 속 인물과 장면은 AI로 제작되었다고 밝힘",
+        "kept": true
+      },
+      {
+        "title": "AI 애니메이션, 이제 이 정도까지 된다고? 원본 영상 | Kling 4.5 by midjourney. #ai #애니메이션 #animation  #게임개발 #게임 #게임제작",
+        "channel": "얌얌코딩 (게임 개발)",
+        "views": 190506,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 Kling, midjourney 등 AI 툴이 언급됨",
+        "kept": true
+      },
+      {
+        "title": "등불 하나로 비교한 Seedance 2.0 vs 2.5 vs 2.6 | Seedance 3.0, 2027 Best AI Video Model?",
+        "channel": "YOUNG FILMS",
+        "views": 123633,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "제목과 설명에 Seedance 등 AI 모델이 언급됨",
+        "kept": true
+      },
+      {
+        "title": "혼자 만든 귀멸의 칼날 결말 103분 AI 영상, 이틀 만에 소니 삭제",
+        "channel": "파이네러 FineError",
+        "views": 103450,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 Kling, Claude, Suno 등 AI 툴이 언급됨",
+        "kept": false
+      },
+      {
+        "title": "클린트 이스트우드를 추모하며... AI가 만들어 준 서부로 간 규서비!",
+        "channel": "박규섭",
+        "views": 58664,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI가 만들어 준이라는 표현이 있음",
+        "kept": false
+      },
+      {
+        "title": "남친이 “우리 분리하자”래서 헤어지는 줄 | Dreamina Seedance 2.6 · Seedance 3.0, 2027 Best AI Video Model?",
+        "channel": "YOUNG FILMS",
+        "views": 34385,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": true,
+        "reason": "설명에 Dreamina Seedance 등 AI 모델이 언급됨",
+        "kept": true
+      },
+      {
+        "title": "귀멸의 칼날 극장판을 5일 만에 혼자 만든 남자 #shorts",
+        "channel": "퇴근수달",
+        "views": 32722,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "뉴스·해설",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 AI로 귀멸의 칼날 마지막 이야기를 만들었다고 밝힘",
+        "kept": false
+      },
+      {
+        "title": "#연애의조건 #나는솔로 6기 #힉스필드 #ai영상",
+        "channel": "뿌리네강아지(PPURIPUPPY)",
+        "views": 24165,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "기타",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 #힉스필드 #ai영상 태그가 있음",
+        "kept": false
+      },
+      {
+        "title": "부탁 한 번에 세계 3개 | Claude + Dreamina MCP | Seedance 2.6 다음은 Seedance 3.0, 2027 Best AI Video Model?",
+        "channel": "YOUNG FILMS",
+        "views": 21881,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "설명에 Claude, Dreamina 등 AI 도구가 언급됨",
+        "kept": true
+      },
+      {
+        "title": "딱 3가지만 구분하세요. AI에이전트 시대 AI영상제작 어떤툴을 써야 할까 막막하다면 l 에이전트, 사이트, 모델 (1분)",
+        "channel": "알면좋을AI공학 AIEDU",
+        "views": 10831,
+        "slot": "도구 검색어",
+        "ai_made": "AI를 다룸",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 힉스필드, 시댄스 등 AI 영상 툴이 언급됨",
+        "kept": true
+      },
+      {
+        "title": "AI로 픽셀 애니메이션 만드는 방법( 벽력일섬 만들어봤습니다. ) #나노바나나 #픽셀아트 #게임 #ai #claude #gemini #귀멸의칼날",
+        "channel": "수상한개발자",
+        "views": 10613,
+        "slot": "도구 검색어",
+        "ai_made": "AI로 만듦",
+        "genre": "정보 전달",
+        "meme_rule": false,
+        "info_rule": false,
+        "reason": "제목과 설명에 나노바나나, Claude 등 AI 도구가 언급됨",
+        "kept": true
+      }
+    ]
+  },
+  "checks": [
+    {
+      "title": "How to Make 100+ Ad Variations From One Product",
+      "source": "Higgsfield",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "source": "Hacker News",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "아줌마 거긴 임산부석이라구요! #시니어 #시니어드라마 #ai드라마",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    },
+    {
+      "title": "AI 애니메이션, 이제 이 정도까지 된다고? 원본 영상 | Kling 4.5 by midjourney. #ai #애니메이션 #animation  #게임개발 #게임 #게임제작",
+      "source": "YouTube",
+      "first_ok": true,
+      "first_problems": []
+    }
+  ]
+}
